@@ -8,7 +8,13 @@ import { PROJECTS, USER_PHOTO } from './constants/data'
 import { env } from './constants/env'
 import { LANGUAGES, type LanguageCode } from './constants/languages'
 import portugueseTranslation from './constants/translations/pt'
-import { getLanguageFromPathname, getLanguageUrl } from './lib/language-path'
+import {
+  DEFAULT_LANGUAGE,
+  getLanguageFromPathname,
+  getLanguagePath,
+  getLanguageUrl,
+  isLanguageRootPath,
+} from './lib/language-path'
 import { analytics } from './services/analytics'
 
 const About = lazy(() => import('./components/About').then(m => ({ default: m.About })))
@@ -77,6 +83,15 @@ const setMetaProperty = (property: string, content: string): void => {
 const languageUrl = (langCode: LanguageCode): string =>
   getLanguageUrl(BASE_URL || globalThis.location.origin, langCode)
 
+/** Alinha o caminho ao idioma exibido, sem mexer em outras rotas. */
+const syncLanguagePath = (langCode: LanguageCode, mode: 'push' | 'replace'): void => {
+  const { pathname, search, hash } = globalThis.location
+  const target = getLanguagePath(langCode)
+  if (pathname === target || !isLanguageRootPath(pathname)) return
+  const historyMethod = mode === 'push' ? 'pushState' : 'replaceState'
+  globalThis.history[historyMethod](null, '', `${target}${search}${hash}`)
+}
+
 const setCanonicalUrl = (url: string): void => {
   document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
 }
@@ -116,17 +131,31 @@ const App: FC = () => {
 
   useEffect(() => {
     const pathLang = getLanguageFromPathname(globalThis.location.pathname)
-    const stored = localStorage.getItem('lang') as LanguageCode | null
     if (pathLang) {
       setLangCode(pathLang)
-    } else if (stored && VALID_LANG_CODES.has(stored)) {
-      setLangCode(stored)
-    } else {
-      const browserLang = navigator.language.split('-')[0] as LanguageCode
-      if (VALID_LANG_CODES.has(browserLang)) {
-        setLangCode(browserLang)
-      }
+      return
     }
+    const stored = localStorage.getItem('lang') as LanguageCode | null
+    const browserLang = navigator.language.split('-')[0] as LanguageCode
+    const initialLang =
+      stored && VALID_LANG_CODES.has(stored)
+        ? stored
+        : VALID_LANG_CODES.has(browserLang)
+          ? browserLang
+          : DEFAULT_LANGUAGE
+    setLangCode(initialLang)
+    syncLanguagePath(initialLang, 'replace')
+  }, [])
+
+  useEffect(() => {
+    const handlePopState = (): void => {
+      const { pathname } = globalThis.location
+      if (!isLanguageRootPath(pathname)) return
+      setLangCode(getLanguageFromPathname(pathname) ?? DEFAULT_LANGUAGE)
+    }
+
+    globalThis.addEventListener('popstate', handlePopState)
+    return () => globalThis.removeEventListener('popstate', handlePopState)
   }, [])
 
   useEffect(() => {
@@ -179,6 +208,7 @@ const App: FC = () => {
   const handleLangChange = useCallback((code: LanguageCode) => {
     localStorage.setItem('lang', code)
     document.documentElement.lang = code
+    syncLanguagePath(code, 'push')
     setLangCode(code)
   }, [])
 

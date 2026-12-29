@@ -13,8 +13,14 @@ export const getLanguageFromPathname = (pathname: string): LanguageCode | null =
   return code as LanguageCode
 }
 
+/** Caminho de um idioma: `/` para o padrão e `/en/` para os demais. */
+export const getLanguagePath = (code: LanguageCode): string =>
+  code === DEFAULT_LANGUAGE ? '/' : `/${code}/`
+
+/** Raiz ou caminho de idioma: as páginas em que o idioma é controlado pela URL. */
+export const isLanguageRootPath = (pathname: string): boolean =>
+  pathname === '/' || getLanguageFromPathname(pathname) !== null
+
 /** URL canônica de um idioma. `siteUrl` pode terminar com barra. */
-export const getLanguageUrl = (siteUrl: string, code: LanguageCode): string => {
-  const base = siteUrl.replace(/\/+$/, '')
-  return code === DEFAULT_LANGUAGE ? `${base}/` : `${base}/${code}/`
-}
+export const getLanguageUrl = (siteUrl: string, code: LanguageCode): string =>
+  `${siteUrl.replace(/\/+$/, '')}${getLanguagePath(code)}`
