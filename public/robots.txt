@@ -57,5 +57,3 @@ Allow: /
 User-agent: Twitterbot
 Allow: /
 
-# Host (preferred domain)
-Host: ricardo-camilo-dev-frontend-web.netlify.app
