@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/validate-translations.js && tsc && vite build && node scripts/copy-sw.js",
+    "build": "node scripts/validate-translations.js && tsc && vite build && node scripts/generate-seo-pages.js && node scripts/copy-sw.js",
     "build:analyze": "vite build --mode analyze",
     "preview": "vite preview",
     "optimize:images": "node scripts/optimize-images.js",

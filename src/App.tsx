@@ -8,6 +8,7 @@ import { PROJECTS, USER_PHOTO } from './constants/data'
 import { env } from './constants/env'
 import { LANGUAGES, type LanguageCode } from './constants/languages'
 import portugueseTranslation from './constants/translations/pt'
+import { getLanguageFromPathname, getLanguageUrl } from './lib/language-path'
 import { analytics } from './services/analytics'
 
 const About = lazy(() => import('./components/About').then(m => ({ default: m.About })))
@@ -73,7 +74,15 @@ const setMetaProperty = (property: string, content: string): void => {
   }
 }
 
+const languageUrl = (langCode: LanguageCode): string =>
+  getLanguageUrl(BASE_URL || globalThis.location.origin, langCode)
+
+const setCanonicalUrl = (url: string): void => {
+  document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
+}
+
 const updateOpenGraphMeta = (translation: TranslationContent, langCode: LanguageCode): void => {
+  setMetaProperty('og:url', languageUrl(langCode))
   setMetaProperty('og:title', translation.seo.title)
   setMetaProperty('og:description', translation.seo.desc)
   setMetaProperty('og:image', OG_IMAGE_URL)
@@ -106,8 +115,11 @@ const App: FC = () => {
   const [t, setT] = useState<TranslationContent>(INITIAL_TRANSLATION)
 
   useEffect(() => {
+    const pathLang = getLanguageFromPathname(globalThis.location.pathname)
     const stored = localStorage.getItem('lang') as LanguageCode | null
-    if (stored && VALID_LANG_CODES.has(stored)) {
+    if (pathLang) {
+      setLangCode(pathLang)
+    } else if (stored && VALID_LANG_CODES.has(stored)) {
       setLangCode(stored)
     } else {
       const browserLang = navigator.language.split('-')[0] as LanguageCode
@@ -133,25 +145,8 @@ const App: FC = () => {
 
           updateOpenGraphMeta(data, langCode)
 
-          // Add hreflang tags for multilingual SEO
-          const existingHreflangs = document.querySelectorAll('link[hreflang]')
-          existingHreflangs.forEach(el => {
-            el.remove()
-          })
-          const head = document.head
-          LANGUAGES.forEach(lang => {
-            const link = document.createElement('link')
-            link.rel = 'alternate'
-            link.hreflang = lang.code
-            link.href = `${BASE_URL}/?lang=${lang.code}`
-            head.appendChild(link)
-          })
-          // x-default hreflang pointing to default language (Portuguese)
-          const xDefault = document.createElement('link')
-          xDefault.rel = 'alternate'
-          xDefault.hreflang = 'x-default'
-          xDefault.href = `${BASE_URL}/`
-          head.appendChild(xDefault)
+          // hreflang e canonical por idioma são gerados no build (scripts/generate-seo-pages.js)
+          setCanonicalUrl(languageUrl(langCode))
         }
       })
       .catch(() => {
