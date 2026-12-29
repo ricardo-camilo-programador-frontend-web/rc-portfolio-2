@@ -1,5 +1,5 @@
-const CACHE_NAME = 'camilo-v7'
-const CACHE_VERSION = 'v7.0.0'
+const CACHE_NAME = 'camilo-v8'
+const CACHE_VERSION = 'v8.0.0'
 
 // Core shell — always precached on install
 const STATIC_ASSETS = ['/', '/index.html', '/manifest.json', '/favicon.svg']
