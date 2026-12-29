@@ -135,16 +135,12 @@ const App: FC = () => {
       setLangCode(pathLang)
       return
     }
+    // Sem escolha salva, a raiz fica em português: o idioma do navegador não muda a URL nem o canonical.
     const stored = localStorage.getItem('lang') as LanguageCode | null
-    const browserLang = navigator.language.split('-')[0] as LanguageCode
-    const initialLang =
-      stored && VALID_LANG_CODES.has(stored)
-        ? stored
-        : VALID_LANG_CODES.has(browserLang)
-          ? browserLang
-          : DEFAULT_LANGUAGE
-    setLangCode(initialLang)
-    syncLanguagePath(initialLang, 'replace')
+    if (stored && VALID_LANG_CODES.has(stored)) {
+      setLangCode(stored)
+      syncLanguagePath(stored, 'replace')
+    }
   }, [])
 
   useEffect(() => {
