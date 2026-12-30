@@ -1,6 +1,6 @@
 # Padrao de Commits
 
-Este documento define o padrao de mensagens de commit utilizado no projeto SGS Web, baseado no [Gitmoji](https://gitmoji.dev/).
+Este documento define o padrao de mensagens de commit utilizado no projeto rc-portfolio-2, baseado no [Gitmoji](https://gitmoji.dev/).
 
 ## Lembrete antes de criar um commit
 
@@ -38,7 +38,7 @@ O formato padrao para mensagens de commit e:
 |------------|-----------|---------|
 | `:emoji:` | Emoji do Gitmoji | `:bug:`, `:sparkles:` |
 | `tipo` | Tipo do commit | `fix`, `feat`, `refactor` |
-| `(BRANCH_REF)` | Referencia a branch | `(CSR_WEB_RC_330)` |
+| `(BRANCH_REF)` | Referencia a branch | `(77)` |
 | `descricao` | Descricao da mudanca | `corrigir validacao` |
 
 ### Regras Importantes
@@ -177,67 +177,67 @@ O formato padrao para mensagens de commit e:
 ### Bug Fix
 
 ```bash
-:bug: fix(CSR_WEB_RC_330): corrigir validacao de email no formulario
+:bug: fix(77): corrigir validacao de email no formulario
 ```
 
 ### Nova Feature
 
 ```bash
-:sparkles: feat(CSR_WEB_RC_230): adicionar filtro de busca na lista
+:sparkles: feat(76): adicionar filtro de busca na lista
 ```
 
 ### Refatoracao
 
 ```bash
-:recycle: refactor(CSR_WEB_RC_330): extrair logica de validacao para composable
+:recycle: refactor(77): extrair logica de validacao para composable
 ```
 
 ### Performance
 
 ```bash
-:zap: perf(CSR_WEB_RC_330): otimizar renderizacao de listas grandes
+:zap: perf(77): otimizar renderizacao de listas grandes
 ```
 
 ### Seguranca
 
 ```bash
-:lock: security(CSR_WEB_RC_330): corrigir vulnerabilidade XSS em inputs
+:lock: security(77): corrigir vulnerabilidade XSS em inputs
 ```
 
 ### Documentacao
 
 ```bash
-:memo: docs(CSR_WEB_RC_330): atualizar documentacao da API de autenticacao
+:memo: docs(77): atualizar documentacao da API de autenticacao
 ```
 
 ### Testes
 
 ```bash
-:white_check_mark: test(CSR_WEB_RC_330): adicionar testes para user-store
+:white_check_mark: test(77): adicionar testes para user-store
 ```
 
 ### Linter
 
 ```bash
-:rotating_light: fix(CSR_WEB_RC_330): corrigir warnings do linter
+:rotating_light: fix(77): corrigir warnings do linter
 ```
 
 ### Tipos
 
 ```bash
-:label: fix(CSR_WEB_RC_330): adicionar tipos especificos para API response
+:label: fix(77): adicionar tipos especificos para API response
 ```
 
 ### UI/Style
 
 ```bash
-:lipstick: style(CSR_WEB_RC_330): ajustar espacamento do sidebar
+:lipstick: style(77): ajustar espacamento do sidebar
 ```
 
 ### Remocao
 
 ```bash
-:fire: refactor(CSR_WEB_RC_330): remover codigo duplicado em utils
+:fire: refactor(77): remover codigo duplicado em utils
 ```
 
 ## Linkando Issues
@@ -245,20 +245,20 @@ O formato padrao para mensagens de commit e:
 ### Fechar Issue
 
 ```bash
-:bug: fix(CSR_WEB_RC_330): corrigir erro de validacao (fixes #330)
+:bug: fix(77): corrigir erro de validacao (fixes #330)
 ```
 
 ### Referenciar
 
 ```bash
-:sparkles: feat(CSR_WEB_RC_331): adicionar nova feature (refs #331)
+:sparkles: feat(78): adicionar nova feature (refs #331)
 ```
 
 ## Boas Praticas
 
 ### Titulo
 
-- **Bom**: `:bug: fix(CSR_WEB_RC_330): corrigir erro ao salvar telefone`
+- **Bom**: `:bug: fix(77): corrigir erro ao salvar telefone`
 - **Ruim**: `:bug: fix: arrumei o bug`
 
 ### Escopo
@@ -294,7 +294,7 @@ Refs #XXX
 ### Exemplo
 
 ```
-:recycle: refactor(CSR_WEB_RC_330): extrair logica de validacao
+:recycle: refactor(77): extrair logica de validacao
 
 A logica de validacao estava duplicada em tres componentes.
 Extraida para useValidation composable para:

@@ -145,7 +145,7 @@ O changelog segue [Keep a Changelog](https://keepachangelog.com/).
 ## [1.2.0] - 2026-03-18
 
 ### Added
-- Filtro de busca na listagem de associados
+- Filtro de busca na listagem de contatos
 - Exportacao CSV de relatorios
 
 ### Changed

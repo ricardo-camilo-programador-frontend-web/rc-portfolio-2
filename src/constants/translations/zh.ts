@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | 前端工程师',
-    desc: '前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。正在用 Ruby on Rails 开发产品 DIA。欢迎远程职位和自由职业合作。',
+    title: 'Ricardo Camilo | 前端工程师 · Vue 3 & TypeScript',
+    desc: '前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。专注遗留系统现代化，借助 AI、测试和代码评审快速交付。欢迎远程职位和自由职业合作。',
   },
   errorBoundary: { title: '出现问题。', retry: '重试' },
   nav: {
@@ -28,8 +28,8 @@ const translation: TranslationContent = {
   },
   about: {
     quote: '好的工作经过测试、审查并按时交付。',
-    bio: '我是 Ricardo Camilo，一名前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。后端我仍在学习，并通过自己的 Ruby on Rails 产品 DIA 进行实践。我也接受初级后端和全栈职位。',
-    details: '我使用 AI 代理、自动化测试和 CI 开展工作。',
+    bio: '我是 Ricardo Camilo，一名前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。我负责遗留系统的现代化改造，并通过 DIA 向全栈拓展，这是我用 Ruby on Rails 和 PostgreSQL 打造并在生产环境中运行的产品。',
+    details: '我用 AI 代理加快交付，同时亲自审查、测试并对每一行上线代码负责。',
     stats: { exp: '5+ 年', projects: '20+', eng: '英语 C1' },
     statsLabels: { exp: '经验', projects: '项目', eng: '熟练度' },
     portraitAlt: 'Ricardo Camilo 肖像',

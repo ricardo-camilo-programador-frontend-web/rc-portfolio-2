@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'رکارڈو کامیلو | فرنٹ اینڈ انجینئر',
-    desc: 'Vue.js، React اور TypeScript میں 5+ سال تجربہ رکھنے والا فرنٹ اینڈ ڈیولپر۔ Ruby on Rails پر DIA بنا رہا ہوں۔ ریموٹ ملازمت اور فری لانس کے لیے دستیاب۔',
+    title: 'رکارڈو کامیلو | فرنٹ اینڈ انجینئر · Vue 3 & TypeScript',
+    desc: 'Vue.js، React اور TypeScript میں 5+ سال تجربہ رکھنے والا فرنٹ اینڈ ڈیولپر۔ پرانے سسٹمز کو جدید بناتا ہوں اور AI، ٹیسٹ اور کوڈ ریویو کے ساتھ تیزی سے ڈیلیور کرتا ہوں۔ ریموٹ ملازمت اور فری لانس کے لیے دستیاب۔',
   },
   errorBoundary: { title: 'کچھ غلط ہو گیا۔', retry: 'دوبارہ کوشش کریں' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'اچھا کام جانچا، پرکھا اور مکمل کیا جاتا ہے۔',
-    bio: 'میں رکارڈو کامیلو ہوں، Vue.js، React اور TypeScript میں 5+ سال کا تجربہ رکھنے والا فرنٹ اینڈ ڈیولپر۔ بیک اینڈ ابھی سیکھ رہا ہوں، اور یہ کام Ruby on Rails پر بنے اپنے پروڈکٹ DIA میں عملی طور پر کرتا ہوں۔ ابتدائی سطح کی backend اور full stack ملازمتیں بھی قبول ہیں۔',
-    details: 'میں AI ایجنٹس، خودکار ٹیسٹ اور CI کے ساتھ کام کرتا ہوں۔',
+    bio: 'میں رکارڈو کامیلو ہوں، Vue.js، React اور TypeScript میں 5+ سال کا تجربہ رکھنے والا فرنٹ اینڈ ڈیولپر۔ میں پرانے (legacy) سسٹمز کو جدید بناتا ہوں اور DIA کے ذریعے full stack کی طرف بڑھ رہا ہوں، جو Ruby on Rails اور PostgreSQL پر میرا بنایا ہوا اور production میں چلنے والا پروڈکٹ ہے۔',
+    details:
+      'میں تیزی سے ڈیلیور کرنے کے لیے AI ایجنٹس استعمال کرتا ہوں، اور production میں جانے والی ہر لائن کا خود جائزہ لیتا، ٹیسٹ کرتا اور ذمہ داری لیتا ہوں۔',
     stats: { exp: '5+ سال', projects: '20+', eng: 'انگریزی C1' },
     statsLabels: { exp: 'تجربہ', projects: 'پروجیکٹس', eng: 'مہارت' },
     portraitAlt: 'ریکارڈو کامیلو کی تصویر',

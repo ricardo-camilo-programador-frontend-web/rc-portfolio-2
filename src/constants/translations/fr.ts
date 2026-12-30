@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | Ingénieur Frontend',
-    desc: 'Développeur frontend avec plus de 5 ans en Vue.js, React et TypeScript. Je construis DIA, un produit en Ruby on Rails. Ouvert aux postes à distance et au freelance.',
+    title: 'Ricardo Camilo | Ingénieur Frontend · Vue 3 & TypeScript',
+    desc: "Développeur frontend avec plus de 5 ans en Vue.js, React et TypeScript. Je modernise des systèmes legacy et je livre vite grâce à l'IA, aux tests et à la revue de code. Ouvert aux postes à distance et au freelance.",
   },
   errorBoundary: { title: 'Une erreur est survenue.', retry: 'Réessayer' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'Un bon travail est testé, relu et livré.',
-    bio: "Je suis Ricardo Camilo, développeur frontend avec plus de 5 ans d'expérience en Vue.js, React et TypeScript. J'apprends encore le backend, et je le fais par la pratique avec DIA, mon produit en Ruby on Rails. J'accepte aussi des postes débutants en backend et full stack.",
-    details: 'Je travaille avec des agents IA, des tests automatisés et la CI.',
+    bio: "Je suis Ricardo Camilo, développeur frontend avec plus de 5 ans d'expérience en Vue.js, React et TypeScript. Je modernise des systèmes legacy et j'élargis vers le full stack avec DIA, un produit en Ruby on Rails et PostgreSQL que j'ai construit et que je maintiens en production.",
+    details:
+      "J'utilise des agents IA pour livrer plus vite, et je relis, teste et assume chaque ligne qui part en production.",
     stats: { exp: '5+ ans', projects: '20+', eng: 'Anglais C1' },
     statsLabels: { exp: 'Expérience', projects: 'Projets', eng: 'Maîtrise' },
     portraitAlt: 'Portrait de Ricardo Camilo',

@@ -1,6 +1,6 @@
 import type { FC } from 'react'
 import type { FeaturedProject, Project, ProjectId } from '../types'
-import { lazy, memo, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, memo, Suspense, useCallback, useState } from 'react'
 import { env } from '../constants/env'
 import { FeaturedProjectCard } from './FeaturedProjectCard'
 import { ProjectCard } from './ProjectCard'
@@ -21,8 +21,6 @@ interface ProjectsProps {
   isRtl: boolean
 }
 
-const INITIAL_VISIBLE_COUNT = 6
-
 export const Projects: FC<ProjectsProps> = memo(
   ({
     title,
@@ -37,19 +35,12 @@ export const Projects: FC<ProjectsProps> = memo(
     projects,
     isRtl,
   }) => {
-    const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE_COUNT)
-    const loadMoreRef = useRef<HTMLDivElement | null>(null)
-
     const [modalState, setModalState] = useState<{
       isOpen: boolean
       image: string
       title: string
       category: string
     }>({ isOpen: false, image: '', title: '', category: '' })
-
-    const handleLoadMore = useCallback(() => {
-      setVisibleCount(prev => Math.min(prev + INITIAL_VISIBLE_COUNT, projects.length))
-    }, [projects.length])
 
     const handleOpenModal = useCallback((image: string, title: string, category: string) => {
       setModalState({ isOpen: true, image, title, category })
@@ -58,24 +49,6 @@ export const Projects: FC<ProjectsProps> = memo(
     const handleCloseModal = useCallback(() => {
       setModalState(prev => ({ ...prev, isOpen: false }))
     }, [])
-
-    useEffect(() => {
-      if (!loadMoreRef.current || visibleCount >= projects.length) return
-
-      const observer = new IntersectionObserver(
-        ([entry]) => {
-          if (entry.isIntersecting) {
-            handleLoadMore()
-          }
-        },
-        { threshold: 0.1, rootMargin: '100px' },
-      )
-
-      observer.observe(loadMoreRef.current)
-      return () => observer.disconnect()
-    }, [visibleCount, projects.length, handleLoadMore])
-
-    const visibleProjects = useMemo(() => projects.slice(0, visibleCount), [projects, visibleCount])
 
     return (
       <section
@@ -126,7 +99,7 @@ export const Projects: FC<ProjectsProps> = memo(
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
             dir={isRtl ? 'rtl' : 'ltr'}
           >
-            {visibleProjects.map((project: Project, _index: number) => (
+            {projects.map((project: Project) => (
               <ProjectCard
                 key={project.id}
                 project={project}
@@ -139,12 +112,6 @@ export const Projects: FC<ProjectsProps> = memo(
               />
             ))}
           </div>
-
-          {visibleCount < projects.length && (
-            <div ref={loadMoreRef} className="flex justify-center mt-12">
-              <div className="w-8 h-8 border-2 border-[#E5D5C0]/30 border-t-[#E5D5C0] rounded-full animate-spin" />
-            </div>
-          )}
         </div>
 
         <Suspense fallback={null}>

@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Рикардо Камило | Фронтенд-инженер',
-    desc: 'Фронтенд-разработчик с опытом более 5 лет в Vue.js, React и TypeScript. Создаю DIA, продукт на Ruby on Rails. Открыт для удалённой работы и фриланса.',
+    title: 'Рикардо Камило | Фронтенд-инженер · Vue 3 & TypeScript',
+    desc: 'Фронтенд-разработчик с опытом более 5 лет в Vue.js, React и TypeScript. Модернизирую legacy-системы и быстро доставляю результат с ИИ, тестами и код-ревью. Открыт для удалённой работы и фриланса.',
   },
   errorBoundary: { title: 'Что-то пошло не так.', retry: 'Попробовать снова' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'Хорошая работа протестирована, проверена и сдана.',
-    bio: 'Я Рикардо Камило, фронтенд-разработчик с опытом более 5 лет в Vue.js, React и TypeScript. Бэкенд я ещё изучаю, причём на практике, в DIA, моём продукте на Ruby on Rails. Также рассматриваю начальные позиции в backend и full stack.',
-    details: 'Работаю с ИИ-агентами, автотестами и CI.',
+    bio: 'Я Рикардо Камило, фронтенд-разработчик с опытом более 5 лет в Vue.js, React и TypeScript. Модернизирую legacy-системы и расширяюсь до full stack с DIA, продуктом на Ruby on Rails и PostgreSQL, который я создал и поддерживаю в продакшене.',
+    details:
+      'Использую ИИ-агентов, чтобы работать быстрее, а каждую строку, которая уходит в продакшен, сам проверяю, тестирую и отвечаю за неё.',
     stats: { exp: '5+ лет', projects: '20+', eng: 'Английский C1' },
     statsLabels: { exp: 'Опыт', projects: 'Проекты', eng: 'Владение' },
     portraitAlt: 'Портрет Рикардо Камило',
