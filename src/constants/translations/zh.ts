@@ -126,6 +126,7 @@ const translation: TranslationContent = {
     desc: '有职位或项目吗？告诉我您的需求，我会回复我能如何帮忙。',
     button: '给我发电子邮件',
     whatsapp: 'WhatsApp 联系我们',
+    whatsappMessage: '你好，Ricardo！我看了你的作品集，想聊聊一个职位或项目。',
   },
   footer: {
     rights: '版权所有。',

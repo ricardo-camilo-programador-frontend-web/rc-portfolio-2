@@ -26,9 +26,6 @@ export const env = {
   /** Contact */
   contactEmail: import.meta.env.VITE_CONTACT_EMAIL ?? '',
 
-  /** WhatsApp contact URL */
-  whatsappUrl: import.meta.env.VITE_WHATSAPP_URL ?? '',
-
   /** Analytics (defaults e fallbacks legados em src/lib/analytics/config.ts) */
   analytics: resolveAnalyticsConfig({
     clarityId: import.meta.env.VITE_CLARITY_ID,

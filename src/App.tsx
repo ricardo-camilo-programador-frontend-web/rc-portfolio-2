@@ -4,6 +4,7 @@ import type { TranslationContent } from './constants/translation-types'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react'
 import { Hero } from './components/Hero'
 import { Navigation } from './components/Navigation'
+import { buildWhatsAppUrl } from './constants/contact'
 import { FEATURED_PROJECT, PROJECTS, USER_PHOTO } from './constants/data'
 import { env } from './constants/env'
 import { LANGUAGES, type LanguageCode } from './constants/languages'
@@ -214,6 +215,7 @@ const App: FC<AppProps> = ({
     [langCode],
   )
   const isRtl = useMemo(() => ['ar', 'ur'].includes(langCode), [langCode])
+  const whatsappUrl = useMemo(() => buildWhatsAppUrl(t.cta.whatsappMessage), [t])
 
   return (
     <div
@@ -229,7 +231,7 @@ const App: FC<AppProps> = ({
         isLangOpen={isLangOpen}
         setIsLangOpen={setIsLangOpen}
         whatsappLabel={t.cta.whatsapp}
-        whatsappUrl={env.whatsappUrl}
+        whatsappUrl={whatsappUrl}
         menuLabel={t.nav.menu}
       />
 
@@ -307,7 +309,7 @@ const App: FC<AppProps> = ({
             description={t.cta.desc}
             button={t.cta.button}
             whatsapp={t.cta.whatsapp}
-            whatsappUrl={env.whatsappUrl}
+            whatsappUrl={whatsappUrl}
             isRtl={isRtl}
           />
         </Suspense>
