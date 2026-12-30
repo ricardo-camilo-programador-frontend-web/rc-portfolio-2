@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -5,8 +6,9 @@ import { createServer, loadEnv } from 'vite'
 
 /**
  * Gera, depois de `vite build`, uma página HTML por idioma com o SEO já no HTML
- * inicial (title, description, canonical, hreflang, Open Graph, JSON-LD) e um
- * dist/sitemap.xml com os alternates. O idioma padrão (pt) fica na raiz.
+ * inicial (title, description, canonical, hreflang, Open Graph, JSON-LD), a página
+ * inteira pré-renderizada pelo React dentro do #root e um dist/sitemap.xml com os
+ * alternates. O idioma padrão (pt) fica na raiz.
  *
  * Os valores de idioma e de URL vêm de src/ via o mesmo servidor do Vite,
  * para não duplicar a lista de idiomas nem o formato das URLs.
@@ -41,6 +43,21 @@ const OG_LOCALES = {
   it: 'it_IT',
 }
 const RTL_LANGUAGES = new Set(['ar', 'ur'])
+// Perfis usados quando as variáveis VITE_* não estão definidas no ambiente do build
+const FALLBACK_PROFILE_URLS = [
+  'https://www.linkedin.com/in/ricardo-camilo-programador-frontend-web-developer/',
+  'https://github.com/ricardo-camilo-programador-frontend-web',
+  'https://instagram.com/ricardo.camilo.dev/',
+]
+const PROFILE_ENV_KEYS = [
+  'VITE_LINKEDIN_URL',
+  'VITE_GITHUB_URL',
+  'VITE_X_URL',
+  'VITE_YOUTUBE_URL',
+  'VITE_WORKANA_URL',
+  'VITE_99FREELAS_URL',
+  'VITE_INSTAGRAM_URL',
+]
 
 const escapeHtml = value =>
   value
@@ -51,7 +68,7 @@ const escapeHtml = value =>
 
 const serializeJsonLd = value => JSON.stringify(value, null, 2).replaceAll('<', '\\u003c')
 
-const loadSourceModules = async () => {
+const withSourceModules = async run => {
   const server = await createServer({
     configFile: false,
     root: PROJECT_ROOT,
@@ -63,6 +80,8 @@ const loadSourceModules = async () => {
   try {
     const languages = await server.ssrLoadModule('/src/constants/languages.ts')
     const languagePath = await server.ssrLoadModule('/src/lib/language-path.ts')
+    const data = await server.ssrLoadModule('/src/constants/data.ts')
+    const { renderPage } = await server.ssrLoadModule('/src/prerender.tsx')
     const translations = new Map()
     for (const language of languages.LANGUAGES) {
       const { default: translation } = await server.ssrLoadModule(
@@ -73,33 +92,83 @@ const loadSourceModules = async () => {
       }
       translations.set(language.code, translation)
     }
-    return {
+    return await run({
       languages: languages.LANGUAGES,
       getLanguageUrl: languagePath.getLanguageUrl,
+      projects: [data.FEATURED_PROJECT, ...data.PROJECTS],
+      renderPage,
       translations,
-    }
+    })
   } finally {
     await server.close()
   }
 }
 
-const buildHeadTags = ({ language, title, desc, urls, ogImageUrl, siteUrl }) => {
+/** `@handle` a partir de uma URL do X/Twitter, ou `null` se a URL não tiver um perfil. */
+const getXHandle = xUrl => {
+  try {
+    const { hostname, pathname } = new URL(xUrl)
+    if (!/^(www\.)?(x|twitter)\.com$/.test(hostname)) return null
+    const handle = pathname.split('/').find(Boolean)
+    return handle && /^\w{1,15}$/.test(handle) ? `@${handle}` : null
+  } catch {
+    return null
+  }
+}
+
+/** Data do último commit (AAAA-MM-DD); sem git, a data do build. */
+const getLastModifiedDate = () => {
+  try {
+    const date = execFileSync('git', ['log', '-1', '--format=%cs'], {
+      cwd: PROJECT_ROOT,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim()
+    if (/^\d{4}-\d{2}-\d{2}$/.test(date)) return date
+  } catch {
+    // sem git no ambiente de build
+  }
+  return new Date().toISOString().slice(0, 10)
+}
+
+const buildHeadTags = ({
+  language,
+  translation,
+  urls,
+  ogImageUrl,
+  siteUrl,
+  profileUrls,
+  xHandle,
+  projects,
+}) => {
+  const { title, desc } = translation.seo
   const url = urls[language.code]
+  const personId = `${siteUrl}/#person`
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
+        '@type': 'ProfilePage',
+        '@id': `${url}#profile`,
+        url,
+        name: title,
+        description: desc,
+        inLanguage: language.code,
+        isPartOf: { '@id': `${siteUrl}/#website` },
+        mainEntity: { '@id': personId },
+        hasPart: projects.map(project => ({ '@id': `${siteUrl}/#project-${project.id}` })),
+      },
+      {
         '@type': 'Person',
-        '@id': `${siteUrl}/#person`,
+        '@id': personId,
         name: 'Ricardo Camilo',
         url: `${siteUrl}/`,
         image: `${siteUrl}/images/ricardo-camilo-portfolio-hero.webp`,
+        jobTitle: translation.hero.title,
         description: desc,
-        sameAs: [
-          'https://www.linkedin.com/in/ricardo-camilo-programador-frontend-web-developer/',
-          'https://github.com/ricardo-camilo-programador-frontend-web',
-          'https://instagram.com/ricardo.camilo.dev/',
-        ],
+        address: { '@type': 'PostalAddress', addressCountry: 'BR' },
+        knowsLanguage: ['pt-BR', 'en'],
+        sameAs: profileUrls,
         knowsAbout: [
           'Vue.js',
           'TypeScript',
@@ -113,13 +182,25 @@ const buildHeadTags = ({ language, title, desc, urls, ogImageUrl, siteUrl }) => 
         ],
         worksFor: { '@type': 'Organization', name: 'Consir Informática' },
       },
+      ...projects.map(project => ({
+        '@type': 'CreativeWork',
+        '@id': `${siteUrl}/#project-${project.id}`,
+        name: project.title,
+        url: project.link,
+        image: `${siteUrl}${project.image}`,
+        description: translation.work.projects[project.id],
+        keywords: project.tags.join(', '),
+        dateCreated: project.year,
+        inLanguage: language.code,
+        author: { '@id': personId },
+      })),
       {
         '@type': 'WebSite',
         '@id': `${siteUrl}/#website`,
         url: `${siteUrl}/`,
         name: 'Ricardo Camilo Portfolio',
         description: desc,
-        publisher: { '@id': `${siteUrl}/#person` },
+        publisher: { '@id': personId },
         inLanguage: language.code,
       },
     ],
@@ -149,8 +230,12 @@ const buildHeadTags = ({ language, title, desc, urls, ogImageUrl, siteUrl }) => 
     `<meta property="og:image:alt" content="${escapeHtml(title)}">`,
     '<meta name="twitter:card" content="summary_large_image">',
     `<meta name="twitter:url" content="${escapeHtml(url)}">`,
-    '<meta name="twitter:site" content="@ricardocamilo">',
-    '<meta name="twitter:creator" content="@ricardocamilo">',
+    ...(xHandle
+      ? [
+          `<meta name="twitter:site" content="${escapeHtml(xHandle)}">`,
+          `<meta name="twitter:creator" content="${escapeHtml(xHandle)}">`,
+        ]
+      : []),
     `<meta name="twitter:title" content="${escapeHtml(title)}">`,
     `<meta name="twitter:description" content="${escapeHtml(desc)}">`,
     `<meta name="twitter:image" content="${escapeHtml(ogImageUrl)}">`,
@@ -159,17 +244,16 @@ const buildHeadTags = ({ language, title, desc, urls, ogImageUrl, siteUrl }) => 
   ].join('\n    ')
 }
 
-const buildPageHtml = ({ template, language, translation, urls, siteUrl, ogImageUrl }) => {
-  const { title, desc } = translation.seo
+const buildPageHtml = ({ template, language, appHtml, headOptions }) => {
   const htmlTag = `<html lang="${DEFAULT_LANGUAGE}"`
   if (!template.includes(htmlTag)) throw new Error(`index.html is missing "${htmlTag}"`)
   if (!template.includes('<div id="root"></div>'))
     throw new Error('index.html is missing <div id="root"></div>')
 
   const dir = RTL_LANGUAGES.has(language.code) ? ' dir="rtl"' : ''
-  const headTags = buildHeadTags({ language, title, desc, urls, ogImageUrl, siteUrl })
-  // Conteúdo inicial para crawlers; o React substitui o #root ao montar.
-  const initialContent = `<div id="root"><main id="main-content"><h1>${escapeHtml(title)}</h1><p>${escapeHtml(desc)}</p></main></div>`
+  const headTags = buildHeadTags({ language, ...headOptions })
+  // Página inteira para crawlers e prévias de link; o React hidrata este HTML no navegador.
+  const initialContent = `<div id="root">${appHtml}</div>`
 
   const start = template.indexOf(SEO_START)
   const end = template.indexOf(SEO_END)
@@ -185,8 +269,7 @@ const buildPageHtml = ({ template, language, translation, urls, siteUrl, ogImage
     .replace('<div id="root"></div>', () => initialContent)
 }
 
-const buildSitemap = ({ languages, urls }) => {
-  const lastmod = new Date().toISOString().slice(0, 10)
+const buildSitemap = ({ languages, urls, lastmod }) => {
   const defaultUrl = urls[DEFAULT_LANGUAGE]
   const entries = languages.map(language => {
     const alternates = [
@@ -227,31 +310,51 @@ const main = async () => {
   const siteUrl = (configuredSiteUrl || DEFAULT_SITE_URL).replace(/\/+$/, '')
   const ogImageUrl = `${siteUrl}/og-image.png`
 
-  const { languages, getLanguageUrl, translations } = await loadSourceModules()
-  const urls = Object.fromEntries(
-    languages.map(language => [language.code, getLanguageUrl(siteUrl, language.code)]),
-  )
+  const profileUrls = PROFILE_ENV_KEYS.map(key => env[key]?.trim()).filter(Boolean)
+  const xHandle = getXHandle(env.VITE_X_URL?.trim() ?? '')
   const template = await readFile(join(DIST_DIR, 'index.html'), 'utf8')
 
-  for (const language of languages) {
-    const html = buildPageHtml({
-      template,
-      language,
-      translation: translations.get(language.code),
-      urls,
-      siteUrl,
-      ogImageUrl,
-    })
-    const outputPath =
-      language.code === DEFAULT_LANGUAGE
-        ? join(DIST_DIR, 'index.html')
-        : join(DIST_DIR, language.code, 'index.html')
-    await mkdir(dirname(outputPath), { recursive: true })
-    await writeFile(outputPath, html)
-  }
-
-  await writeFile(join(DIST_DIR, 'sitemap.xml'), buildSitemap({ languages, urls }))
-  console.log(`✅ SEO pages generated for ${languages.length} languages (${siteUrl})`)
+  const languageCount = await withSourceModules(
+    async ({ languages, getLanguageUrl, projects, renderPage, translations }) => {
+      const urls = Object.fromEntries(
+        languages.map(language => [language.code, getLanguageUrl(siteUrl, language.code)]),
+      )
+      for (const language of languages) {
+        const translation = translations.get(language.code)
+        const appHtml = await renderPage(language.code, translation)
+        if (!appHtml.includes('id="main-content"'))
+          throw new Error(`Pre-render of "${language.code}" has no #main-content`)
+        if (appHtml.includes('<template'))
+          throw new Error(`Pre-render of "${language.code}" left a Suspense boundary pending`)
+        const html = buildPageHtml({
+          template,
+          language,
+          appHtml,
+          headOptions: {
+            translation,
+            urls,
+            ogImageUrl,
+            siteUrl,
+            profileUrls: profileUrls.length > 0 ? profileUrls : FALLBACK_PROFILE_URLS,
+            xHandle,
+            projects,
+          },
+        })
+        const outputPath =
+          language.code === DEFAULT_LANGUAGE
+            ? join(DIST_DIR, 'index.html')
+            : join(DIST_DIR, language.code, 'index.html')
+        await mkdir(dirname(outputPath), { recursive: true })
+        await writeFile(outputPath, html)
+      }
+      await writeFile(
+        join(DIST_DIR, 'sitemap.xml'),
+        buildSitemap({ languages, urls, lastmod: getLastModifiedDate() }),
+      )
+      return languages.length
+    },
+  )
+  console.log(`✅ SEO pages generated for ${languageCount} languages (${siteUrl})`)
 }
 
 main().catch(error => {

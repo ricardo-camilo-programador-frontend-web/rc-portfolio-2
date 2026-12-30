@@ -1,5 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/webpro/knip/main/knip.schema.json",
+  "entry": ["src/prerender.tsx"],
   "ignoreExportsUsedInFile": {
     "interface": true,
     "type": true

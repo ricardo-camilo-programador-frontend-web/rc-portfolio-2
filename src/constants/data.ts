@@ -66,7 +66,6 @@ export const PROJECTS: Array<Project> = [
     link: 'https://breath-natural-nextjs-chronicles.netlify.app',
     year: '2025',
   },
-  // Os itens abaixo só aparecem ao rolar: Projects revela a lista aos poucos.
   {
     id: 'food-hut',
     title: 'Food Hut',
