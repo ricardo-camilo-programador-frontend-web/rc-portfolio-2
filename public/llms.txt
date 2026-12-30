@@ -1,8 +1,12 @@
-# Ricardo Camilo — Senior Frontend Developer Portfolio
+# Ricardo Camilo — Frontend Developer Portfolio
 
-> Portfolio of Ricardo Camilo, a Senior Frontend Developer with 6+ years of experience specializing in Vue.js, TypeScript, React, and modern frontend architecture.
+> Portfolio of Ricardo Camilo, a frontend developer with 5+ years of experience in Vue.js, React and TypeScript, now growing into full stack.
 
-Ricardo builds performant, accessible, and scalable web applications. Expert in Vue 3, Nuxt, Next.js, React, and TypeScript. Strong background in PWA development, performance optimization, and component-driven architecture. Based in Brazil, working remotely for international clients.
+Ricardo is open to remote roles and freelance work, including entry-level backend and full stack positions. Works with AI agents, automated tests and CI. Based in Brazil.
+
+## Main project
+
+- [DIA — Dreams In Abyss](https://dreams-in-abyss.up.railway.app/conexoes): Dream journal and community, private by default, built with Ruby on Rails and PostgreSQL
 
 ## Sections
 

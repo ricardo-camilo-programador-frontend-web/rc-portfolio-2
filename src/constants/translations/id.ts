@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Insinyur Frontend',
-    desc: 'Insinyur Frontend & Spesialis Vue.js/TypeScript dengan pengalaman 6+ tahun. Ahli dalam Vue 3, React, dan Next.js.',
+    desc: 'Developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Sedang membangun DIA, produk Ruby on Rails. Terbuka untuk kerja jarak jauh dan freelance.',
   },
   errorBoundary: { title: 'Terjadi kesalahan.', retry: 'Coba lagi' },
   nav: {
@@ -21,18 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Insinyur Frontend',
-    subtitle: '& Spesialis Vue.js',
-    desc: '6+ tahun pengalaman mengubah tantangan bisnis menjadi solusi digital berdampak tinggi. Ahli dalam Vue.js, TypeScript, dan arsitektur performa ekstrem.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: '5+ tahun membuat antarmuka dengan Vue.js, React, dan TypeScript. Kini berkembang ke full stack dengan membangun DIA, produk saya sendiri.',
     cta: 'Mari Bicara',
-    badge: 'Tersedia untuk Freelance',
+    badge: 'Terbuka untuk kerja remote & freelance',
   },
   about: {
-    quote: 'Keunggulan teknis adalah hasil dari niat dan eksekusi yang sempurna.',
-    bio: 'Saya Ricardo Camilo, Pengembang Frontend dengan pengalaman 6+ tahun. Saya mengkhususkan diri dalam Vue.js dan TypeScript, menggabungkan keahlian teknis yang solid dengan disiplin luar biasa untuk memberikan solusi berkualitas tinggi.',
-    details:
-      'Profil DISC: Investigator — Fokus pada presisi teknis dan solusi yang dapat diskalakan.',
-    stats: { exp: '6+ Tahun', projects: '20+ Dikirimkan', eng: 'Bahasa Inggris C1' },
-    statsLabels: { exp: 'Pengalaman', projects: 'Buatan tangan', eng: 'Kemahiran' },
+    quote: 'Pekerjaan yang baik itu diuji, ditinjau, dan diselesaikan.',
+    bio: 'Saya Ricardo Camilo, developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Saya masih belajar backend, langsung lewat praktik di DIA, produk saya yang dibuat dengan Ruby on Rails. Saya juga terbuka untuk posisi backend dan full stack tingkat awal.',
+    details: 'Saya bekerja dengan agen AI, pengujian otomatis, dan CI.',
+    stats: { exp: '5+ Tahun', projects: '20+', eng: 'Bahasa Inggris C1' },
+    statsLabels: { exp: 'Pengalaman', projects: 'Proyek', eng: 'Kemahiran' },
     portraitAlt: 'Potret Ricardo Camilo',
   },
   services: {
@@ -46,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Performa & SEO',
-      desc: 'Optimasi ekstrem untuk memastikan pemuatan instan dan visibilitas organik maksimal.',
+      desc: 'Halaman yang cepat, mudah diakses, dan mudah ditemukan di mesin pencari.',
     },
   },
   skills: { title: 'Teknologi', subtitle: '& Alat' },
@@ -57,7 +56,19 @@ const translation: TranslationContent = {
     viewProject: 'Lihat Proyek',
     viewFullSize: 'Lihat ukuran penuh',
     projectCategory: 'Kategori proyek',
-    comingSoon: 'Segera',
+    featured: 'Proyek utama',
+    projects: {
+      dia: 'Proyek utama saya: jurnal dan komunitas mimpi yang privat secara bawaan. Menampilkan hubungan antar mimpi dan menawarkan refleksi dengan AI. Dibuat dengan Ruby on Rails dan PostgreSQL, dengan pengujian otomatis dan CI.',
+      'itu-pneus': 'Situs toko ban, berisi layanan, penawaran, dan kontak.',
+      'edificio-canada': 'Landing page gedung hunian di Belo Horizonte, Brasil.',
+      'pomodoro-claw': 'Timer Pomodoro yang memberi satu koleksi untuk setiap sesi selesai.',
+      'tree-ascension': 'Game idle tower defense berbasis Canvas, dimainkan di browser.',
+      savana: 'Studi toko hewan dalam dua bahasa, dengan keranjang dan state global.',
+      'breath-natural': 'Studi toko tanaman dengan keranjang, terjemahan, dan data dari API.',
+      'food-hut': 'Landing page pesan antar makanan, studi dari desain Figma.',
+      ambrosia:
+        'Artikel interaktif tentang satu varietas apel, ditulis dalam Rust dan dikompilasi ke WebAssembly.',
+    },
   },
   career: {
     title: 'Riwayat',
@@ -69,7 +80,7 @@ const translation: TranslationContent = {
         period: 'Nov 2025 — Sekarang',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Kepemimpinan teknis dalam memodernisasi sistem manajemen serikat pekerja legacy ke Vue.js 3 + TypeScript. Implementasi arsitektur berbasis store dengan Pinia dan PWA.',
+        desc: 'Migrasi sistem internal lama ke Vue 3 dan TypeScript, dengan Pinia dan PWA. Saya memakai agen AI setiap hari, didukung pengujian dan CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -77,15 +88,15 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Nov 2025',
         company: 'Consir Informática',
         role: 'Frontend Engineer Mid',
-        desc: 'Rekayasa sistem enterprise yang scalable dengan fokus pada Vue.js, TypeScript, dan pemeliharaan tingkat tinggi.',
+        desc: 'Pengembangan dan pemeliharaan sistem perusahaan dengan Vue.js dan TypeScript.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Jan 2025 — Jul 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Konsultan Frontend',
-        desc: 'Kepemimpinan teknis pada proyek berdampak tinggi (Itu Pneus, RvOne, Cajuscript) dengan fokus pada konversi dan performa.',
+        desc: 'Situs dan alat untuk klien seperti Itu Pneus dan RvOne, dengan perhatian pada performa dan SEO.',
         tags: ['Next.js 15', 'SEO', 'Konsultansi'],
       },
       {
@@ -116,7 +127,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Tingkatkan',
     subtitle: 'Produk Digital Anda',
-    desc: 'Siap berkolaborasi dengan merek yang mencari rekayasa elegan dan desain kelas dunia.',
+    desc: 'Punya lowongan atau proyek? Ceritakan kebutuhan Anda dan saya akan menjawab bagaimana saya bisa membantu.',
     button: 'Email Saya',
     whatsapp: 'WhatsApp',
   },

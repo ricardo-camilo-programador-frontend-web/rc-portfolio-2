@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | フロントエンドエンジニア',
-    desc: '6 年以上の経験を持つフロントエンドエンジニアおよび Vue.js/TypeScript スペシャリスト。Vue 3、React、Next.js のエキスパート。',
+    desc: 'Vue.js、React、TypeScript の経験 5 年以上のフロントエンド開発者。Ruby on Rails で DIA を開発中。リモート勤務とフリーランス案件を歓迎します。',
   },
   errorBoundary: { title: '問題が発生しました。', retry: 'もう一度試す' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'フロントエンドエンジニア',
-    subtitle: 'および Vue.js スペシャリスト',
-    desc: 'ビジネスの課題を影響力の大きいデジタルソリューションに変換する 6 年以上の経験。Vue.js、TypeScript、極限のパフォーマンスアーキテクチャのエキスパート。',
+    subtitle: 'Vue.js & TypeScript',
+    desc: 'Vue.js、React、TypeScript で 5 年以上 UI を開発。現在は自分のプロダクト DIA を作りながらフルスタックを目指しています。',
     cta: '相談する',
-    badge: 'フリーランス案件対応可能',
+    badge: 'リモート勤務・フリーランス募集中',
   },
   about: {
-    quote: '技術的卓越性は、意図と完璧な実行の結果である。',
-    bio: 'Ricardo Camilo と申します。6 年以上の経験を持つフロントエンドデベロッパーです。Vue.js と TypeScript を専門とし、確かな技術的専門知識と並外れた規律を組み合わせて、高品質なソリューションを提供します。',
-    details: 'DISC プロファイル：調査官タイプ—技術的な精度とスケーラブルなソリューションに注力。',
-    stats: { exp: '6 年以上', projects: '20+ 納品済み', eng: '英語 C1' },
-    statsLabels: { exp: '経験', projects: '手作り', eng: '習熟度' },
+    quote: '良い仕事は、テストされ、確認され、きちんと届けられる。',
+    bio: 'Ricardo Camilo です。Vue.js、React、TypeScript の経験が 5 年以上あるフロントエンド開発者です。バックエンドはまだ学習中で、Ruby on Rails で作っている自分のプロダクト DIA で実践しています。初級のバックエンドやフルスタックの仕事も歓迎します。',
+    details: 'AI エージェント、自動テスト、CI を使って開発しています。',
+    stats: { exp: '5 年以上', projects: '20+', eng: '英語 C1' },
+    statsLabels: { exp: '経験', projects: 'プロジェクト', eng: '習熟度' },
     portraitAlt: 'リカルド・カミロのポートレート',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'パフォーマンスと SEO',
-      desc: '即時読み込みと最大のオーガニック可視性を確保する極限の最適化。',
+      desc: '速く、アクセシブルで、検索エンジンで見つけやすいページ。',
     },
   },
   skills: { title: 'テクノロジー', subtitle: '& ツール' },
@@ -56,7 +56,19 @@ const translation: TranslationContent = {
     viewProject: 'プロジェクトを見る',
     viewFullSize: 'フルサイズ表示',
     projectCategory: 'プロジェクトカテゴリ',
-    comingSoon: '近日公開',
+    featured: 'メインプロジェクト',
+    projects: {
+      dia: '私のメインプロジェクト。初期設定で非公開の夢日記とコミュニティです。夢どうしのつながりを表示し、AI による考察を提供します。Ruby on Rails と PostgreSQL で開発し、自動テストと CI を備えています。',
+      'itu-pneus': 'タイヤ販売店のサイト。サービス、特価情報、問い合わせ先を掲載。',
+      'edificio-canada': 'ブラジル、ベロオリゾンテの集合住宅のランディングページ。',
+      'pomodoro-claw': 'セッションを終えるたびにコレクションが増えるポモドーロタイマー。',
+      'tree-ascension': 'Canvas で描いた、ブラウザで遊べる放置系タワーディフェンス。',
+      savana: 'カートとグローバルステートを備えた、2 言語対応ペットショップの学習作品。',
+      'breath-natural': 'カート、翻訳、API データを備えた植物ショップの学習作品。',
+      'food-hut': 'Figma のデザインから作った、フードデリバリーのランディングページの学習作品。',
+      ambrosia:
+        'りんごの品種を紹介するインタラクティブな記事。Rust で書き、WebAssembly にコンパイル。',
+    },
   },
   career: {
     title: '職歴',
@@ -68,7 +80,7 @@ const translation: TranslationContent = {
         period: '2025年11月 — 現在',
         company: 'Consir Informática',
         role: 'フロントエンドエンジニア',
-        desc: 'レガシーな労働組合管理システムのVue.js 3 + TypeScriptへのモダン化における技術リーダーシップ。PiniaとPWAを使用したストアベースアーキテクチャの実装。',
+        desc: '社内の旧システムを Pinia と PWA を使って Vue 3 と TypeScript へ移行。テストと CI で確認しながら、日常的に AI エージェントを活用しています。',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +88,15 @@ const translation: TranslationContent = {
         period: '2025年7月 — 2025年11月',
         company: 'Consir Informática',
         role: 'ミドルフロントエンドエンジニア',
-        desc: 'Vue.js、TypeScript、高レベルな保守に焦点を当てたスケーラブルなエンタープライズシステムエンジニアリング。',
+        desc: 'Vue.js と TypeScript による業務システムの開発と保守。',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: '2025年1月 — 2025年7月',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'フロントエンドコンサルタント',
-        desc: 'コンバージョンとパフォーマンスに焦点を当てた高インパクトプロジェクト（Itu Pneus、RvOne、Cajuscript）での技術リーダーシップ。',
+        desc: 'Itu Pneus や RvOne などのクライアント向けに、パフォーマンスと SEO に配慮したサイトやツールを制作。',
         tags: ['Next.js 15', 'SEO', 'コンサルティング'],
       },
       {
@@ -115,7 +127,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'デジタルプロダクトを',
     subtitle: 'アップグレード',
-    desc: 'エレガントなエンジニアリングとワールドクラスのデザインを求めるブランドとの協力準備ができています。',
+    desc: '求人やプロジェクトがありますか？必要なことを教えてください。お手伝いできる内容をお返事します。',
     button: 'メールを送信',
     whatsapp: 'WhatsApp で連絡',
   },

@@ -1,12 +1,26 @@
+export type ProjectId =
+  | 'dia'
+  | 'itu-pneus'
+  | 'edificio-canada'
+  | 'pomodoro-claw'
+  | 'tree-ascension'
+  | 'savana'
+  | 'breath-natural'
+  | 'food-hut'
+  | 'ambrosia'
+
+/** A descrição de cada projeto fica nas traduções (`work.projects`), por idioma. */
 export interface Project {
-  id: string
+  id: ProjectId
   title: string
   category: string
-  description: string
   image: string
   tags: Array<string>
   link: string
-  metrics?: string
-  comingSoon?: boolean
-  year?: string
+  year: string
+}
+
+export interface FeaturedProject extends Project {
+  /** Telas extras, abertas em tamanho completo ao clicar. */
+  gallery: Array<string>
 }

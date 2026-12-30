@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Frontend-Ingenieur',
-    desc: 'Frontend-Ingenieur und Vue.js/TypeScript-Spezialist mit über 6 Jahren Erfahrung. Experte für Vue 3, React und Next.js.',
+    desc: 'Frontend-Entwickler mit über 5 Jahren in Vue.js, React und TypeScript. Ich baue DIA, ein Produkt mit Ruby on Rails. Offen für Remote-Stellen und Freelance.',
   },
   errorBoundary: { title: 'Etwas ist schiefgelaufen.', retry: 'Erneut versuchen' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Frontend-Ingenieur',
-    subtitle: 'und Vue.js-Spezialist',
-    desc: 'Über 6 Jahre Erfahrung darin, geschäftliche Herausforderungen in digitale Lösungen mit hoher Wirkung zu verwandeln. Experte für Vue.js, TypeScript und extreme Performance-Architekturen.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: 'Über 5 Jahre Oberflächen mit Vue.js, React und TypeScript. Mit DIA, meinem eigenen Produkt, entwickle ich mich Richtung Full Stack.',
     cta: 'Gespräch führen',
-    badge: 'Verfügbar für Freelance',
+    badge: 'Offen für Remote-Stellen & Freelance',
   },
   about: {
-    quote: 'Technische Exzellenz ist das Ergebnis von Absicht und makelloser Ausführung.',
-    bio: 'Ich bin Ricardo Camilo, Frontend-Entwickler mit über 6 Jahren Erfahrung. Ich spezialisiere mich auf Vue.js und TypeScript und kombiniere fundierte technische Expertise mit außergewöhnlicher Disziplin für hochwertige Lösungen.',
-    details: 'DISC-Profil: Investigator — Fokus auf technische Präzision und skalierbare Lösungen.',
-    stats: { exp: '6+ Jahre', projects: '20+ geliefert', eng: 'Englisch C1' },
-    statsLabels: { exp: 'Erfahrung', projects: 'Handgefertigt', eng: 'Kompetenz' },
+    quote: 'Gute Arbeit ist getestet, geprüft und geliefert.',
+    bio: 'Ich bin Ricardo Camilo, Frontend-Entwickler mit über 5 Jahren Erfahrung in Vue.js, React und TypeScript. Backend lerne ich noch, und zwar praktisch mit DIA, meinem Produkt in Ruby on Rails. Ich bin auch offen für Einstiegsstellen im Backend und Full Stack.',
+    details: 'Ich arbeite mit KI-Agenten, automatisierten Tests und CI.',
+    stats: { exp: '5+ Jahre', projects: '20+', eng: 'Englisch C1' },
+    statsLabels: { exp: 'Erfahrung', projects: 'Projekte', eng: 'Kompetenz' },
     portraitAlt: 'Porträt von Ricardo Camilo',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Performance & SEO',
-      desc: 'Extreme Optimierung für sofortiges Laden und maximale organische Sichtbarkeit.',
+      desc: 'Schnelle, barrierefreie Seiten, die in Suchmaschinen leicht zu finden sind.',
     },
   },
   skills: { title: 'Technologien', subtitle: '& Werkzeuge' },
@@ -56,7 +56,20 @@ const translation: TranslationContent = {
     viewProject: 'Projekt ansehen',
     viewFullSize: 'Vollständige Größe anzeigen',
     projectCategory: 'Projektkategorie',
-    comingSoon: 'Demnächst',
+    featured: 'Hauptprojekt',
+    projects: {
+      dia: 'Mein Hauptprojekt: ein Traumtagebuch mit Community, standardmäßig privat. Es zeigt Verbindungen zwischen Träumen und bietet KI-Reflexionen. Gebaut mit Ruby on Rails und PostgreSQL, mit automatisierten Tests und CI.',
+      'itu-pneus': 'Website eines Reifenhändlers mit Leistungen, Angeboten und Kontakt.',
+      'edificio-canada': 'Landingpage für ein Wohngebäude in Belo Horizonte, Brasilien.',
+      'pomodoro-claw': 'Pomodoro-Timer, bei dem jede beendete Sitzung ein Sammelstück bringt.',
+      'tree-ascension': 'Idle-Tower-Defense-Spiel auf Canvas, direkt im Browser spielbar.',
+      savana: 'Tierbedarf-Shop als Studie in zwei Sprachen, mit Warenkorb und globalem State.',
+      'breath-natural':
+        'Pflanzenshop als Studie mit Warenkorb, Übersetzungen und Daten aus einer API.',
+      'food-hut': 'Landingpage für Essenslieferung, eine Studie nach einem Figma-Design.',
+      ambrosia:
+        'Interaktiver Artikel über eine Apfelsorte, in Rust geschrieben und zu WebAssembly kompiliert.',
+    },
   },
   career: {
     title: 'Beruflicher',
@@ -68,7 +81,7 @@ const translation: TranslationContent = {
         period: 'Nov 2025 — Heute',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Technische Führung bei der Modernisierung eines Legacy-Gewerkschaftsmanagementsystems zu Vue.js 3 + TypeScript. Implementierung einer Store-basierten Architektur mit Pinia und PWA.',
+        desc: 'Migration eines internen Altsystems zu Vue 3 und TypeScript, mit Pinia und PWA. Ich nutze täglich KI-Agenten, abgesichert durch Tests und CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +89,15 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Nov 2025',
         company: 'Consir Informática',
         role: 'Mid Frontend Engineer',
-        desc: 'Skalierbare Enterprise-Systementwicklung mit Fokus auf Vue.js, TypeScript und High-Level-Wartung.',
+        desc: 'Entwicklung und Wartung von Unternehmenssystemen mit Vue.js und TypeScript.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Jan 2025 — Jul 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Frontend Consultant',
-        desc: 'Technische Führung bei Hochrisikoprojekten (Itu Pneus, RvOne, Cajuscript) mit Fokus auf Conversion und Performance.',
+        desc: 'Websites und Tools für Kunden wie Itu Pneus und RvOne, mit Blick auf Performance und SEO.',
         tags: ['Next.js 15', 'SEO', 'Consultancy'],
       },
       {
@@ -115,7 +128,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Verbessern Sie Ihr',
     subtitle: 'digitales Produkt',
-    desc: 'Bereit zur Zusammenarbeit mit Marken, die elegante Technik und Weltklasse-Design suchen.',
+    desc: 'Haben Sie eine Stelle oder ein Projekt? Sagen Sie mir, was Sie brauchen, und ich antworte, wie ich helfen kann.',
     button: 'E-Mail senden',
     whatsapp: 'WhatsApp',
   },

@@ -1,3 +1,5 @@
+import type { ProjectId } from '../types'
+
 export interface TranslationContent {
   seo: { title: string; desc: string }
   errorBoundary: { title: string; retry: string }
@@ -36,7 +38,8 @@ export interface TranslationContent {
     viewProject: string
     viewFullSize: string
     projectCategory: string
-    comingSoon: string
+    featured: string
+    projects: Record<ProjectId, string>
   }
   career: {
     title: string

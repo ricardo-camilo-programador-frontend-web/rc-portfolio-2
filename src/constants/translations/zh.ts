@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | 前端工程师',
-    desc: '拥有 6 年以上经验的前端工程师和 Vue.js/TypeScript 专家。精通 Vue 3、React 和 Next.js。',
+    desc: '前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。正在用 Ruby on Rails 开发产品 DIA。欢迎远程职位和自由职业合作。',
   },
   errorBoundary: { title: '出现问题。', retry: '重试' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: '前端工程师',
-    subtitle: '和 Vue.js 专家',
-    desc: '6 年以上将业务挑战转化为高影响力数字解决方案的经验。精通 Vue.js、TypeScript 和极致性能架构。',
+    subtitle: 'Vue.js & TypeScript',
+    desc: '5 年以上使用 Vue.js、React 和 TypeScript 构建界面的经验。目前通过开发自己的产品 DIA 向全栈发展。',
     cta: '联系我们',
-    badge: '可接自由职业项目',
+    badge: '可接受远程职位和自由职业',
   },
   about: {
-    quote: '技术卓越源于用心和完美的执行。',
-    bio: '我是 Ricardo Camilo，拥有 6 年以上经验的前端开发人员。我专注于 Vue.js 和 TypeScript，将扎实的技术专长与非凡的纪律性相结合，提供高质量的解决方案。',
-    details: 'DISC _profile：研究者——专注于技术精确性和可扩展解决方案。',
-    stats: { exp: '6+ 年', projects: '20+ 已交付', eng: '英语 C1' },
-    statsLabels: { exp: '经验', projects: '手工打造', eng: '熟练度' },
+    quote: '好的工作经过测试、审查并按时交付。',
+    bio: '我是 Ricardo Camilo，一名前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。后端我仍在学习，并通过自己的 Ruby on Rails 产品 DIA 进行实践。我也接受初级后端和全栈职位。',
+    details: '我使用 AI 代理、自动化测试和 CI 开展工作。',
+    stats: { exp: '5+ 年', projects: '20+', eng: '英语 C1' },
+    statsLabels: { exp: '经验', projects: '项目', eng: '熟练度' },
     portraitAlt: 'Ricardo Camilo 肖像',
   },
   services: {
@@ -43,7 +43,7 @@ const translation: TranslationContent = {
       title: '遗留系统现代化',
       desc: '擅长将遗留系统迁移到 Vue 3 和 TypeScript 等现代技术栈。',
     },
-    s3: { title: '性能和 SEO', desc: '极致优化，确保即时加载和最大有机可见度。' },
+    s3: { title: '性能和 SEO', desc: '快速、无障碍、易于被搜索引擎找到的页面。' },
   },
   skills: { title: '技术', subtitle: '栈' },
   work: {
@@ -53,7 +53,18 @@ const translation: TranslationContent = {
     viewProject: '查看项目',
     viewFullSize: '查看全尺寸',
     projectCategory: '项目类别',
-    comingSoon: '即将推出',
+    featured: '主要项目',
+    projects: {
+      dia: '我的主要项目：默认私密的梦境日记与社区。它展示梦境之间的联系，并提供 AI 解读。使用 Ruby on Rails 和 PostgreSQL 构建，配有自动化测试和 CI。',
+      'itu-pneus': '轮胎店网站，包含服务、优惠和联系方式。',
+      'edificio-canada': '巴西贝洛奥里藏特一栋住宅楼的落地页。',
+      'pomodoro-claw': '番茄钟应用，每完成一次专注即可获得一件收藏品。',
+      'tree-ascension': '基于 Canvas 的放置类塔防游戏，可在浏览器中游玩。',
+      savana: '双语宠物店学习项目，包含购物车和全局状态。',
+      'breath-natural': '植物商店学习项目，包含购物车、多语言和 API 数据。',
+      'food-hut': '外卖落地页，根据 Figma 设计制作的学习项目。',
+      ambrosia: '关于一种苹果的互动文章，用 Rust 编写并编译为 WebAssembly。',
+    },
   },
   career: {
     title: '职业',
@@ -65,7 +76,7 @@ const translation: TranslationContent = {
         period: '2025年11月 — 至今',
         company: 'Consir Informática',
         role: '前端工程师',
-        desc: '将遗留工会管理系统现代化为Vue.js 3 + TypeScript的技术领导力。使用Pinia和PWA实现基于store的架构。',
+        desc: '将旧的内部系统迁移到 Vue 3 和 TypeScript，使用 Pinia 和 PWA。我每天使用 AI 代理，并以测试和 CI 作为保障。',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -73,15 +84,15 @@ const translation: TranslationContent = {
         period: '2025年7月 — 2025年11月',
         company: 'Consir Informática',
         role: '中级前端工程师',
-        desc: '专注于Vue.js、TypeScript和高级维护的可扩展企业系统工程。',
+        desc: '使用 Vue.js 和 TypeScript 开发和维护企业系统。',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: '2025年1月 — 2025年7月',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: '前端顾问',
-        desc: '专注于转化和性能的高影响力项目（Itu Pneus、RvOne、Cajuscript）的技术领导力。',
+        desc: '为 Itu Pneus 和 RvOne 等客户制作网站和工具，注重性能与 SEO。',
         tags: ['Next.js 15', 'SEO', '咨询'],
       },
       {
@@ -112,7 +123,7 @@ const translation: TranslationContent = {
   cta: {
     title: '升级您的',
     subtitle: '数字产品',
-    desc: '准备与寻求优雅工程和世界一流设计的品牌合作。',
+    desc: '有职位或项目吗？告诉我您的需求，我会回复我能如何帮忙。',
     button: '给我发电子邮件',
     whatsapp: 'WhatsApp 联系我们',
   },

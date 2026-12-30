@@ -1,7 +1,8 @@
 import type { FC } from 'react'
-import type { Project } from '../types'
+import type { FeaturedProject, Project, ProjectId } from '../types'
 import { lazy, memo, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { env } from '../constants/env'
+import { FeaturedProjectCard } from './FeaturedProjectCard'
 import { ProjectCard } from './ProjectCard'
 
 const ImageModal = lazy(() => import('./ImageModal').then(m => ({ default: m.ImageModal })))
@@ -13,7 +14,9 @@ interface ProjectsProps {
   viewProject: string
   viewFullSize: string
   projectCategory: string
-  comingSoon: string
+  featuredLabel: string
+  descriptions: Record<ProjectId, string>
+  featuredProject: FeaturedProject
   projects: Array<Project>
   isRtl: boolean
 }
@@ -28,7 +31,9 @@ export const Projects: FC<ProjectsProps> = memo(
     viewProject,
     viewFullSize,
     projectCategory,
-    comingSoon,
+    featuredLabel,
+    descriptions,
+    featuredProject,
     projects,
     isRtl,
   }) => {
@@ -107,6 +112,16 @@ export const Projects: FC<ProjectsProps> = memo(
             </a>
           </div>
 
+          <FeaturedProjectCard
+            project={featuredProject}
+            description={descriptions[featuredProject.id]}
+            featuredLabel={featuredLabel}
+            viewProjectLabel={viewProject}
+            viewFullSizeLabel={viewFullSize}
+            isRtl={isRtl}
+            onOpenModal={handleOpenModal}
+          />
+
           <div
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
             dir={isRtl ? 'rtl' : 'ltr'}
@@ -115,7 +130,7 @@ export const Projects: FC<ProjectsProps> = memo(
               <ProjectCard
                 key={project.id}
                 project={project}
-                comingSoonLabel={comingSoon}
+                description={descriptions[project.id]}
                 viewProjectLabel={viewProject}
                 viewFullSizeLabel={viewFullSize}
                 projectCategoryLabel={projectCategory}
