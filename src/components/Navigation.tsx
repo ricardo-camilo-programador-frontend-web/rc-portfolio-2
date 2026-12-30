@@ -2,6 +2,7 @@ import type { FC } from 'react'
 import type { Language, LanguageCode } from '../constants/languages'
 import type { TranslationContent } from '../constants/translation-types'
 import { memo, useEffect, useRef, useState } from 'react'
+import { handleWhatsAppClick } from '../constants/contact'
 import { useBodyScrollLock } from '../hooks/use-body-scroll-lock'
 import { useClickOutside } from '../hooks/use-click-outside'
 import { useReveal } from '../hooks/use-reveal'
@@ -111,6 +112,7 @@ export const Navigation: FC<NavigationProps> = memo(
               <a
                 ref={whatsappBtnRef}
                 href={whatsappUrl}
+                onClick={handleWhatsAppClick}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-2 rounded-full border border-[#E5D5C0] text-[#0A0A0A] bg-[#E5D5C0] text-[9px] font-bold uppercase tracking-widest hover:bg-transparent hover:text-[#E5D5C0] transition-all flex items-center gap-2"
