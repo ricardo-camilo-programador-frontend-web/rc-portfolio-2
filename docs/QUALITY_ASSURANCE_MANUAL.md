@@ -1,6 +1,6 @@
 # Quality Assurance Manual — rc-portfolio-2
 
-> **English version** for GitHub accessibility. This manual defines the quality standards, validation gates, and best practices for the rc-portfolio-2 project, adapted from the enterprise-grade SGS_WEB pipeline.
+> **English version** for GitHub accessibility. This manual defines the quality standards, validation gates, and best practices for the rc-portfolio-2 project, built on an enterprise-grade quality pipeline.
 
 ---
 
@@ -23,14 +23,13 @@
 15. [PR Auto-Triage & Labeling](#15-pr-auto-triage--labeling)
 16. [Internationalization (i18n) Quality](#16-internationalization-i18n-quality)
 17. [Quality Checklist for Every PR](#17-quality-checklist-for-every-pr)
-18. [Comparison: SGS_WEB vs rc-portfolio-2](#18-comparison-sgs_web-vs-rc-portfolio-2)
-19. [Reference Files](#19-reference-files)
+18. [Reference Files](#18-reference-files)
 
 ---
 
 ## 1. Overview & Quality Philosophy
 
-This project adopts an **enterprise-grade quality pipeline** inspired by SGS_WEB (Consir Sistemas), adapted for a personal portfolio with React + TypeScript + Vite.
+This project adopts an **enterprise-grade quality pipeline**, adapted for a personal portfolio with React + TypeScript + Vite.
 
 ### Core Principles
 
@@ -374,9 +373,9 @@ echo "\033[1;32m[OK] Pipeline passed\033[0m"
 | 🚨 | `:rotating_light:` | Linter/compiler fixes |
 | 🔍 | `:mag:` | SEO improvement |
 
-### CI Commit Validation (from SGS_WEB pattern)
+### CI Commit Validation
 
-SGS_WEB enforces commit format via CI with a regex pattern. To replicate:
+CI enforces the commit format with a regex pattern:
 
 ```yaml
 - name: Validate commit messages
@@ -479,7 +478,7 @@ Closes #XX
 
 ## 8. CI/CD Pipeline
 
-### Architecture (adapted from SGS_WEB)
+### Architecture
 
 The CI pipeline runs **6 parallel/sequential jobs**:
 
@@ -753,9 +752,9 @@ Checks the npm advisory database for known vulnerabilities in dependencies.
 
 pnpm v10+ blocks all postinstall scripts unless explicitly allowlisted. Only `esbuild` and `sharp` (which legitimately need native compilation) are permitted.
 
-### Invisible Character Detection (from SGS_WEB)
+### Invisible Character Detection
 
-SGS_WEB includes a custom security scanner that detects Unicode steganography:
+A security scanner can detect Unicode steganography:
 
 | Unicode Range | Name | Risk |
 |---|---|---|
@@ -765,7 +764,7 @@ SGS_WEB includes a custom security scanner that detects Unicode steganography:
 | U+E0100–U+E01EF | Variation Selectors Supplement | CRITICAL |
 | U+E000–U+F8FF | Private Use Area | HIGH |
 
-These characters can hide malicious code that appears visually normal but executes differently. The pre-commit hook scans staged files for these patterns.
+These characters can hide malicious code that appears visually normal but executes differently. A pre-commit hook can scan staged files for these patterns.
 
 ---
 
@@ -871,7 +870,7 @@ jobs:
 
 ### SonarQube Community Edition
 
-SGS_WEB runs SonarQube Community via Docker Compose locally. For rc-portfolio-2, you can use **SonarCloud** (free for public repos) or self-hosted.
+For rc-portfolio-2, you can run SonarQube Community locally with Docker Compose, use **SonarCloud** (free for public repos) or self-host it.
 
 ### sonar-project.properties
 
@@ -972,7 +971,7 @@ Follows [semver](https://semver.org/): `MAJOR.MINOR.PATCH`
 | New feature (backward-compatible) | MINOR (e.g., 1.1.0 → 1.2.0) |
 | Bug fix (backward-compatible) | PATCH (e.g., 1.1.0 → 1.1.1) |
 
-### Automated Release Workflow (from SGS_WEB pattern)
+### Automated Release Workflow
 
 ```yaml
 # .github/workflows/release.yml
@@ -1182,72 +1181,7 @@ Before requesting review, verify ALL of the following:
 
 ---
 
-## 18. Comparison: SGS_WEB vs rc-portfolio-2
-
-| Feature | SGS_WEB | rc-portfolio-2 | Status |
-|---|---|---|---|
-| **Framework** | Vue 3 + Pinia | React 19 | Different |
-| **Build** | Vite 8 | Vite 6 | Different versions |
-| **Linter** | Biome 2.2 | Biome 2.4 | ✅ Adopted |
-| **Formatter** | Biome + Prettier | Biome + Prettier | ✅ Already present |
-| **Type check** | `vue-tsc --noEmit` | `tsc --noEmit` | ✅ Already present |
-| **Git hooks** | Husky + lint-staged | ❌ Missing | 🔴 **TODO** |
-| **Commit lint** | Gitmoji CI validation | ❌ Missing | 🔴 **TODO** |
-| **Secret scanning** | TruffleHog CI | ❌ Missing | 🔴 **TODO** |
-| **Security scripts** | Custom Unicode scanner | ❌ Missing | 🟡 Optional |
-| **Package lifecycle validation** | `validate-package-scripts.ts` | ❌ Missing | 🟡 Optional |
-| **CI pipeline** | 6 jobs (Turbo orchestrated) | 5 jobs (basic) | 🟡 Needs upgrade |
-| **Preview deploy** | Netlify PR preview | Basic Netlify deploy | 🟡 Needs upgrade |
-| **SonarQube** | Self-hosted Community | `sonar-project.properties` exists | ✅ Config present |
-| **Dead code** | knip | ❌ Missing | 🔴 **TODO** |
-| **PR template** | Detailed with checklist | ❌ Missing | 🔴 **TODO** |
-| **PR auto-triage** | Risk + size labels | ❌ Missing | 🟡 Nice-to-have |
-| **Release automation** | Tag + GitHub Release on merge | ❌ Missing | 🔴 **TODO** |
-| **Branch protection** | develop→main enforced | ❌ Missing | 🔴 **TODO** |
-| **Dependabot** | ❌ Missing | ❌ Missing | 🟡 Both could benefit |
-| **Lighthouse CI** | ❌ Missing | ❌ Missing | 🟡 Both could benefit |
-| **knip (dead deps)** | ✅ Present | ❌ Missing | 🔴 **TODO** |
-| **Turbo monorepo** | ✅ Present | N/A (single package) | ⬜ Not applicable |
-
-### Priority Action Items for rc-portfolio-2
-
-1. **🔴 Add Husky + lint-staged** — pre-commit and pre-push hooks
-2. **🔴 Upgrade CI workflow** — add secret scan, commit lint, PR base validation
-3. **🔴 Add PR template** — `.github/PULL_REQUEST_TEMPLATE.md`
-4. **🔴 Add release automation** — `.github/workflows/release.yml`
-5. **🔴 Add knip** — dead code/dependency detection
-6. **🟡 Add Dependabot** — `.github/dependabot.yml`
-7. **🟡 Add Lighthouse CI** — performance regression detection
-8. **🟡 Add PR auto-triage** — risk assessment + auto-labeling
-
----
-
-## 19. Reference Files
-
-### From SGS_WEB (source of practices)
-
-| File | Purpose |
-|---|---|
-| `.github/workflows/ci.yml` | 6-job CI pipeline (secret scan → validate → preview) |
-| `.github/workflows/sonarqube.yml` | SonarQube analysis with PR decoration |
-| `.github/workflows/release.yml` | Automated tag + GitHub Release on merge to main |
-| `.github/workflows/pr-triage.yml` | Auto-label + risk assessment on PR |
-| `.github/workflows/deploy.yml` | Production deploy after CI success |
-| `.github/labeler.yml` | File-based auto-labeling rules |
-| `.github/PULL_REQUEST_TEMPLATE.md` | Comprehensive PR template |
-| `.github/actions/setup-pnpm-cache/action.yml` | Reusable pnpm cache composite action |
-| `biome.json` | Biome linter + formatter configuration |
-| `.prettierrc` | Prettier configuration |
-| `.knip.json` | Dead code detection configuration |
-| `turbo.json` | Turborepo task orchestration |
-| `sonar-project.properties` | SonarQube project configuration |
-| `.husky/pre-commit` | Security scan + lint-staged |
-| `.husky/pre-push` | Full pipeline validation (type-check + biome + build) |
-| `scripts/security/security-scan.ts` | Unicode steganography detector |
-| `scripts/security/validate-package-scripts.ts` | Supply-chain attack prevention |
-| `docs/rotina/COMMIT-PATTERN.md` | Gitmoji commit convention reference |
-| `docs/rotina/SEGURANCA-CODIGO.md` | Security code guidelines |
-| `AGENTS.md` | AI agent instructions and project rules |
+## 18. Reference Files
 
 ### For rc-portfolio-2 (target)
 

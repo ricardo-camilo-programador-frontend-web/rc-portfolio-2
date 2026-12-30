@@ -1,8 +1,8 @@
-# Ricardo Camilo — Frontend Developer Portfolio
+# Ricardo Camilo — Frontend Engineer Portfolio (Vue 3 & TypeScript)
 
-> Portfolio of Ricardo Camilo, a frontend developer with 5+ years of experience in Vue.js, React and TypeScript, now growing into full stack.
+> Portfolio of Ricardo Camilo, a frontend engineer with 5+ years of experience in Vue.js, React and TypeScript who modernizes legacy apps and ships fast with AI, tests and code review.
 
-Ricardo is open to remote roles and freelance work, including entry-level backend and full stack positions. Works with AI agents, automated tests and CI. Based in Brazil.
+Ricardo uses AI agents to deliver faster and reviews, tests and owns every line that reaches production. He is expanding into full stack with DIA, a Ruby on Rails and PostgreSQL product he built and runs. Open to remote roles and freelance work. Based in Brazil; English C1.
 
 ## Main project
 

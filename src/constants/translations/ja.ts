@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | フロントエンドエンジニア',
-    desc: 'Vue.js、React、TypeScript の経験 5 年以上のフロントエンド開発者。Ruby on Rails で DIA を開発中。リモート勤務とフリーランス案件を歓迎します。',
+    title: 'Ricardo Camilo | フロントエンドエンジニア · Vue 3 & TypeScript',
+    desc: 'Vue.js、React、TypeScript の経験 5 年以上のフロントエンド開発者。レガシーシステムのモダナイズと、AI・テスト・コードレビューによる迅速な開発が強みです。リモート勤務とフリーランス案件を歓迎します。',
   },
   errorBoundary: { title: '問題が発生しました。', retry: 'もう一度試す' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: '良い仕事は、テストされ、確認され、きちんと届けられる。',
-    bio: 'Ricardo Camilo です。Vue.js、React、TypeScript の経験が 5 年以上あるフロントエンド開発者です。バックエンドはまだ学習中で、Ruby on Rails で作っている自分のプロダクト DIA で実践しています。初級のバックエンドやフルスタックの仕事も歓迎します。',
-    details: 'AI エージェント、自動テスト、CI を使って開発しています。',
+    bio: 'Ricardo Camilo です。Vue.js、React、TypeScript の経験が 5 年以上あるフロントエンド開発者です。レガシーシステムのモダナイズを手がけ、Ruby on Rails と PostgreSQL で自ら開発し本番運用しているプロダクト DIA でフルスタックにも領域を広げています。',
+    details:
+      'AI エージェントで開発を加速しつつ、本番に出るすべてのコードを自分でレビュー・テストし、責任を持っています。',
     stats: { exp: '5 年以上', projects: '20+', eng: '英語 C1' },
     statsLabels: { exp: '経験', projects: 'プロジェクト', eng: '習熟度' },
     portraitAlt: 'リカルド・カミロのポートレート',

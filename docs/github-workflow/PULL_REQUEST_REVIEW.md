@@ -74,7 +74,7 @@ Remover a variavel `userCache`, pois ela nao e utilizada no fluxo atual.
 ```markdown
 - [ ] Problema: loop dentro de loop pode causar problema de performance
 
-Arquivo: src/stores/associado-store.ts
+Arquivo: src/stores/contato-store.ts
 Linha: 78
 
 Sugestao:

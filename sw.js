@@ -5,7 +5,7 @@ const CACHE_VERSION = 'v8.0.0'
 const STATIC_ASSETS = ['/', '/index.html', '/manifest.json', '/favicon.svg']
 
 // Hashed assets injected at build time by scripts/generate-sw-manifest.js
-// Pattern from SGS_WEB staleWhileRevalidate strategy
+// Estrategia stale-while-revalidate
 const PRECACHE_ASSETS = typeof __BUILD_MANIFEST__ !== 'undefined' ? __BUILD_MANIFEST__ : []
 
 const IMAGE_CACHE_NAME = `camilo-images-${CACHE_VERSION}`
@@ -210,7 +210,7 @@ self.addEventListener('fetch', event => {
   }
 
   // JS and CSS chunks — stale-while-revalidate for instant loads + background updates
-  // Pattern from SGS_WEB staleWhileRevalidate strategy
+  // Estrategia stale-while-revalidate
   if (
     url.pathname.startsWith('/assets/')
     && (url.pathname.endsWith('.js') || url.pathname.endsWith('.css'))

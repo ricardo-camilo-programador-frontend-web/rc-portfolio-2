@@ -53,19 +53,19 @@ Cada commit deve seguir estritamente o padrao em `COMMIT-PATTERN.md`.
 
 ```bash
 # Bug fix
-:bug: fix(CSR_WEB_RC_330): corrigir validacao de formulario
+:bug: fix(77): corrigir validacao de formulario
 
 # Refactor
-:recycle: refactor(CSR_WEB_RC_330): extrair logica duplicada para funcao
+:recycle: refactor(77): extrair logica duplicada para funcao
 
 # Type fix
-:label: fix(CSR_WEB_RC_330): adicionar tipo especifico para retorno
+:label: fix(77): adicionar tipo especifico para retorno
 
 # Performance
-:zap: perf(CSR_WEB_RC_330): otimizar loop com Map lookup
+:zap: perf(77): otimizar loop com Map lookup
 
 # Security
-:lock: security(CSR_WEB_RC_330): sanitizar input de usuario
+:lock: security(77): sanitizar input de usuario
 ```
 
 ## Exemplos Praticos
@@ -100,7 +100,7 @@ Correcao aplicada:
 Removida variavel userCache nao utilizada no componente UserList.vue
 
 Commit gerado:
-:fire: refactor(CSR_WEB_RC_330): remover variavel nao utilizada em UserList
+:fire: refactor(77): remover variavel nao utilizada em UserList
 ```
 
 ---
@@ -144,7 +144,7 @@ Correcao aplicada:
 Adicionada interface UserResponse para tipar retorno da API
 
 Commit gerado:
-:label: fix(CSR_WEB_RC_330): adicionar tipo UserResponse em api.ts
+:label: fix(77): adicionar tipo UserResponse em api.ts
 ```
 
 ---
@@ -155,7 +155,7 @@ Commit gerado:
 ```markdown
 - [ ] Problema: loop O(n^2) pode causar lentidao
 
-Arquivo: src/stores/associado-store.ts
+Arquivo: src/stores/contato-store.ts
 Linha: 78
 
 Sugestao:
@@ -189,7 +189,7 @@ Correcao aplicada:
 Otimizado loop usando Map para lookup O(1) em vez de array.find O(n)
 
 Commit gerado:
-:zap: perf(CSR_WEB_RC_330): otimizar lookup em associado-store
+:zap: perf(77): otimizar lookup em contato-store
 ```
 
 ---
@@ -235,7 +235,7 @@ Correcao aplicada:
 Adicionada sanitizacao de HTML para previnir XSS
 
 Commit gerado:
-:lock: security(CSR_WEB_RC_330): sanitizar HTML em RichText.vue
+:lock: security(77): sanitizar HTML em RichText.vue
 ```
 
 ## Diretrizes de Qualidade

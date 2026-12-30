@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'ريكاردو كاميلو | مهندس واجهة أمامية',
-    desc: 'مطور واجهات أمامية بخبرة تزيد عن 5 سنوات في Vue.js و React و TypeScript. أبني DIA، وهو منتج بـ Ruby on Rails. متاح للعمل عن بُعد والعمل الحر.',
+    title: 'ريكاردو كاميلو | مهندس واجهة أمامية · Vue 3 & TypeScript',
+    desc: 'مطور واجهات أمامية بخبرة تزيد عن 5 سنوات في Vue.js و React و TypeScript. أحدّث الأنظمة القديمة وأسلّم بسرعة بالذكاء الاصطناعي والاختبارات ومراجعة الكود. متاح للعمل عن بُعد والعمل الحر.',
   },
   errorBoundary: { title: 'حدث خطأ ما.', retry: 'حاول مرة أخرى' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'العمل الجيد يُختبر ويُراجع ويُسلَّم.',
-    bio: 'أنا ريكاردو كاميلو، مطور واجهات أمامية بخبرة تزيد عن 5 سنوات في Vue.js و React و TypeScript. ما زلت أتعلم الواجهة الخلفية، وأفعل ذلك عمليًا في DIA، منتجي المبني بـ Ruby on Rails. أقبل أيضًا وظائف backend و full stack للمبتدئين.',
-    details: 'أعمل مع وكلاء الذكاء الاصطناعي والاختبارات الآلية و CI.',
+    bio: 'أنا ريكاردو كاميلو، مطور واجهات أمامية بخبرة تزيد عن 5 سنوات في Vue.js و React و TypeScript. أعمل على تحديث الأنظمة القديمة، وأتوسع نحو full stack عبر DIA، وهو منتج بنيته بـ Ruby on Rails و PostgreSQL وأشغّله في بيئة الإنتاج.',
+    details:
+      'أستخدم وكلاء الذكاء الاصطناعي لأسلّم أسرع، وأراجع وأختبر وأتحمل مسؤولية كل سطر يصل إلى الإنتاج.',
     stats: { exp: '5+ سنوات', projects: '20+', eng: 'إنجليزي C1' },
     statsLabels: { exp: 'الخبرة', projects: 'مشاريع', eng: 'الإتقان' },
     portraitAlt: 'صورة ريكاردو كاميلو',

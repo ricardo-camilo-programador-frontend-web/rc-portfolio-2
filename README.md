@@ -1,11 +1,11 @@
-[![CI](https://github.com/ricardo-camilo-programador-frontend-web/portfolio2.0/actions/workflows/ci.yml/badge.svg)](https://github.com/ricardo-camilo-programador-frontend-web/portfolio2.0/actions)
+[![CI](https://github.com/ricardo-camilo-programador-frontend-web/rc-portfolio-2/actions/workflows/ci.yml/badge.svg)](https://github.com/ricardo-camilo-programador-frontend-web/rc-portfolio-2/actions)
 # 💼 Ricardo Camilo | Portfolio
 
 <div align="center">
 
 **Frontend Engineer Portfolio**
 
-Portfolio otimizado para performance maxima com React, TypeScript e Vite.
+Portfolio de engenheiro frontend (Vue 3 e TypeScript), feito com React, TypeScript e Vite e pre-renderizado no build.
 
 [Demo](https://ricardo-camilo-dev-frontend-web.netlify.app/) • [GitHub](https://github.com/ricardo-camilo-programador-frontend-web)
 
@@ -23,7 +23,6 @@ Portfolio pessoal com foco em performance, acessibilidade e experiencia do usuar
 | Vite | 6.x | Build Tool |
 | TypeScript | 5.x | Linguagem |
 | TailwindCSS | 3.x | Estilizacao |
-| Framer Motion | - | Animacoes |
 
 ## ⚡ Performance
 
@@ -33,13 +32,13 @@ Otimizado para pontuacao maxima no Lighthouse:
 - ✅ **Image Optimization** - WebP/AVIF com lazy loading
 - ✅ **Tree Shaking** - Bundles otimizados
 - ✅ **Font Optimization** - font-display: swap
-- ✅ **Vendor Chunks** - React, Framer Motion, Icons separados
+- ✅ **Vendor Chunks** - Icons e Headless UI separados
 
 ## 🏃 Quick Start
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/ricardo-camilo-programador-frontend-web/portfolio2.0.git
+git clone https://github.com/ricardo-camilo-programador-frontend-web/rc-portfolio-2.git
 
 # Instalar dependencias
 pnpm install
@@ -79,13 +78,16 @@ Este projeto usa variaveis de ambiente com prefixo `VITE_` (padrao Vite). Copie 
 ## 📁 Estrutura
 
 ```
-portfolio2.0/
+rc-portfolio-2/
 ├── src/
 │   ├── components/         # Componentes React
 │   ├── constants/          # Constantes e env vars
 │   ├── icons/              # Icones customizados
+│   ├── lib/                # Idioma por URL e carregamento das traducoes
 │   ├── services/           # Servicos (analytics, AI)
-│   └── assets/             # Assets
+│   ├── Root.tsx            # Arvore da pagina, igual no pre-render e na hidratacao
+│   └── prerender.tsx       # Renderiza a pagina em HTML no build
+├── scripts/                # Build: paginas por idioma com SEO, sitemap e service worker
 ├── public/                 # Arquivos estaticos
 ├── docs/                   # Documentacao
 │   └── github-workflow/    # Padroes GitHub

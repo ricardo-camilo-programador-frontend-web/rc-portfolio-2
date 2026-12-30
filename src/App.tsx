@@ -15,6 +15,7 @@ import {
   getLanguageUrl,
   isLanguageRootPath,
 } from './lib/language-path'
+import { getEnglishFallback, loadTranslation } from './lib/translations'
 import { analytics } from './services/analytics'
 
 const About = lazy(() => import('./components/About').then(m => ({ default: m.About })))
@@ -55,16 +56,6 @@ const OG_LOCALES: Record<LanguageCode, string> = {
   vi: 'vi_VN',
   ko: 'ko_KR',
   it: 'it_IT',
-}
-
-const loadTranslation = (code: LanguageCode): Promise<TranslationContent> =>
-  import(`./constants/translations/${code}.ts`).then(m => m.default)
-
-// Lazy-load English as fallback for when translation chunks fail to load
-let _enFallback: Promise<TranslationContent> | null = null
-const getEnglishFallback = (): Promise<TranslationContent> => {
-  _enFallback ??= import('./constants/translations/en.ts').then(m => m.default)
-  return _enFallback
 }
 
 const setMetaProperty = (property: string, content: string): void => {
@@ -124,10 +115,20 @@ const LoadingFallback: FC<LoadingFallbackProps> = ({ height = 'h-96' }) => (
   </output>
 )
 
-const App: FC = () => {
-  const [langCode, setLangCode] = useState<LanguageCode>('pt')
+export interface AppProps {
+  /** Idioma da página no primeiro render; precisa ser o mesmo no build e na hidratação. */
+  initialLanguage?: LanguageCode
+  /** Tradução já carregada de `initialLanguage`, para o HTML pré-renderizado sair no idioma certo. */
+  initialTranslation?: TranslationContent
+}
+
+const App: FC<AppProps> = ({
+  initialLanguage = DEFAULT_LANGUAGE,
+  initialTranslation = INITIAL_TRANSLATION,
+}) => {
+  const [langCode, setLangCode] = useState<LanguageCode>(initialLanguage)
   const [isLangOpen, setIsLangOpen] = useState(false)
-  const [t, setT] = useState<TranslationContent>(INITIAL_TRANSLATION)
+  const [t, setT] = useState<TranslationContent>(initialTranslation)
 
   useEffect(() => {
     const pathLang = getLanguageFromPathname(globalThis.location.pathname)

@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | 프론트엔드 엔지니어',
-    desc: 'Vue.js, React, TypeScript 경력 5년 이상의 프론트엔드 개발자. Ruby on Rails로 DIA를 개발하고 있습니다. 원격 근무와 프리랜스를 환영합니다.',
+    title: 'Ricardo Camilo | 프론트엔드 엔지니어 · Vue 3 & TypeScript',
+    desc: 'Vue.js, React, TypeScript 경력 5년 이상의 프론트엔드 개발자. 레거시 시스템을 현대화하고 AI, 테스트, 코드 리뷰로 빠르게 제공합니다. 원격 근무와 프리랜스를 환영합니다.',
   },
   errorBoundary: { title: '문제가 발생했습니다.', retry: '다시 시도' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: '좋은 작업은 테스트하고, 검토하고, 전달하는 것입니다.',
-    bio: '저는 Vue.js, React, TypeScript 경력 5년 이상의 프론트엔드 개발자 Ricardo Camilo입니다. 백엔드는 아직 배우는 중이며, Ruby on Rails로 만든 제 제품 DIA에서 직접 실습하고 있습니다. 초급 백엔드 및 풀스택 직무도 환영합니다.',
-    details: 'AI 에이전트, 자동화 테스트, CI로 작업합니다.',
+    bio: '저는 Vue.js, React, TypeScript 경력 5년 이상의 프론트엔드 개발자 Ricardo Camilo입니다. 레거시 시스템을 현대화하고 있으며, 직접 만들어 프로덕션에서 운영 중인 Ruby on Rails·PostgreSQL 제품 DIA로 풀스택까지 영역을 넓히고 있습니다.',
+    details:
+      'AI 에이전트로 더 빠르게 개발하고, 프로덕션에 나가는 모든 코드를 직접 리뷰하고 테스트하며 책임집니다.',
     stats: { exp: '5년 이상', projects: '20+', eng: '영어 C1' },
     statsLabels: { exp: '경험', projects: '프로젝트', eng: '숙련도' },
     portraitAlt: '리카르도 카밀로 초상',

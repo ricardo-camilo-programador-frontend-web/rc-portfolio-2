@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | Kỹ sư Frontend',
-    desc: 'Lập trình viên frontend với hơn 5 năm làm việc cùng Vue.js, React và TypeScript. Đang xây dựng DIA, một sản phẩm Ruby on Rails. Sẵn sàng làm việc từ xa và freelance.',
+    title: 'Ricardo Camilo | Kỹ sư Frontend · Vue 3 & TypeScript',
+    desc: 'Lập trình viên frontend với hơn 5 năm làm việc cùng Vue.js, React và TypeScript. Hiện đại hóa hệ thống cũ và giao nhanh với AI, kiểm thử và code review. Sẵn sàng làm việc từ xa và freelance.',
   },
   errorBoundary: { title: 'Đã xảy ra lỗi.', retry: 'Thử lại' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'Công việc tốt là được kiểm thử, rà soát và bàn giao.',
-    bio: 'Tôi là Ricardo Camilo, lập trình viên frontend với hơn 5 năm kinh nghiệm về Vue.js, React và TypeScript. Tôi vẫn đang học backend, và học qua thực hành với DIA, sản phẩm tôi làm bằng Ruby on Rails. Tôi cũng nhận các vị trí backend và full stack ở mức khởi đầu.',
-    details: 'Tôi làm việc với tác nhân AI, kiểm thử tự động và CI.',
+    bio: 'Tôi là Ricardo Camilo, lập trình viên frontend với hơn 5 năm kinh nghiệm về Vue.js, React và TypeScript. Tôi hiện đại hóa các hệ thống cũ và đang mở rộng sang full stack với DIA, sản phẩm Ruby on Rails và PostgreSQL do tôi xây dựng và vận hành trên production.',
+    details:
+      'Tôi dùng tác nhân AI để giao nhanh hơn, đồng thời tự review, kiểm thử và chịu trách nhiệm cho từng dòng code lên production.',
     stats: { exp: '5+ năm', projects: '20+', eng: 'Tiếng Anh C1' },
     statsLabels: { exp: 'Kinh nghiệm', projects: 'Dự án', eng: 'Thành thạo' },
     portraitAlt: 'Chân dung Ricardo Camilo',
