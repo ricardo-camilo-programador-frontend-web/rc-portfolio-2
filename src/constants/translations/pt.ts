@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | Desenvolvedor Frontend Pleno',
-    desc: 'Desenvolvedor frontend pleno com 5+ anos em Vue.js, React e TypeScript. Construo o DIA, um produto em Ruby on Rails. Aberto a vagas remotas e freelance.',
+    title: 'Ricardo Camilo | Engenheiro Frontend · Vue 3 & TypeScript',
+    desc: 'Engenheiro frontend, 5+ anos em Vue.js, React e TypeScript. Modernizo sistemas legados e entrego rápido com IA, testes e revisão de código. Aberto a vagas remotas e freela.',
   },
   errorBoundary: { title: 'Algo deu errado.', retry: 'Tentar novamente' },
   nav: {
@@ -20,7 +20,7 @@ const translation: TranslationContent = {
     languageSelection: 'Seleção de idioma',
   },
   hero: {
-    title: 'Desenvolvedor Frontend Pleno',
+    title: 'Engenheiro Frontend',
     subtitle: 'Vue.js & TypeScript',
     desc: '5+ anos criando interfaces com Vue.js, React e TypeScript. Hoje avanço para o full stack construindo o DIA, meu próprio produto.',
     cta: 'Iniciar Conversa',
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'Trabalho bom é testado, revisado e entregue.',
-    bio: 'Sou Ricardo Camilo, desenvolvedor frontend com 5+ anos de experiência em Vue.js, React e TypeScript. No backend ainda estou aprendendo, e faço isso na prática com o DIA, meu produto em Ruby on Rails. Também aceito vagas de backend e full stack em nível inicial.',
-    details: 'Trabalho com agentes de IA, testes automatizados e CI.',
+    bio: 'Sou Ricardo Camilo, desenvolvedor frontend com 5+ anos de experiência em Vue.js, React e TypeScript. Modernizo sistemas legados e hoje amplio para o full stack com o DIA, um produto em Ruby on Rails e PostgreSQL que construí e mantenho em produção.',
+    details:
+      'Uso agentes de IA para acelerar a entrega, e reviso, testo e respondo por cada linha que vai para produção.',
     stats: { exp: '5+ Anos', projects: '20+', eng: 'Inglês C1' },
     statsLabels: { exp: 'Experiência', projects: 'Projetos', eng: 'Proficiência' },
     portraitAlt: 'Retrato de Ricardo Camilo',

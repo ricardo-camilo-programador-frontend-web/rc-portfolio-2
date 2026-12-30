@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | Insinyur Frontend',
-    desc: 'Developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Sedang membangun DIA, produk Ruby on Rails. Terbuka untuk kerja jarak jauh dan freelance.',
+    title: 'Ricardo Camilo | Insinyur Frontend · Vue 3 & TypeScript',
+    desc: 'Developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Memodernisasi sistem lama dan mengirim cepat dengan AI, pengujian, dan code review. Terbuka untuk kerja jarak jauh dan freelance.',
   },
   errorBoundary: { title: 'Terjadi kesalahan.', retry: 'Coba lagi' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'Pekerjaan yang baik itu diuji, ditinjau, dan diselesaikan.',
-    bio: 'Saya Ricardo Camilo, developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Saya masih belajar backend, langsung lewat praktik di DIA, produk saya yang dibuat dengan Ruby on Rails. Saya juga terbuka untuk posisi backend dan full stack tingkat awal.',
-    details: 'Saya bekerja dengan agen AI, pengujian otomatis, dan CI.',
+    bio: 'Saya Ricardo Camilo, developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Saya memodernisasi sistem lama dan kini berkembang ke full stack lewat DIA, produk Ruby on Rails dan PostgreSQL yang saya bangun dan jalankan di produksi.',
+    details:
+      'Saya memakai agen AI untuk mengirim lebih cepat, lalu meninjau, menguji, dan bertanggung jawab atas setiap baris yang masuk produksi.',
     stats: { exp: '5+ Tahun', projects: '20+', eng: 'Bahasa Inggris C1' },
     statsLabels: { exp: 'Pengalaman', projects: 'Proyek', eng: 'Kemahiran' },
     portraitAlt: 'Potret Ricardo Camilo',

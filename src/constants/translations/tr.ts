@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | Frontend Mühendisi',
-    desc: 'Vue.js, React ve TypeScript ile 5+ yıl deneyimli frontend geliştirici. Ruby on Rails ile DIA adlı ürünü geliştiriyorum. Uzaktan ve freelance işlere açığım.',
+    title: 'Ricardo Camilo | Frontend Mühendisi · Vue 3 & TypeScript',
+    desc: 'Vue.js, React ve TypeScript ile 5+ yıl deneyimli frontend geliştirici. Eski sistemleri modernize ediyor, yapay zekâ, testler ve kod incelemesiyle hızlı teslim ediyorum. Uzaktan ve freelance işlere açığım.',
   },
   errorBoundary: { title: 'Bir şeyler ters gitti.', retry: 'Tekrar dene' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'İyi iş test edilir, gözden geçirilir ve teslim edilir.',
-    bio: 'Ben Ricardo Camilo, Vue.js, React ve TypeScript ile 5+ yıl deneyimli bir frontend geliştiriciyim. Backend tarafını hâlâ öğreniyorum ve bunu Ruby on Rails ile yaptığım ürünüm DIA üzerinde uygulayarak yapıyorum. Giriş seviyesi backend ve full stack pozisyonlara da açığım.',
-    details: 'Yapay zekâ ajanları, otomatik testler ve CI ile çalışıyorum.',
+    bio: 'Ben Ricardo Camilo, Vue.js, React ve TypeScript ile 5+ yıl deneyimli bir frontend geliştiriciyim. Eski sistemleri modernize ediyorum ve kendi geliştirip üretimde çalıştırdığım Ruby on Rails ve PostgreSQL ürünü DIA ile full stack tarafına genişliyorum.',
+    details:
+      'Daha hızlı teslim etmek için yapay zekâ ajanları kullanıyor, üretime giden her satırı inceliyor, test ediyor ve sorumluluğunu alıyorum.',
     stats: { exp: '5+ Yıl', projects: '20+', eng: 'İngilizce C1' },
     statsLabels: { exp: 'Deneyim', projects: 'Proje', eng: 'Yetkinlik' },
     portraitAlt: 'Ricardo Camilo portresi',

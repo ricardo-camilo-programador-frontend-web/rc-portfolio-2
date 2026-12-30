@@ -2,8 +2,8 @@ import type { TranslationContent } from '../translation-types'
 
 const translation: TranslationContent = {
   seo: {
-    title: 'Ricardo Camilo | Frontend Engineer',
-    desc: 'Frontend developer with 5+ years in Vue.js, React and TypeScript. Building DIA, a Ruby on Rails product. Open to remote roles and freelance work.',
+    title: 'Ricardo Camilo | Frontend Engineer · Vue 3 & TypeScript',
+    desc: 'Frontend engineer, 5+ years in Vue.js, React and TypeScript. I modernize legacy apps and ship fast with AI, tests and code review. Open to remote and freelance work.',
   },
   errorBoundary: { title: 'Something went wrong.', retry: 'Try again' },
   nav: {
@@ -28,8 +28,9 @@ const translation: TranslationContent = {
   },
   about: {
     quote: 'Good work is tested, reviewed and delivered.',
-    bio: "I'm Ricardo Camilo, a frontend developer with 5+ years of experience in Vue.js, React and TypeScript. I'm still learning backend, and I do it hands-on with DIA, my Ruby on Rails product. I'm also open to entry-level backend and full stack roles.",
-    details: 'I work with AI agents, automated tests and CI.',
+    bio: "I'm Ricardo Camilo, a frontend developer with 5+ years of experience in Vue.js, React and TypeScript. I modernize legacy systems and I'm expanding into full stack with DIA, a Ruby on Rails and PostgreSQL product I built and run in production.",
+    details:
+      'I use AI agents to ship faster, and I review, test and own every line that reaches production.',
     stats: { exp: '5+ Years', projects: '20+', eng: 'English C1' },
     statsLabels: { exp: 'Experience', projects: 'Projects', eng: 'Proficiency' },
     portraitAlt: 'Ricardo Camilo Portrait',
