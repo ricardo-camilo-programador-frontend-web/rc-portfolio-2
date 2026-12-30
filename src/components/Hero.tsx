@@ -27,15 +27,13 @@ export const Hero: FC<HeroProps> = memo(
   ({ title, subtitle, description, cta, badge, userPhoto, isRtl }) => {
     const sectionRef = useRef<HTMLElement>(null)
     const badgeRef = useRef<HTMLDivElement>(null)
-    const title1Ref = useRef<HTMLSpanElement>(null)
-    const title2Ref = useRef<HTMLSpanElement>(null)
+    const titleRef = useRef<HTMLHeadingElement>(null)
     const descRef = useRef<HTMLParagraphElement>(null)
     const ctaRef = useRef<HTMLDivElement>(null)
     const scrollRef = useRef<HTMLButtonElement>(null)
 
     useReveal(badgeRef)
-    useReveal(title1Ref)
-    useReveal(title2Ref, 'is-visible', 0.1)
+    useReveal(titleRef, 'is-visible', 0.1)
     useReveal(descRef)
     useReveal(ctaRef)
     useReveal(scrollRef)
@@ -82,14 +80,14 @@ export const Hero: FC<HeroProps> = memo(
             </span>
           </div>
 
-          <h1 className="text-6xl md:text-[11rem] font-serif leading-[0.8] tracking-tighter mb-10">
-            <span ref={title1Ref} className="hero-reveal-line text-gradient block overflow-hidden">
+          <h1
+            ref={titleRef}
+            className="hero-title text-6xl md:text-[11rem] font-serif leading-[0.8] tracking-tighter mb-10"
+          >
+            <span className="hero-reveal-line text-gradient block overflow-hidden pb-[0.2em] -mb-[0.2em]">
               {title}
             </span>
-            <span
-              ref={title2Ref}
-              className="hero-reveal-line italic font-light opacity-60 text-[#E5D5C0] block overflow-hidden"
-            >
+            <span className="hero-reveal-line italic font-light opacity-60 text-[#E5D5C0] block overflow-hidden pb-[0.2em] -mb-[0.2em]">
               {subtitle}
             </span>
           </h1>

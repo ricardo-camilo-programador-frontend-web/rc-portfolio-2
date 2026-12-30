@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'رکارڈو کامیلو | فرنٹ اینڈ انجینئر',
-    desc: '6+ سال کے تجربے کے ساتھ فرنٹ اینڈ انجینئر اور Vue.js/TypeScript ماہر۔ Vue 3, React اور Next.js میں ماہر۔',
+    desc: 'Vue.js، React اور TypeScript میں 5+ سال تجربہ رکھنے والا فرنٹ اینڈ ڈیولپر۔ Ruby on Rails پر DIA بنا رہا ہوں۔ ریموٹ ملازمت اور فری لانس کے لیے دستیاب۔',
   },
   errorBoundary: { title: 'کچھ غلط ہو گیا۔', retry: 'دوبارہ کوشش کریں' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'فرنٹ اینڈ انجینئر',
-    subtitle: 'اور Vue.js ماہر',
-    desc: 'کاروباری چیلنجوں کو اعلیٰ اثر ڈیجیٹل حل میں تبدیل کرنے کا 6+ سال کا تجربہ۔ Vue.js, TypeScript اور انتہائی کارکردگی کی تعمیر میں ماہر۔',
+    subtitle: 'Vue.js & TypeScript',
+    desc: '5+ سال سے Vue.js، React اور TypeScript کے ساتھ انٹرفیس بنا رہا ہوں۔ اب اپنا پروڈکٹ DIA بنا کر full stack کی طرف بڑھ رہا ہوں۔',
     cta: 'بات کریں',
-    badge: 'فری لانس کے لیے دستیاب',
+    badge: 'ریموٹ ملازمت اور فری لانس کے لیے دستیاب',
   },
   about: {
-    quote: 'تکنیکی بہترین ارادے اور بے عیب عملدرآمد کا نتیجہ ہے۔',
-    bio: 'میں رکارڈو کامیلو ہوں، 6+ سال کے تجربے کے ساتھ فرنٹ اینڈ ڈیولپر۔ میں Vue.js اور TypeScript میں مہارت رکھتا ہوں، اعلیٰ معیار کے حل فراہم کرنے کے لیے ٹھوس تکنیکی مہارت اور غیر معمولی نظم و ضبط کو یکجا کرتا ہوں۔',
-    details: 'DISC پروفائل: محقق — تکنیکی درستگی اور اسکیل ایبل حل پر توجہ۔',
-    stats: { exp: '6+ سال', projects: '20+ ڈیلیورڈ', eng: 'انگریزی C1' },
-    statsLabels: { exp: 'تجربہ', projects: 'ہاتھ سے تیار', eng: 'مہارت' },
+    quote: 'اچھا کام جانچا، پرکھا اور مکمل کیا جاتا ہے۔',
+    bio: 'میں رکارڈو کامیلو ہوں، Vue.js، React اور TypeScript میں 5+ سال کا تجربہ رکھنے والا فرنٹ اینڈ ڈیولپر۔ بیک اینڈ ابھی سیکھ رہا ہوں، اور یہ کام Ruby on Rails پر بنے اپنے پروڈکٹ DIA میں عملی طور پر کرتا ہوں۔ ابتدائی سطح کی backend اور full stack ملازمتیں بھی قبول ہیں۔',
+    details: 'میں AI ایجنٹس، خودکار ٹیسٹ اور CI کے ساتھ کام کرتا ہوں۔',
+    stats: { exp: '5+ سال', projects: '20+', eng: 'انگریزی C1' },
+    statsLabels: { exp: 'تجربہ', projects: 'پروجیکٹس', eng: 'مہارت' },
     portraitAlt: 'ریکارڈو کامیلو کی تصویر',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'کارکردگی اور SEO',
-      desc: 'فوری لوڈنگ اور زیادہ سے زیادہ نامیاتی نمائش کو یقینی بنانے کے لیے انتہائی اصلاح۔',
+      desc: 'تیز، قابلِ رسائی صفحات جو سرچ انجن میں آسانی سے مل جائیں۔',
     },
   },
   skills: { title: 'ٹیکنالوجی', subtitle: 'اور ٹولز' },
@@ -56,7 +56,20 @@ const translation: TranslationContent = {
     viewProject: 'پروجیکٹ دیکھیں',
     viewFullSize: 'مکمل سائز دیکھیں',
     projectCategory: 'پروجیکٹ زمرہ',
-    comingSoon: 'جلد ہی',
+    featured: 'مرکزی پروجیکٹ',
+    projects: {
+      dia: 'میرا مرکزی پروجیکٹ: خوابوں کی ڈائری اور کمیونٹی، جو بطور ڈیفالٹ نجی ہے۔ یہ خوابوں کے درمیان تعلق دکھاتا ہے اور AI کے ذریعے غور و فکر پیش کرتا ہے۔ Ruby on Rails اور PostgreSQL سے بنا، خودکار ٹیسٹ اور CI کے ساتھ۔',
+      'itu-pneus': 'ٹائروں کی دکان کی ویب سائٹ، خدمات، آفرز اور رابطے کے ساتھ۔',
+      'edificio-canada': 'برازیل کے شہر بیلو ہوریزونٹے کی ایک رہائشی عمارت کا لینڈنگ پیج۔',
+      'pomodoro-claw': 'پومودورو ٹائمر جس میں ہر مکمل سیشن پر ایک کلیکٹیبل ملتا ہے۔',
+      'tree-ascension': 'Canvas پر بنی idle ٹاور ڈیفنس گیم، براؤزر میں کھیلی جا سکتی ہے۔',
+      savana:
+        'دو زبانوں میں پالتو جانوروں کی دکان کا مطالعاتی پروجیکٹ، کارٹ اور گلوبل اسٹیٹ کے ساتھ۔',
+      'breath-natural': 'پودوں کی دکان کا مطالعاتی پروجیکٹ، کارٹ، تراجم اور API ڈیٹا کے ساتھ۔',
+      'food-hut': 'فوڈ ڈیلیوری لینڈنگ پیج، Figma ڈیزائن پر مبنی مطالعاتی پروجیکٹ۔',
+      ambrosia:
+        'سیب کی ایک قسم پر انٹرایکٹو مضمون، Rust میں لکھا اور WebAssembly میں کمپائل کیا گیا۔',
+    },
   },
   career: {
     title: 'پیشہ ورانہ',
@@ -68,7 +81,7 @@ const translation: TranslationContent = {
         period: 'نومبر 2025 — موجودہ',
         company: 'Consir Informática',
         role: 'فرنٹ اینڈ انجینئر',
-        desc: 'Vue.js 3 + TypeScript پر لیگیسی یونین مینجمنٹ سسٹم کی جدیدیت میں تکنیکی قیادت۔ Pinia اور PWA کے ساتھ اسٹور بیسڈ آرکیٹیکچر کا نفاذ۔',
+        desc: 'ایک پرانے اندرونی سسٹم کی Pinia اور PWA کے ساتھ Vue 3 اور TypeScript پر منتقلی۔ میں روزانہ AI ایجنٹس استعمال کرتا ہوں، ٹیسٹ اور CI کی مدد سے۔',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +89,15 @@ const translation: TranslationContent = {
         period: 'جولائی 2025 — نومبر 2025',
         company: 'Consir Informática',
         role: 'مڈ فرنٹ اینڈ انجینئر',
-        desc: 'Vue.js، TypeScript اور اعلیٰ سطح کی دیکھ بھال پر مرکوز قابل توسیع انٹرپرائز سسٹم انجینئرنگ۔',
+        desc: 'Vue.js اور TypeScript کے ساتھ کاروباری سسٹمز کی تیاری اور دیکھ بھال۔',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'جنوری 2025 — جولائی 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'فرنٹ اینڈ کنسلٹنٹ',
-        desc: 'تبدیلی اور کارکردگی پر مرکوز اعلیٰ اثر والے منصوبوں (Itu Pneus, RvOne, Cajuscript) پر تکنیکی قیادت۔',
+        desc: 'Itu Pneus اور RvOne جیسے کلائنٹس کے لیے ویب سائٹس اور ٹولز، کارکردگی اور SEO پر توجہ کے ساتھ۔',
         tags: ['Next.js 15', 'SEO', 'مشاورہ'],
       },
       {
@@ -115,7 +128,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'اپنے',
     subtitle: 'ڈیجیٹل پروڈکٹ کو اپ گریڈ کریں',
-    desc: 'ایسی برانڈز کے ساتھ تعاون کرنے کے لیے تیار جو خوبصورت انجینئرنگ اور عالمی معیار کا ڈیزائن تلاش کر رہی ہیں۔',
+    desc: 'کوئی ملازمت یا پروجیکٹ ہے؟ بتائیں آپ کو کیا چاہیے، میں جواب دوں گا کہ کیسے مدد کر سکتا ہوں۔',
     button: 'مجھے ای میل کریں',
     whatsapp: 'WhatsApp',
   },

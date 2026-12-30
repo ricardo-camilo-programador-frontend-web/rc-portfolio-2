@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'ريكاردو كاميلو | مهندس واجهة أمامية',
-    desc: 'مهندس واجهة أمامية ومتخصص في Vue.js/TypeScript مع أكثر من 6 سنوات من الخبرة. خبير في Vue 3 و React و Next.js.',
+    desc: 'مطور واجهات أمامية بخبرة تزيد عن 5 سنوات في Vue.js و React و TypeScript. أبني DIA، وهو منتج بـ Ruby on Rails. متاح للعمل عن بُعد والعمل الحر.',
   },
   errorBoundary: { title: 'حدث خطأ ما.', retry: 'حاول مرة أخرى' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'مهندس واجهة أمامية',
-    subtitle: 'ومتخصص في Vue.js',
-    desc: 'أكثر من 6 سنوات من الخبرة في تحويل تحديات الأعمال إلى حلول رقمية عالية التأثير. خبير في Vue.js و TypeScript وهندسة الأداء العالي.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: 'أكثر من 5 سنوات في بناء الواجهات باستخدام Vue.js و React و TypeScript. أتوسع الآن نحو full stack ببناء DIA، منتجي الخاص.',
     cta: 'لنتحدث',
-    badge: 'متاح للعمل الحر',
+    badge: 'متاح للعمل عن بُعد والعمل الحر',
   },
   about: {
-    quote: 'التميز التقني هو نتيجة النية والتنفيذ مثالية.',
-    bio: 'أنا ريكاردو كاميلو، مطور واجهة أمامية مع أكثر من 6 سنوات من الخبرة. متخصص في Vue.js و TypeScript، أجمع بين الخبرة التقنية الصلبة والانضباط الاستثنائي لتقديم حلول عالية الجودة.',
-    details: 'ملف DISC: الباحث — التركيز على الدقة التقنية والحلول القابلة للتوسع.',
-    stats: { exp: '6+ سنوات', projects: '20+ مشروع مُسلم', eng: 'إنجليزي C1' },
-    statsLabels: { exp: 'الخبرة', projects: 'مصنوع يدوياً', eng: 'الإتقان' },
+    quote: 'العمل الجيد يُختبر ويُراجع ويُسلَّم.',
+    bio: 'أنا ريكاردو كاميلو، مطور واجهات أمامية بخبرة تزيد عن 5 سنوات في Vue.js و React و TypeScript. ما زلت أتعلم الواجهة الخلفية، وأفعل ذلك عمليًا في DIA، منتجي المبني بـ Ruby on Rails. أقبل أيضًا وظائف backend و full stack للمبتدئين.',
+    details: 'أعمل مع وكلاء الذكاء الاصطناعي والاختبارات الآلية و CI.',
+    stats: { exp: '5+ سنوات', projects: '20+', eng: 'إنجليزي C1' },
+    statsLabels: { exp: 'الخبرة', projects: 'مشاريع', eng: 'الإتقان' },
     portraitAlt: 'صورة ريكاردو كاميلو',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'الأداء وتحسين محركات البحث',
-      desc: 'تحسين شديد لضمان التحميل الفوري والحد الأقصى من الرؤية العضوية.',
+      desc: 'صفحات سريعة وسهلة الوصول ويسهل العثور عليها في محركات البحث.',
     },
   },
   skills: { title: 'التقنيات', subtitle: 'والأدوات' },
@@ -56,7 +56,18 @@ const translation: TranslationContent = {
     viewProject: 'عرض المشروع',
     viewFullSize: 'عرض بالحجم الكامل',
     projectCategory: 'فئة المشروع',
-    comingSoon: 'قريباً',
+    featured: 'المشروع الرئيسي',
+    projects: {
+      dia: 'مشروعي الرئيسي: يوميات ومجتمع للأحلام، خاص افتراضيًا. يعرض الروابط بين الأحلام ويقدم تأملات بالذكاء الاصطناعي. مبني بـ Ruby on Rails و PostgreSQL، مع اختبارات آلية و CI.',
+      'itu-pneus': 'موقع لمتجر إطارات، يعرض الخدمات والعروض وطرق التواصل.',
+      'edificio-canada': 'صفحة هبوط لمبنى سكني في بيلو هوريزونتي، البرازيل.',
+      'pomodoro-claw': 'مؤقت بومودورو تمنحك فيه كل جلسة مكتملة قطعة قابلة للجمع.',
+      'tree-ascension': 'لعبة دفاع عن الأبراج من نوع idle مرسومة على Canvas، تُلعب في المتصفح.',
+      savana: 'مشروع دراسي لمتجر حيوانات أليفة بلغتين، مع سلة مشتريات وحالة عامة.',
+      'breath-natural': 'مشروع دراسي لمتجر نباتات مع سلة مشتريات وترجمات وبيانات من API.',
+      'food-hut': 'صفحة هبوط لتوصيل الطعام، مشروع دراسي مبني على تصميم Figma.',
+      ambrosia: 'مقال تفاعلي عن أحد أصناف التفاح، مكتوب بـ Rust ومُترجم إلى WebAssembly.',
+    },
   },
   career: {
     title: 'المسار',
@@ -68,7 +79,7 @@ const translation: TranslationContent = {
         period: 'نوفمبر 2025 — الحالي',
         company: 'Consir Informática',
         role: 'مهندس واجهة أمامية',
-        desc: 'قيادة تقنية لتحديث نظام إدارة نقابي قديم إلى Vue.js 3 + TypeScript. تنفيذ بنية قائمة على المتاجر مع Pinia و PWA.',
+        desc: 'نقل نظام داخلي قديم إلى Vue 3 و TypeScript، مع Pinia و PWA. أستخدم وكلاء الذكاء الاصطناعي يوميًا بدعم من الاختبارات و CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +87,15 @@ const translation: TranslationContent = {
         period: 'يوليو 2025 — نوفمبر 2025',
         company: 'Consir Informática',
         role: 'مهندس واجهة أمامية متوسط',
-        desc: 'هندسة أنظمة مؤسسية قابلة للتوسع تركز على Vue.js و TypeScript وصيانة عالية المستوى.',
+        desc: 'تطوير وصيانة أنظمة الشركات باستخدام Vue.js و TypeScript.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'يناير 2025 — يوليو 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'مستشار واجهة أمامية',
-        desc: 'قيادة تقنية في مشاريع عالية التأثير (Itu Pneus, RvOne, Cajuscript) مع التركيز على التحويل والأداء.',
+        desc: 'مواقع وأدوات لعملاء مثل Itu Pneus و RvOne، مع الاهتمام بالأداء و SEO.',
         tags: ['Next.js 15', 'SEO', 'Consultancy'],
       },
       {
@@ -115,7 +126,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'طوّر',
     subtitle: 'منتجك الرقمي',
-    desc: 'مستعد للتعاون مع العلامات التجارية التي تبحث عن هندسة أنيقة وتصميم عالمي المستوى.',
+    desc: 'هل لديك وظيفة أو مشروع؟ أخبرني بما تحتاجه وسأرد عليك بكيف يمكنني المساعدة.',
     button: 'أرسل لي بريدًا إلكترونيًا',
     whatsapp: 'واتساب',
   },

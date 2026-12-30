@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Frontend Engineer',
-    desc: 'Frontend Engineer & Vue.js/TypeScript Specialist with 6+ years of experience. Expert in Vue 3, React, and Next.js.',
+    desc: 'Frontend developer with 5+ years in Vue.js, React and TypeScript. Building DIA, a Ruby on Rails product. Open to remote roles and freelance work.',
   },
   errorBoundary: { title: 'Something went wrong.', retry: 'Try again' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Frontend Engineer',
-    subtitle: '& Vue.js Specialist',
-    desc: '6+ years of experience turning business challenges into high-impact digital solutions. Expert in Vue.js, TypeScript, and extreme performance architectures.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: '5+ years building interfaces with Vue.js, React and TypeScript. Now growing into full stack by building DIA, my own product.',
     cta: "Let's Talk",
-    badge: 'Available for Freelance',
+    badge: 'Open to remote roles & freelance',
   },
   about: {
-    quote: 'Technical excellence is the result of intention and flawless execution.',
-    bio: 'I am Ricardo Camilo, Frontend Developer with 6+ years of experience. I specialize in Vue.js and TypeScript, combining solid technical expertise with exceptional discipline to deliver high-quality solutions.',
-    details: 'DISC Profile: Investigator — Focus on technical precision and scalable solutions.',
-    stats: { exp: '6+ Years', projects: '20+ Delivered', eng: 'English C1' },
-    statsLabels: { exp: 'Experience', projects: 'Handcrafted', eng: 'Proficiency' },
+    quote: 'Good work is tested, reviewed and delivered.',
+    bio: "I'm Ricardo Camilo, a frontend developer with 5+ years of experience in Vue.js, React and TypeScript. I'm still learning backend, and I do it hands-on with DIA, my Ruby on Rails product. I'm also open to entry-level backend and full stack roles.",
+    details: 'I work with AI agents, automated tests and CI.',
+    stats: { exp: '5+ Years', projects: '20+', eng: 'English C1' },
+    statsLabels: { exp: 'Experience', projects: 'Projects', eng: 'Proficiency' },
     portraitAlt: 'Ricardo Camilo Portrait',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Performance & SEO',
-      desc: 'Extreme optimization ensuring instant loading and maximum organic visibility.',
+      desc: 'Fast, accessible pages that are easy to find in search engines.',
     },
   },
   skills: { title: 'Tech', subtitle: 'Stack' },
@@ -56,7 +56,19 @@ const translation: TranslationContent = {
     viewProject: 'View Project',
     viewFullSize: 'View full size',
     projectCategory: 'Category',
-    comingSoon: 'Coming Soon',
+    featured: 'Main project',
+    projects: {
+      dia: 'My main project: a dream journal and community, private by default. It maps the connections between dreams and offers AI reflections. Built with Ruby on Rails and PostgreSQL, with automated tests and CI.',
+      'itu-pneus': 'Website for a tire shop, with services, offers and contact.',
+      'edificio-canada': 'Landing page for a residential building in Belo Horizonte, Brazil.',
+      'pomodoro-claw': 'Pomodoro timer where each finished session earns a collectible.',
+      'tree-ascension': 'Idle tower defense game drawn on Canvas, playable in the browser.',
+      savana: 'Pet shop study in two languages, with a cart and global state.',
+      'breath-natural': 'Plant shop study with a cart, translations and data from an API.',
+      'food-hut': 'Food delivery landing page, a study built from a Figma design.',
+      ambrosia:
+        'Interactive article about an apple variety, written in Rust and compiled to WebAssembly.',
+    },
   },
   career: {
     title: 'Professional',
@@ -68,7 +80,7 @@ const translation: TranslationContent = {
         period: 'Nov 2025 — Present',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Technical leadership in modernizing a legacy union management system to Vue.js 3 + TypeScript. Implementing store-based architecture with Pinia and PWA.',
+        desc: 'Migrating a legacy internal system to Vue 3 and TypeScript, with Pinia and PWA. I use AI agents daily, backed by tests and CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +88,15 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Nov 2025',
         company: 'Consir Informática',
         role: 'Mid Frontend Engineer',
-        desc: 'Scalable enterprise systems engineering focused on Vue.js, TypeScript and high-level maintenance.',
+        desc: 'Development and maintenance of business systems with Vue.js and TypeScript.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Jan 2025 — Jul 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Frontend Consultant',
-        desc: 'Technical leadership on high-impact projects (Itu Pneus, RvOne, Cajuscript) focused on conversion and performance.',
+        desc: 'Websites and tools for clients such as Itu Pneus and RvOne, with care for performance and SEO.',
         tags: ['Next.js 15', 'SEO', 'Consultancy'],
       },
       {
@@ -115,7 +127,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Upgrade your',
     subtitle: 'Digital Product',
-    desc: 'Ready to collaborate with brands seeking elegant engineering and world-class design.',
+    desc: 'Have a job opening or a project? Tell me what you need and I will reply with how I can help.',
     button: 'Email Me',
     whatsapp: 'WhatsApp Me',
   },
