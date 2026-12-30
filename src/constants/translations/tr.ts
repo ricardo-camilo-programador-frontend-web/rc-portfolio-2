@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Frontend Mühendisi',
-    desc: '6+ yıl deneyimli Frontend Mühendisi ve Vue.js/TypeScript Uzmanı. Vue 3, React ve Next.js konusunda uzman.',
+    desc: 'Vue.js, React ve TypeScript ile 5+ yıl deneyimli frontend geliştirici. Ruby on Rails ile DIA adlı ürünü geliştiriyorum. Uzaktan ve freelance işlere açığım.',
   },
   errorBoundary: { title: 'Bir şeyler ters gitti.', retry: 'Tekrar dene' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Frontend Mühendisi',
-    subtitle: 've Vue.js Uzmanı',
-    desc: 'İş zorluklarını yüksek etkili dijital çözümlere dönüştürmede 6+ yıl deneyim. Vue.js, TypeScript ve uç performans mimarilerinde uzman.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: '5+ yıldır Vue.js, React ve TypeScript ile arayüzler geliştiriyorum. Şimdi kendi ürünüm DIA ile full stack yönünde ilerliyorum.',
     cta: 'Konuşalım',
-    badge: 'Freelance için Müsait',
+    badge: 'Uzaktan iş ve freelance için açık',
   },
   about: {
-    quote: 'Teknik mükemmellik, niyet ve kusursuz yürütmenin sonucudur.',
-    bio: 'Ben Ricardo Camilo, 6+ yıl deneyimli Frontend Geliştirici. Vue.js ve TypeScript konusunda uzmanım, yüksek kaliteli çözümler sunmak için sağlam teknik uzmanlığı olağanüstü disiplinle birleştiriyorum.',
-    details: 'DISC Profili: Araştırmacı — Teknik hassasiyet ve ölçeklenebilir çözümlere odaklanma.',
-    stats: { exp: '6+ Yıl', projects: '20+ Teslim Edildi', eng: 'İngilizce C1' },
-    statsLabels: { exp: 'Deneyim', projects: 'El yapımı', eng: 'Yetkinlik' },
+    quote: 'İyi iş test edilir, gözden geçirilir ve teslim edilir.',
+    bio: 'Ben Ricardo Camilo, Vue.js, React ve TypeScript ile 5+ yıl deneyimli bir frontend geliştiriciyim. Backend tarafını hâlâ öğreniyorum ve bunu Ruby on Rails ile yaptığım ürünüm DIA üzerinde uygulayarak yapıyorum. Giriş seviyesi backend ve full stack pozisyonlara da açığım.',
+    details: 'Yapay zekâ ajanları, otomatik testler ve CI ile çalışıyorum.',
+    stats: { exp: '5+ Yıl', projects: '20+', eng: 'İngilizce C1' },
+    statsLabels: { exp: 'Deneyim', projects: 'Proje', eng: 'Yetkinlik' },
     portraitAlt: 'Ricardo Camilo portresi',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Performans ve SEO',
-      desc: 'Anında yükleme ve maksimum organik görünürlük sağlamak için uç optimizasyon.',
+      desc: 'Hızlı, erişilebilir ve arama motorlarında kolay bulunan sayfalar.',
     },
   },
   skills: { title: 'Teknolojiler', subtitle: '& Araçlar' },
@@ -56,7 +56,20 @@ const translation: TranslationContent = {
     viewProject: 'Projeyi Gör',
     viewFullSize: 'Tam boyutu görüntüle',
     projectCategory: 'Proje kategorisi',
-    comingSoon: 'Çok Yakında',
+    featured: 'Ana proje',
+    projects: {
+      dia: 'Ana projem: varsayılan olarak gizli bir rüya günlüğü ve topluluğu. Rüyalar arasındaki bağlantıları gösterir ve yapay zekâ ile yorumlar sunar. Ruby on Rails ve PostgreSQL ile, otomatik testler ve CI kullanılarak yapıldı.',
+      'itu-pneus': 'Hizmetler, teklifler ve iletişim bilgileri içeren bir lastikçi sitesi.',
+      'edificio-canada': "Brezilya, Belo Horizonte'deki bir konut binası için açılış sayfası.",
+      'pomodoro-claw':
+        'Tamamlanan her oturumun bir koleksiyon parçası kazandırdığı Pomodoro sayacı.',
+      'tree-ascension': 'Canvas ile çizilmiş, tarayıcıda oynanan idle kule savunma oyunu.',
+      savana: "Sepeti ve global state'i olan, iki dilli evcil hayvan mağazası çalışması.",
+      'breath-natural': 'Sepet, çeviriler ve API verisi içeren bitki mağazası çalışması.',
+      'food-hut': 'Bir Figma tasarımından yapılan yemek teslimatı açılış sayfası çalışması.',
+      ambrosia:
+        "Bir elma çeşidi hakkında, Rust ile yazılıp WebAssembly'ye derlenen etkileşimli makale.",
+    },
   },
   career: {
     title: 'Profesyonel',
@@ -68,7 +81,7 @@ const translation: TranslationContent = {
         period: 'Kas 2025 — Günümüz',
         company: 'Consir Informática',
         role: 'Frontend Mühendisi',
-        desc: "Eski sendika yönetim sistemini Vue.js 3 + TypeScript'e modernleştirme konusunda teknik liderlik. Pinia ve PWA ile mağaza tabanlı mimari uygulaması.",
+        desc: "Eski bir iç sistemin Pinia ve PWA ile Vue 3 ve TypeScript'e taşınması. Her gün testler ve CI desteğiyle yapay zekâ ajanları kullanıyorum.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +89,15 @@ const translation: TranslationContent = {
         period: 'Tem 2025 — Kas 2025',
         company: 'Consir Informática',
         role: 'Orta Seviye Frontend Mühendisi',
-        desc: 'Vue.js, TypeScript ve üst düzey bakıma odaklı ölçeklenebilir kurumsal sistem mühendisliği.',
+        desc: 'Vue.js ve TypeScript ile kurumsal sistemlerin geliştirilmesi ve bakımı.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Oca 2025 — Tem 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Frontend Danışmanı',
-        desc: 'Dönüşüm ve performansa odaklanan yüksek etki projelerinde (Itu Pneus, RvOne, Cajuscript) teknik liderlik.',
+        desc: "Itu Pneus ve RvOne gibi müşteriler için performansa ve SEO'ya özen gösterilen siteler ve araçlar.",
         tags: ['Next.js 15', 'SEO', 'Danışmanlık'],
       },
       {
@@ -115,7 +128,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Dijital',
     subtitle: 'Ürününüzü Yükseltin',
-    desc: 'Zarif mühendislik ve dünya standartlarında tasarım arayan markalarla işbirliği yapmaya hazır.',
+    desc: 'Açık bir pozisyonunuz veya projeniz mi var? İhtiyacınızı anlatın, nasıl yardımcı olabileceğimi yazayım.',
     button: 'Bana E-posta Gönder',
     whatsapp: 'WhatsApp',
   },

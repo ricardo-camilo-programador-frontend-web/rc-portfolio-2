@@ -5,7 +5,7 @@ import { memo, useState } from 'react'
 
 interface ProjectCardProps {
   project: Project
-  comingSoonLabel: string
+  description: string
   viewProjectLabel: string
   viewFullSizeLabel: string
   projectCategoryLabel: string
@@ -31,7 +31,7 @@ const generateSrcSet = (baseUrl: string): string | undefined => {
 export const ProjectCard: FC<ProjectCardProps> = memo(
   ({
     project,
-    comingSoonLabel,
+    description,
     viewProjectLabel,
     viewFullSizeLabel,
     projectCategoryLabel,
@@ -48,22 +48,6 @@ export const ProjectCard: FC<ProjectCardProps> = memo(
         contentVisibility: 'auto',
         containIntrinsicSize: '400px 300px',
       } as React.CSSProperties,
-    }
-
-    if (project.comingSoon || !project.image) {
-      return (
-        <article className={cardProps.className} dir={cardProps.dir} style={cardProps.style}>
-          <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
-            <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[#E5D5C0]/70 mb-3">
-              {project.category}
-            </span>
-            <h3 className="text-lg font-bold text-[#E5D5C0] mb-2">{project.title}</h3>
-            <span className="text-[8px] uppercase tracking-widest text-[#E5D5C0]/60">
-              {comingSoonLabel}
-            </span>
-          </div>
-        </article>
-      )
     }
 
     const optimizedImage = optimizeImageUrl(project.image)
@@ -114,7 +98,7 @@ export const ProjectCard: FC<ProjectCardProps> = memo(
               fetchPriority="low"
             />
             <div
-              className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/50 to-transparent transition-opacity duration-300"
+              className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/70 to-transparent transition-opacity duration-300"
               aria-hidden="true"
             />
           </>
@@ -132,7 +116,8 @@ export const ProjectCard: FC<ProjectCardProps> = memo(
               </span>
             ))}
           </div>
-          <h3 className="text-lg font-bold text-[#E5D5C0] mb-3">{project.title}</h3>
+          <h3 className="text-lg font-bold text-[#E5D5C0] mb-2">{project.title}</h3>
+          <p className="text-xs leading-relaxed text-[#E5D5C0]/80 mb-3">{description}</p>
           <div className="flex items-center gap-2 text-[10px] uppercase tracking-widest text-[#E5D5C0]">
             <span>{viewProjectLabel}</span>
             <ArrowUpRight size={14} aria-hidden="true" />

@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Ingénieur Frontend',
-    desc: "Ingénieur Frontend et spécialiste Vue.js/TypeScript avec plus de 6 ans d'expérience. Expert en Vue 3, React et Next.js.",
+    desc: 'Développeur frontend avec plus de 5 ans en Vue.js, React et TypeScript. Je construis DIA, un produit en Ruby on Rails. Ouvert aux postes à distance et au freelance.',
   },
   errorBoundary: { title: 'Une erreur est survenue.', retry: 'Réessayer' },
   nav: {
@@ -21,18 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Ingénieur Frontend',
-    subtitle: 'et spécialiste Vue.js',
-    desc: "Plus de 6 ans d'expérience à transformer les défis commerciaux en solutions numériques à fort impact. Expert en Vue.js, TypeScript et architectures de performance extrême.",
+    subtitle: 'Vue.js & TypeScript',
+    desc: "Plus de 5 ans à créer des interfaces avec Vue.js, React et TypeScript. J'évolue vers le full stack en construisant DIA, mon propre produit.",
     cta: 'Discutons',
-    badge: 'Disponible pour freelance',
+    badge: 'Ouvert au télétravail et au freelance',
   },
   about: {
-    quote: "L'excellence technique est le résultat de l'intention et de l'exécution impeccable.",
-    bio: "Je suis Ricardo Camilo, développeur Frontend avec plus de 6 ans d'expérience. Je suis spécialisé en Vue.js et TypeScript, alliant expertise technique solide et discipline exceptionnelle pour des livrables de haute qualité.",
-    details:
-      'Profil DISC : Investigateur — Accent sur la précision technique et les solutions évolutives.',
-    stats: { exp: '6+ ans', projects: '20+ livrés', eng: 'Anglais C1' },
-    statsLabels: { exp: 'Expérience', projects: 'Fait main', eng: 'Maîtrise' },
+    quote: 'Un bon travail est testé, relu et livré.',
+    bio: "Je suis Ricardo Camilo, développeur frontend avec plus de 5 ans d'expérience en Vue.js, React et TypeScript. J'apprends encore le backend, et je le fais par la pratique avec DIA, mon produit en Ruby on Rails. J'accepte aussi des postes débutants en backend et full stack.",
+    details: 'Je travaille avec des agents IA, des tests automatisés et la CI.',
+    stats: { exp: '5+ ans', projects: '20+', eng: 'Anglais C1' },
+    statsLabels: { exp: 'Expérience', projects: 'Projets', eng: 'Maîtrise' },
     portraitAlt: 'Portrait de Ricardo Camilo',
   },
   services: {
@@ -46,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Performance & SEO',
-      desc: 'Optimisation extrême pour un chargement instantané et une visibilité organique maximale.',
+      desc: 'Des pages rapides, accessibles et faciles à trouver dans les moteurs de recherche.',
     },
   },
   skills: { title: 'Technologies', subtitle: '& Outils' },
@@ -57,7 +56,21 @@ const translation: TranslationContent = {
     viewProject: 'Voir le Projet',
     viewFullSize: 'Voir en taille réelle',
     projectCategory: 'Catégorie du projet',
-    comingSoon: 'Bientôt',
+    featured: 'Projet principal',
+    projects: {
+      dia: "Mon projet principal : un journal et une communauté de rêves, privé par défaut. Il montre les liens entre les rêves et propose des réflexions avec l'IA. Réalisé avec Ruby on Rails et PostgreSQL, avec tests automatisés et CI.",
+      'itu-pneus': "Site d'un magasin de pneus, avec services, offres et contact.",
+      'edificio-canada': "Landing page d'un immeuble résidentiel à Belo Horizonte, au Brésil.",
+      'pomodoro-claw':
+        'Minuteur Pomodoro où chaque session terminée rapporte un objet à collectionner.',
+      'tree-ascension': 'Jeu idle de tower defense en Canvas, jouable dans le navigateur.',
+      savana: "Étude d'animalerie en deux langues, avec panier et état global.",
+      'breath-natural':
+        "Étude de boutique de plantes avec panier, traductions et données d'une API.",
+      'food-hut': 'Landing page de livraison de repas, une étude basée sur un design Figma.',
+      ambrosia:
+        'Article interactif sur une variété de pomme, écrit en Rust et compilé en WebAssembly.',
+    },
   },
   career: {
     title: 'Parcours',
@@ -69,7 +82,7 @@ const translation: TranslationContent = {
         period: 'Nov 2025 — Présent',
         company: 'Consir Informática',
         role: 'Ingénieur Frontend',
-        desc: "Direction technique dans la modernisation d'un système legacy de gestion syndicale vers Vue.js 3 + TypeScript. Mise en œuvre d'une architecture basée sur les stores avec Pinia et PWA.",
+        desc: "Migration d'un système interne ancien vers Vue 3 et TypeScript, avec Pinia et PWA. J'utilise des agents IA au quotidien, avec l'appui des tests et de la CI.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -77,15 +90,15 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Nov 2025',
         company: 'Consir Informática',
         role: 'Ingénieur Frontend Intermédiaire',
-        desc: "Ingénierie de systèmes d'entreprise évolutifs axée sur Vue.js, TypeScript et la maintenance de haut niveau.",
+        desc: "Développement et maintenance de systèmes d'entreprise avec Vue.js et TypeScript.",
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Jan 2025 — Jul 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Consultant Frontend',
-        desc: 'Direction technique sur des projets à fort impact (Itu Pneus, RvOne, Cajuscript) axée sur la conversion et la performance.',
+        desc: 'Sites et outils pour des clients comme Itu Pneus et RvOne, avec une attention à la performance et au SEO.',
         tags: ['Next.js 15', 'SEO', 'Consulting'],
       },
       {
@@ -116,7 +129,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Améliorez votre',
     subtitle: 'Produit digital',
-    desc: 'Prêt à collaborer avec des marques recherchant une ingénierie élégante et un design de classe mondiale.',
+    desc: "Vous avez un poste ou un projet ? Dites-moi ce qu'il vous faut et je vous dirai comment je peux aider.",
     button: "M'envoyer un email",
     whatsapp: 'WhatsApp',
   },

@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Kỹ sư Frontend',
-    desc: 'Kỹ sư Frontend & Chuyên gia Vue.js/TypeScript với hơn 6 năm kinh nghiệm. Chuyên gia về Vue 3, React và Next.js.',
+    desc: 'Lập trình viên frontend với hơn 5 năm làm việc cùng Vue.js, React và TypeScript. Đang xây dựng DIA, một sản phẩm Ruby on Rails. Sẵn sàng làm việc từ xa và freelance.',
   },
   errorBoundary: { title: 'Đã xảy ra lỗi.', retry: 'Thử lại' },
   nav: {
@@ -21,18 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Kỹ sư Frontend',
-    subtitle: 'và Chuyên gia Vue.js',
-    desc: 'Hơn 6 năm kinh nghiệm biến các thách thức kinh doanh thành giải pháp số có tác động cao. Chuyên gia về Vue.js, TypeScript và kiến trúc hiệu suất cực cao.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: 'Hơn 5 năm xây dựng giao diện với Vue.js, React và TypeScript. Hiện tôi đang tiến tới full stack qua DIA, sản phẩm của riêng mình.',
     cta: 'Nói chuyện',
-    badge: 'Có sẵn cho Freelance',
+    badge: 'Sẵn sàng làm việc từ xa & freelance',
   },
   about: {
-    quote: 'Sự xuất sắc về kỹ thuật là kết quả của ý định và thực hiện hoàn hảo.',
-    bio: 'Tôi là Ricardo Camilo, Nhà phát triển Frontend với hơn 6 năm kinh nghiệm. Tôi chuyên về Vue.js và TypeScript, kết hợp chuyên môn kỹ thuật vững vàng với kỷ luật phi thường để cung cấp giải pháp chất lượng cao.',
-    details:
-      'Hồ sơ DISC: Nhà điều tra — Tập trung vào độ chính xác kỹ thuật và giải pháp có thể mở rộng.',
-    stats: { exp: '6+ năm', projects: '20+ đã bàn giao', eng: 'Tiếng Anh C1' },
-    statsLabels: { exp: 'Kinh nghiệm', projects: 'Thủ công', eng: 'Thành thạo' },
+    quote: 'Công việc tốt là được kiểm thử, rà soát và bàn giao.',
+    bio: 'Tôi là Ricardo Camilo, lập trình viên frontend với hơn 5 năm kinh nghiệm về Vue.js, React và TypeScript. Tôi vẫn đang học backend, và học qua thực hành với DIA, sản phẩm tôi làm bằng Ruby on Rails. Tôi cũng nhận các vị trí backend và full stack ở mức khởi đầu.',
+    details: 'Tôi làm việc với tác nhân AI, kiểm thử tự động và CI.',
+    stats: { exp: '5+ năm', projects: '20+', eng: 'Tiếng Anh C1' },
+    statsLabels: { exp: 'Kinh nghiệm', projects: 'Dự án', eng: 'Thành thạo' },
     portraitAlt: 'Chân dung Ricardo Camilo',
   },
   services: {
@@ -46,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Hiệu suất & SEO',
-      desc: 'Tối ưu hóa cực cao đảm bảo tải ngay lập tức và hiển thị hữu cơ tối đa.',
+      desc: 'Trang nhanh, dễ tiếp cận và dễ tìm trên công cụ tìm kiếm.',
     },
   },
   skills: { title: 'Công nghệ', subtitle: '& Công cụ' },
@@ -57,7 +56,21 @@ const translation: TranslationContent = {
     viewProject: 'Xem Dự án',
     viewFullSize: 'Xem kích thước đầy đủ',
     projectCategory: 'Danh mục dự án',
-    comingSoon: 'Sắp ra mắt',
+    featured: 'Dự án chính',
+    projects: {
+      dia: 'Dự án chính của tôi: nhật ký và cộng đồng về giấc mơ, mặc định riêng tư. Ứng dụng cho thấy mối liên hệ giữa các giấc mơ và đưa ra suy ngẫm bằng AI. Làm bằng Ruby on Rails và PostgreSQL, có kiểm thử tự động và CI.',
+      'itu-pneus': 'Trang web cửa hàng lốp xe, có dịch vụ, ưu đãi và liên hệ.',
+      'edificio-canada': 'Landing page cho một tòa nhà dân cư ở Belo Horizonte, Brazil.',
+      'pomodoro-claw': 'Đồng hồ Pomodoro, mỗi phiên hoàn thành nhận một món sưu tầm.',
+      'tree-ascension': 'Trò chơi idle thủ thành vẽ bằng Canvas, chơi ngay trên trình duyệt.',
+      savana:
+        'Dự án học tập về cửa hàng thú cưng, hai ngôn ngữ, có giỏ hàng và trạng thái toàn cục.',
+      'breath-natural':
+        'Dự án học tập về cửa hàng cây cảnh, có giỏ hàng, bản dịch và dữ liệu từ API.',
+      'food-hut': 'Landing page giao đồ ăn, dự án học tập dựa trên thiết kế Figma.',
+      ambrosia:
+        'Bài viết tương tác về một giống táo, viết bằng Rust và biên dịch sang WebAssembly.',
+    },
   },
   career: {
     title: 'Lịch sử',
@@ -69,7 +82,7 @@ const translation: TranslationContent = {
         period: 'Tháng 11/2025 — Hiện tại',
         company: 'Consir Informática',
         role: 'Kỹ sư Frontend',
-        desc: 'Lãnh đạo kỹ thuật trong việc hiện đại hóa hệ thống quản lý công đoàn legacy sang Vue.js 3 + TypeScript. Triển khai kiến trúc dựa trên store với Pinia và PWA.',
+        desc: 'Chuyển một hệ thống nội bộ cũ sang Vue 3 và TypeScript, với Pinia và PWA. Tôi dùng tác nhân AI hằng ngày, có kiểm thử và CI hỗ trợ.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -77,15 +90,15 @@ const translation: TranslationContent = {
         period: 'Tháng 7/2025 — Tháng 11/2025',
         company: 'Consir Informática',
         role: 'Kỹ sư Frontend Mid',
-        desc: 'Kỹ thuật hệ thống doanh nghiệp có khả năng mở rộng tập trung vào Vue.js, TypeScript và bảo trì cấp cao.',
+        desc: 'Phát triển và bảo trì hệ thống doanh nghiệp với Vue.js và TypeScript.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Tháng 1/2025 — Tháng 7/2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Tư vấn Frontend',
-        desc: 'Lãnh đạo kỹ thuật trong các dự án tác động cao (Itu Pneus, RvOne, Cajuscript) tập trung vào chuyển đổi và hiệu suất.',
+        desc: 'Trang web và công cụ cho khách hàng như Itu Pneus và RvOne, chú trọng hiệu năng và SEO.',
         tags: ['Next.js 15', 'SEO', 'Tư vấn'],
       },
       {
@@ -116,7 +129,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Nâng cấp',
     subtitle: 'Sản phẩm số của bạn',
-    desc: 'Sẵn sàng hợp tác với các thương hiệu tìm kiếm kỹ thuật thanh lịch và thiết kế đẳng cấp thế giới.',
+    desc: 'Bạn có vị trí tuyển dụng hoặc dự án? Hãy cho tôi biết bạn cần gì, tôi sẽ trả lời mình có thể giúp thế nào.',
     button: 'Gửi email cho tôi',
     whatsapp: 'WhatsApp',
   },

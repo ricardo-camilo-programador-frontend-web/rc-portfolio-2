@@ -4,7 +4,7 @@ import type { TranslationContent } from './constants/translation-types'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react'
 import { Hero } from './components/Hero'
 import { Navigation } from './components/Navigation'
-import { PROJECTS, USER_PHOTO } from './constants/data'
+import { FEATURED_PROJECT, PROJECTS, USER_PHOTO } from './constants/data'
 import { env } from './constants/env'
 import { LANGUAGES, type LanguageCode } from './constants/languages'
 import portugueseTranslation from './constants/translations/pt'
@@ -282,7 +282,9 @@ const App: FC = () => {
             viewProject={t.work.viewProject}
             viewFullSize={t.work.viewFullSize}
             projectCategory={t.work.projectCategory}
-            comingSoon={t.work.comingSoon}
+            featuredLabel={t.work.featured}
+            descriptions={t.work.projects}
+            featuredProject={FEATURED_PROJECT}
             projects={PROJECTS}
             isRtl={isRtl}
           />

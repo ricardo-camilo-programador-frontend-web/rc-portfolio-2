@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Ingegnere Frontend',
-    desc: 'Ingegnere Frontend e specialista Vue.js/TypeScript con oltre 6 anni di esperienza. Esperto in Vue 3, React e Next.js.',
+    desc: 'Sviluppatore frontend con oltre 5 anni in Vue.js, React e TypeScript. Sto costruendo DIA, un prodotto in Ruby on Rails. Aperto a lavoro da remoto e freelance.',
   },
   errorBoundary: { title: 'Qualcosa è andato storto.', retry: 'Riprova' },
   nav: {
@@ -21,17 +21,17 @@ const translation: TranslationContent = {
   },
   hero: {
     title: 'Ingegnere Frontend',
-    subtitle: 'e specialista Vue.js',
-    desc: 'Oltre 6 anni di esperienza nel trasformare le sfide aziendali in soluzioni digitali ad alto impatto. Esperto in Vue.js, TypeScript e architetture a prestazioni estreme.',
+    subtitle: 'Vue.js & TypeScript',
+    desc: 'Oltre 5 anni a creare interfacce con Vue.js, React e TypeScript. Ora cresco verso il full stack costruendo DIA, il mio prodotto.',
     cta: 'Parliamo',
-    badge: 'Disponibile per freelance',
+    badge: 'Aperto a lavoro da remoto e freelance',
   },
   about: {
-    quote: "L'eccellenza tecnica è il risultato di intenzione ed esecuzione impeccabile.",
-    bio: 'Sono Ricardo Camilo, sviluppatore Frontend con oltre 6 anni di esperienza. Specializzato in Vue.js e TypeScript, combino solida competenza tecnica con disciplina eccezionale per fornire soluzioni di alta qualità.',
-    details: 'Profilo DISC: Investigatore — Focus su precisione tecnica e soluzioni scalabili.',
-    stats: { exp: '6+ anni', projects: '20+ consegnati', eng: 'Inglese C1' },
-    statsLabels: { exp: 'Esperienza', projects: 'Artigianale', eng: 'Competenza' },
+    quote: 'Un buon lavoro è testato, revisionato e consegnato.',
+    bio: 'Sono Ricardo Camilo, sviluppatore frontend con oltre 5 anni di esperienza in Vue.js, React e TypeScript. Nel backend sto ancora imparando, e lo faccio in pratica con DIA, il mio prodotto in Ruby on Rails. Accetto anche ruoli iniziali di backend e full stack.',
+    details: 'Lavoro con agenti IA, test automatizzati e CI.',
+    stats: { exp: '5+ anni', projects: '20+', eng: 'Inglese C1' },
+    statsLabels: { exp: 'Esperienza', projects: 'Progetti', eng: 'Competenza' },
     portraitAlt: 'Ritratto di Ricardo Camilo',
   },
   services: {
@@ -45,7 +45,7 @@ const translation: TranslationContent = {
     },
     s3: {
       title: 'Prestazioni e SEO',
-      desc: 'Ottimizzazione estrema per caricamento istantaneo e massima visibilità organica.',
+      desc: 'Pagine veloci, accessibili e facili da trovare nei motori di ricerca.',
     },
   },
   skills: { title: 'Tecnologie', subtitle: '& Strumenti' },
@@ -56,7 +56,20 @@ const translation: TranslationContent = {
     viewProject: 'Vedi Progetto',
     viewFullSize: 'Vedi dimensione intera',
     projectCategory: 'Categoria del progetto',
-    comingSoon: 'Prossimamente',
+    featured: 'Progetto principale',
+    projects: {
+      dia: "Il mio progetto principale: un diario e una comunità di sogni, privato per impostazione predefinita. Mostra le connessioni tra i sogni e offre riflessioni con l'IA. Realizzato con Ruby on Rails e PostgreSQL, con test automatizzati e CI.",
+      'itu-pneus': 'Sito di un negozio di pneumatici, con servizi, offerte e contatti.',
+      'edificio-canada': 'Landing page di un edificio residenziale a Belo Horizonte, in Brasile.',
+      'pomodoro-claw':
+        'Timer Pomodoro in cui ogni sessione completata regala un oggetto da collezione.',
+      'tree-ascension': 'Gioco idle di tower defense in Canvas, giocabile nel browser.',
+      savana: 'Studio di un negozio per animali in due lingue, con carrello e stato globale.',
+      'breath-natural': "Studio di un negozio di piante con carrello, traduzioni e dati da un'API.",
+      'food-hut': 'Landing page di consegna di cibo, uno studio basato su un design Figma.',
+      ambrosia:
+        'Articolo interattivo su una varietà di mela, scritto in Rust e compilato in WebAssembly.',
+    },
   },
   career: {
     title: 'Carriera',
@@ -68,7 +81,7 @@ const translation: TranslationContent = {
         period: 'Nov 2025 — Presente',
         company: 'Consir Informática',
         role: 'Ingegnere Frontend',
-        desc: 'Leadership tecnico nella modernizzazione di un sistema legacy di gestione sindacale verso Vue.js 3 + TypeScript. Implementazione di architettura basata su store con Pinia e PWA.',
+        desc: 'Migrazione di un sistema interno legacy a Vue 3 e TypeScript, con Pinia e PWA. Uso agenti IA ogni giorno, con il supporto di test e CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -76,15 +89,15 @@ const translation: TranslationContent = {
         period: 'Lug 2025 — Nov 2025',
         company: 'Consir Informática',
         role: 'Ingegnere Frontend Mid',
-        desc: 'Ingegneria di sistemi enterprise scalabili focalizzata su Vue.js, TypeScript e manutenzione di alto livello.',
+        desc: 'Sviluppo e manutenzione di sistemi aziendali con Vue.js e TypeScript.',
         tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
         period: 'Gen 2025 — Lug 2025',
-        company: 'Freelance Specialist',
+        company: 'Freelance',
         role: 'Consulente Frontend',
-        desc: 'Leadership tecnico su progetti ad alto impatto (Itu Pneus, RvOne, Cajuscript) focalizzato su conversione e performance.',
+        desc: 'Siti e strumenti per clienti come Itu Pneus e RvOne, con attenzione a prestazioni e SEO.',
         tags: ['Next.js 15', 'SEO', 'Consulenza'],
       },
       {
@@ -115,7 +128,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Migliora il tuo',
     subtitle: 'Prodotto digitale',
-    desc: 'Pronto a collaborare con brand che cercano ingegneria elegante e design di livello mondiale.',
+    desc: 'Hai una posizione aperta o un progetto? Dimmi di cosa hai bisogno e ti rispondo come posso aiutare.',
     button: 'Inviami email',
     whatsapp: 'WhatsApp',
   },
