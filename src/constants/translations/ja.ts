@@ -131,6 +131,8 @@ const translation: TranslationContent = {
     desc: '求人やプロジェクトがありますか？必要なことを教えてください。お手伝いできる内容をお返事します。',
     button: 'メールを送信',
     whatsapp: 'WhatsApp で連絡',
+    whatsappMessage:
+      'こんにちは、Ricardoさん。ポートフォリオを拝見しました。求人またはプロジェクトについてお話ししたいです。',
   },
   footer: {
     rights: '全著作権所有。',

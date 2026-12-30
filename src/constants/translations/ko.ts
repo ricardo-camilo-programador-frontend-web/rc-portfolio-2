@@ -130,6 +130,8 @@ const translation: TranslationContent = {
     desc: '채용 중이거나 프로젝트가 있으신가요? 필요한 것을 알려 주시면 어떻게 도울 수 있을지 답변드리겠습니다.',
     button: '이메일 보내기',
     whatsapp: 'WhatsApp',
+    whatsappMessage:
+      '안녕하세요, Ricardo님! 포트폴리오를 보고 채용 또는 프로젝트에 대해 이야기하고 싶습니다.',
   },
   footer: {
     rights: '모든 권리 보유.',

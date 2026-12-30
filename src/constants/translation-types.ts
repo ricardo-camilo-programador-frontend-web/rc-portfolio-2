@@ -61,7 +61,15 @@ export interface TranslationContent {
     certificate: string
     level: string
   }
-  cta: { title: string; subtitle: string; desc: string; button: string; whatsapp: string }
+  cta: {
+    title: string
+    subtitle: string
+    desc: string
+    button: string
+    whatsapp: string
+    /** Mensagem que já vem escrita ao abrir a conversa no WhatsApp */
+    whatsappMessage: string
+  }
   footer: { rights: string; links: string; github: string; scrollTop: string }
 }
 

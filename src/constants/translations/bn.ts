@@ -130,6 +130,7 @@ const translation: TranslationContent = {
     desc: 'কোনো চাকরি বা প্রকল্প আছে? আপনার কী দরকার জানান, আমি কীভাবে সাহায্য করতে পারি তা জানাব।',
     button: 'আমাকে ইমেইল করুন',
     whatsapp: 'WhatsApp',
+    whatsappMessage: 'নমস্কার Ricardo! আপনার পোর্টফোলিও দেখেছি, একটি চাকরি বা প্রজেক্ট নিয়ে কথা বলতে চাই।',
   },
   footer: {
     rights: 'সর্বস্বত্ব সংরক্ষিত।',

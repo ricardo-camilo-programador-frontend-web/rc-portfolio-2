@@ -132,6 +132,8 @@ const translation: TranslationContent = {
     desc: 'Açık bir pozisyonunuz veya projeniz mi var? İhtiyacınızı anlatın, nasıl yardımcı olabileceğimi yazayım.',
     button: 'Bana E-posta Gönder',
     whatsapp: 'WhatsApp',
+    whatsappMessage:
+      'Merhaba Ricardo! Portfolyonu gördüm, bir pozisyon ya da proje hakkında konuşmak isterim.',
   },
   footer: {
     rights: 'Tüm hakları saklıdır.',

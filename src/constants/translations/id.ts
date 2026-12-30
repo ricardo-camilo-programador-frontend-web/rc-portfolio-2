@@ -131,6 +131,8 @@ const translation: TranslationContent = {
     desc: 'Punya lowongan atau proyek? Ceritakan kebutuhan Anda dan saya akan menjawab bagaimana saya bisa membantu.',
     button: 'Email Saya',
     whatsapp: 'WhatsApp',
+    whatsappMessage:
+      'Halo Ricardo! Saya melihat portofolio Anda dan ingin membahas lowongan atau proyek.',
   },
   footer: {
     rights: 'Hak cipta dilindungi.',
