@@ -132,6 +132,8 @@ const translation: TranslationContent = {
     desc: 'کوئی ملازمت یا پروجیکٹ ہے؟ بتائیں آپ کو کیا چاہیے، میں جواب دوں گا کہ کیسے مدد کر سکتا ہوں۔',
     button: 'مجھے ای میل کریں',
     whatsapp: 'WhatsApp',
+    whatsappMessage:
+      'السلام علیکم Ricardo! آپ کا پورٹ فولیو دیکھا، کسی ملازمت یا پروجیکٹ کے بارے میں بات کرنی ہے۔',
   },
   footer: {
     rights: 'جملہ حقوق محفوظ ہیں۔',

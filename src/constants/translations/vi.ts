@@ -133,6 +133,8 @@ const translation: TranslationContent = {
     desc: 'Bạn có vị trí tuyển dụng hoặc dự án? Hãy cho tôi biết bạn cần gì, tôi sẽ trả lời mình có thể giúp thế nào.',
     button: 'Gửi email cho tôi',
     whatsapp: 'WhatsApp',
+    whatsappMessage:
+      'Chào Ricardo! Tôi đã xem portfolio của bạn và muốn trao đổi về một vị trí hoặc dự án.',
   },
   footer: {
     rights: 'Đã đăng ký bản quyền.',

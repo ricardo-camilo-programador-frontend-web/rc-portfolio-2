@@ -132,6 +132,8 @@ const translation: TranslationContent = {
     desc: 'Haben Sie eine Stelle oder ein Projekt? Sagen Sie mir, was Sie brauchen, und ich antworte, wie ich helfen kann.',
     button: 'E-Mail senden',
     whatsapp: 'WhatsApp',
+    whatsappMessage:
+      'Hallo Ricardo, ich habe Ihr Portfolio gesehen und würde gern über eine Stelle oder ein Projekt sprechen.',
   },
   footer: {
     rights: 'Alle Rechte vorbehalten.',
