@@ -2,6 +2,7 @@ import type { FC } from 'react'
 import type { Language, LanguageCode } from '../constants/languages'
 import type { NavCopy, TranslationContent } from '../constants/translation-types'
 import { memo } from 'react'
+import { handleWhatsAppClick } from '../constants/contact'
 import { MessageCircle } from '../icons'
 import { NavLanguageSwitcher } from './NavLanguageSwitcher'
 import { NavLinks } from './NavLinks'
@@ -62,6 +63,7 @@ export const NavMobileMenu: FC<NavMobileMenuProps> = memo(
 
         <a
           href={whatsappUrl}
+          onClick={handleWhatsAppClick}
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 px-6 py-3 rounded-full border border-[#E5D5C0] text-[#0A0A0A] bg-[#E5D5C0] text-[10px] font-bold uppercase tracking-widest hover:bg-transparent hover:text-[#E5D5C0] transition-all"

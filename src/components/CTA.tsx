@@ -1,5 +1,6 @@
 import type { FC } from 'react'
 import { memo, useRef } from 'react'
+import { handleWhatsAppClick } from '../constants/contact'
 import { env } from '../constants/env'
 import { useReveal } from '../hooks/use-reveal'
 import { MessageCircle } from '../icons'
@@ -48,6 +49,7 @@ export const CTA: FC<CTAProps> = memo(
             </span>
             <a
               href={whatsappUrl}
+              onClick={handleWhatsAppClick}
               target="_blank"
               rel="noopener noreferrer"
               className="px-12 py-5 rounded-full border border-white/10 text-[#E5D5C0] text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-white/5 transition-all flex items-center gap-3 hover:scale-105 transform duration-300"
