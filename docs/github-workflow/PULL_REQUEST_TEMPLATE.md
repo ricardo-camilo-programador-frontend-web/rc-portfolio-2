@@ -261,7 +261,7 @@ Preencha baseado no tipo de mudanca:
 
 ## 📝 Descricao
 
-Esta PR corrige o erro 500 que ocorria ao atualizar telefones de associados.
+Esta PR corrige o erro 500 que ocorria ao atualizar telefones de contatos.
 
 ## 🎯 Tipo de Mudanca
 
@@ -277,16 +277,16 @@ Fixes #330
 
 ```typescript
 // ANTES
-fetchItems: '/associados/telefones'
+fetchItems: '/contatos/telefones'
 
 // DEPOIS  
-fetchItems: '/associados/:id/telefones'
+fetchItems: '/contatos/:id/telefones'
 ```
 
 ## 🧪 Como Testar
 
-1. Navegue para `Cadastro > Associados`
-2. Selecione um associado
+1. Navegue para `Cadastro > Contatos`
+2. Selecione um contato
 3. Acesse a aba de Telefones
 4. Clique em editar um telefone
 5. ✅ **Verifique**: Lista atualiza sem erro 500
@@ -294,7 +294,7 @@ fetchItems: '/associados/:id/telefones'
 ## 📁 Arquivos Modificados
 
 ```
-src/stores/associados/telefone-associado-store.ts
+src/stores/contatos/telefone-contato-store.ts
 ```
 
 ## ✅ Checklist

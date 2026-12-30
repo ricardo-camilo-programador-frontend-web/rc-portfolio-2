@@ -11,9 +11,9 @@ Este documento define o padrao para criacao e manutencao de issues no projeto.
 Uma descricao clara e concisa do que esta acontecendo.
 
 ## 📍 Localizacao
-- **Modulo**: [ex: Cadastro > Associados]
-- **Rota**: [ex: /cadastro/associados]
-- **Arquivo(s)**: [ex: src/views/cadastro/AssociadosView.vue]
+- **Modulo**: [ex: Cadastro > Contatos]
+- **Rota**: [ex: /cadastro/contatos]
+- **Arquivo(s)**: [ex: src/views/cadastro/ContatosView.vue]
 
 ## 🔄 Passos para Reproduzir
 1. Va para '...'
@@ -157,7 +157,7 @@ Formato: `[TIPO] Descricao concisa`
 ### Boas Praticas
 
 **Titulos bons:**
-- `[BUG] Erro 500 ao atualizar telefone de associado`
+- `[BUG] Erro 500 ao atualizar telefone de contato`
 - `[FEAT] Adicionar exportacao CSV na listagem de clientes`
 - `[IMPROVE] Reduzir tempo de carregamento do dashboard`
 
