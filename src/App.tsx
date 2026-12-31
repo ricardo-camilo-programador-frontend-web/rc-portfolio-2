@@ -286,6 +286,7 @@ const App: FC<AppProps> = ({
             viewFullSize={t.work.viewFullSize}
             projectCategory={t.work.projectCategory}
             featuredLabel={t.work.featured}
+            studiesLabel={t.work.studies}
             descriptions={t.work.projects}
             featuredProject={FEATURED_PROJECT}
             projects={PROJECTS}

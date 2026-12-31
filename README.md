@@ -71,7 +71,6 @@ Este projeto usa variaveis de ambiente com prefixo `VITE_` (padrao Vite). Copie 
 | `VITE_GA_MEASUREMENT_ID` | Google Analytics ID | `G-DLRDXGG3V1` |
 | `VITE_GTM_ID` | Google Tag Manager ID | `GTM-5HWWCSZ4` |
 | `VITE_COUNTER_DEV_ID` | Counter.dev ID | `f30df6f3-...` |
-| `VITE_GEMINI_API_KEY` | Google Gemini API Key (opcional) | - |
 
 > **Nota:** No Netlify, configure estas variaveis em Site settings > Environment variables. Apenas variaveis com prefixo `VITE_` sao expostas ao codigo client-side via `import.meta.env`.
 
@@ -84,7 +83,7 @@ rc-portfolio-2/
 │   ├── constants/          # Constantes e env vars
 │   ├── icons/              # Icones customizados
 │   ├── lib/                # Idioma por URL e carregamento das traducoes
-│   ├── services/           # Servicos (analytics, AI)
+│   ├── services/           # Servicos (analytics)
 │   ├── Root.tsx            # Arvore da pagina, igual no pre-render e na hidratacao
 │   └── prerender.tsx       # Renderiza a pagina em HTML no build
 ├── scripts/                # Build: paginas por idioma com SEO, sitemap e service worker
@@ -99,8 +98,7 @@ rc-portfolio-2/
 - [Workflow GitHub](./docs/github-workflow/README.md)
 - [Padroes de Qualidade](./docs/github-workflow/CODE_QUALITY.md)
 - [Padroes de Commit](./docs/github-workflow/COMMIT-PATTERN.md)
-- [Deploy Guide](./DEPLOY.md)
-- [Fixes Log](./FIXES.md)
+- [Manual de QA](./docs/QUALITY_ASSURANCE_MANUAL.md)
 
 ## 📜 Scripts
 

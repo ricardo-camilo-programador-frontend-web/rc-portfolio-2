@@ -11,7 +11,7 @@ Ricardo uses AI agents to deliver faster and reviews, tests and owns every line 
 ## Sections
 
 - [Home](https://ricardo-camilo-dev-frontend-web.netlify.app/#home): Hero introduction and call-to-action
-- [Services](https://ricardo-camilo-dev-frontend-web.netlify.app/#services): Frontend architecture, component libraries, and performance engineering
+- [Services](https://ricardo-camilo-dev-frontend-web.netlify.app/#services): Migration to Vue 3 and TypeScript, custom internal tools, and fast websites with SEO
 - [About](https://ricardo-camilo-dev-frontend-web.netlify.app/#about): Background, experience stats, and personal photo
 - [Certificates](https://ricardo-camilo-dev-frontend-web.netlify.app/#certificates): Language proficiency certifications
 - [Skills](https://ricardo-camilo-dev-frontend-web.netlify.app/#skills): Technical skill stack overview

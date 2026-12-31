@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Vue.js ve React Geliştirme',
-      desc: 'Vue 3, Next.js ve Nuxt ile sağlam uygulamalar. Temiz kod, test edilmiş ve ölçeğe hazır.',
+      title: "Vue 3 ve TypeScript'e Geçiş",
+      desc: "Eski sistemleri ve Vue 2 veya jQuery uygulamalarını, işleyişi durdurmadan adım adım Vue 3 ve TypeScript'e taşıyorum.",
     },
     s2: {
-      title: 'Eski Sistem Modernizasyonu',
-      desc: 'Eski sistemleri Vue 3 ve TypeScript gibi modern yığınlarla geçiş konusunda uzmanlık.',
+      title: 'İhtiyaca Özel İç Araçlar',
+      desc: 'Tabloları ve elle yapılan işleri kullanımı kolay bir sisteme dönüştüren paneller, formlar ve otomasyonlar.',
     },
     s3: {
-      title: 'Performans ve SEO',
-      desc: 'Hızlı, erişilebilir ve arama motorlarında kolay bulunan sayfalar.',
+      title: 'SEO Uyumlu Hızlı Siteler',
+      desc: "Next.js veya Nuxt ile hızlı, erişilebilir ve Google'da kolayca bulunan açılış sayfaları ve siteler.",
     },
   },
   skills: { title: 'Teknolojiler', subtitle: '& Araçlar' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: 'Tam boyutu görüntüle',
     projectCategory: 'Proje kategorisi',
     featured: 'Ana proje',
+    studies: 'Çalışma projeleri',
     projects: {
       dia: 'Ana projem: varsayılan olarak gizli bir rüya günlüğü ve topluluğu. Rüyalar arasındaki bağlantıları gösterir ve yapay zekâ ile yorumlar sunar. Ruby on Rails ve PostgreSQL ile, otomatik testler ve CI kullanılarak yapıldı.',
       'itu-pneus': 'Hizmetler, teklifler ve iletişim bilgileri içeren bir lastikçi sitesi.',
@@ -79,19 +80,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'Kas 2025 — Günümüz',
+        period: 'Tem 2025 — Günümüz',
         company: 'Consir Informática',
         role: 'Frontend Mühendisi',
         desc: "Eski bir iç sistemin Pinia ve PWA ile Vue 3 ve TypeScript'e taşınması. Her gün testler ve CI desteğiyle yapay zekâ ajanları kullanıyorum.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'Tem 2025 — Kas 2025',
-        company: 'Consir Informática',
-        role: 'Orta Seviye Frontend Mühendisi',
-        desc: 'Vue.js ve TypeScript ile kurumsal sistemlerin geliştirilmesi ve bakımı.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

@@ -24,7 +24,6 @@ interface ImportMetaEnv {
   /** Legados (lidos só como fallback) */
   readonly VITE_GA_MEASUREMENT_ID?: string
   readonly VITE_COUNTER_DEV_ID?: string
-  readonly VITE_GEMINI_API_KEY?: string
 }
 
 interface ImportMeta {

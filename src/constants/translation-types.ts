@@ -39,6 +39,8 @@ export interface TranslationContent {
     viewFullSize: string
     projectCategory: string
     featured: string
+    /** Título do grupo de projetos de estudo, abaixo dos trabalhos. */
+    studies: string
     projects: Record<ProjectId, string>
   }
   career: {
