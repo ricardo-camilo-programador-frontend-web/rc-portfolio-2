@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Desarrollo Vue.js y React',
-      desc: 'Aplicaciones robustas con Vue 3, Next.js y Nuxt. Código limpio, probado y listo para escalar.',
+      title: 'Migración a Vue 3 y TypeScript',
+      desc: 'Llevo sistemas heredados y apps en Vue 2 o jQuery a Vue 3 y TypeScript por etapas, sin detener la operación.',
     },
     s2: {
-      title: 'Modernización de sistemas heredados',
-      desc: 'Experiencia en migración de sistemas heredados a stacks modernos como Vue 3 y TypeScript.',
+      title: 'Herramientas internas a medida',
+      desc: 'Paneles, formularios y automatizaciones que reemplazan hojas de cálculo y trabajo manual por un sistema fácil de usar.',
     },
     s3: {
-      title: 'Rendimiento y SEO',
-      desc: 'Páginas rápidas, accesibles y fáciles de encontrar en los buscadores.',
+      title: 'Sitios rápidos con SEO',
+      desc: 'Landing pages y sitios en Next.js o Nuxt, rápidos, accesibles y fáciles de encontrar en Google.',
     },
   },
   skills: { title: 'Tecnologías', subtitle: '& Herramientas' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: 'Ver tamaño completo',
     projectCategory: 'Categoría del proyecto',
     featured: 'Proyecto principal',
+    studies: 'Proyectos de estudio',
     projects: {
       dia: 'Mi proyecto principal: un diario y una comunidad de sueños, privado por defecto. Muestra las conexiones entre los sueños y ofrece reflexiones con IA. Hecho con Ruby on Rails y PostgreSQL, con pruebas automatizadas y CI.',
       'itu-pneus': 'Sitio de una tienda de neumáticos, con servicios, ofertas y contacto.',
@@ -80,19 +81,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'Nov 2025 — Presente',
+        period: 'Jul 2025 — Presente',
         company: 'Consir Informática',
         role: 'Ingeniero Frontend',
         desc: 'Migración de un sistema interno heredado a Vue 3 y TypeScript, con Pinia y PWA. Uso agentes de IA a diario, con el apoyo de pruebas y CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'Jul 2025 — Nov 2025',
-        company: 'Consir Informática',
-        role: 'Ingeniero Frontend Mid',
-        desc: 'Desarrollo y mantenimiento de sistemas empresariales con Vue.js y TypeScript.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

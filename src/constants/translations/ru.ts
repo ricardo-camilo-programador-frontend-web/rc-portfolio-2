@@ -37,16 +37,17 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Разработка на Vue.js и React',
-      desc: 'Надежные приложения на Vue 3, Next.js и Nuxt. Чистый код, протестирован и готов к масштабированию.',
+      title: 'Миграция на Vue 3 и TypeScript',
+      desc: 'Поэтапно переношу легаси-системы и приложения на Vue 2 или jQuery на Vue 3 и TypeScript без остановки работы.',
     },
     s2: {
-      title: 'Модернизация устаревших систем',
-      desc: 'Экспертиза в миграции устаревших систем на современные стеки, такие как Vue 3 и TypeScript.',
+      title: 'Внутренние инструменты под задачу',
+      desc:
+        'Панели, формы и автоматизация, которые заменяют таблицы и ручную работу простой системой.',
     },
     s3: {
-      title: 'Производительность и SEO',
-      desc: 'Быстрые, доступные страницы, которые легко найти в поисковиках.',
+      title: 'Быстрые сайты с SEO',
+      desc: 'Лендинги и сайты на Next.js или Nuxt: быстрые, доступные и легко находимые в Google.',
     },
   },
   skills: { title: 'Технологии', subtitle: 'и инструменты' },
@@ -58,6 +59,7 @@ const translation: TranslationContent = {
     viewFullSize: 'Полный размер',
     projectCategory: 'Категория проекта',
     featured: 'Главный проект',
+    studies: 'Учебные проекты',
     projects: {
       dia: 'Мой главный проект: дневник и сообщество снов, приватный по умолчанию. Показывает связи между снами и предлагает размышления с помощью ИИ. Сделан на Ruby on Rails и PostgreSQL, с автотестами и CI.',
       'itu-pneus': 'Сайт шинного магазина с услугами, предложениями и контактами.',
@@ -79,19 +81,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'Ноябрь 2025 — Настоящее время',
+        period: 'Июль 2025 — Настоящее время',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
         desc: 'Перевод старой внутренней системы на Vue 3 и TypeScript, с Pinia и PWA. Ежедневно использую ИИ-агентов, опираясь на тесты и CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'Июль 2025 — Ноябрь 2025',
-        company: 'Consir Informática',
-        role: 'Frontend Engineer Middle',
-        desc: 'Разработка и поддержка корпоративных систем на Vue.js и TypeScript.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

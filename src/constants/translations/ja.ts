@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Vue.js および React 開発',
-      desc: 'Vue 3、Next.js、Nuxt を使用した堅牢なアプリケーション。クリーンでテスト済みのコード、スケール対応可能。',
+      title: 'Vue 3・TypeScriptへの移行',
+      desc: 'レガシーシステムやVue 2・jQueryのアプリを、業務を止めずに段階的にVue 3とTypeScriptへ移行します。',
     },
     s2: {
-      title: 'レガシーシステムの近代化',
-      desc: 'レガシーシステムを Vue 3 や TypeScript などのモダンなスタックに移行する専門知識。',
+      title: '業務に合わせた社内ツール',
+      desc: 'スプレッドシートや手作業を、使いやすいシステムに置き換えるダッシュボード、フォーム、自動化。',
     },
     s3: {
-      title: 'パフォーマンスと SEO',
-      desc: '速く、アクセシブルで、検索エンジンで見つけやすいページ。',
+      title: '高速でSEOに強いサイト',
+      desc: 'Next.jsやNuxtで作る、高速でアクセシブル、Googleで見つけやすいランディングページとサイト。',
     },
   },
   skills: { title: 'テクノロジー', subtitle: '& ツール' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: 'フルサイズ表示',
     projectCategory: 'プロジェクトカテゴリ',
     featured: 'メインプロジェクト',
+    studies: '学習プロジェクト',
     projects: {
       dia: '私のメインプロジェクト。初期設定で非公開の夢日記とコミュニティです。夢どうしのつながりを表示し、AI による考察を提供します。Ruby on Rails と PostgreSQL で開発し、自動テストと CI を備えています。',
       'itu-pneus': 'タイヤ販売店のサイト。サービス、特価情報、問い合わせ先を掲載。',
@@ -78,19 +79,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: '2025年11月 — 現在',
+        period: '2025年7月 — 現在',
         company: 'Consir Informática',
         role: 'フロントエンドエンジニア',
         desc: '社内の旧システムを Pinia と PWA を使って Vue 3 と TypeScript へ移行。テストと CI で確認しながら、日常的に AI エージェントを活用しています。',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: '2025年7月 — 2025年11月',
-        company: 'Consir Informática',
-        role: 'ミドルフロントエンドエンジニア',
-        desc: 'Vue.js と TypeScript による業務システムの開発と保守。',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

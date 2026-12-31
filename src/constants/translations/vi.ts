@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Phát triển Vue.js & React',
-      desc: 'Ứng dụng mạnh mẽ với Vue 3, Next.js và Nuxt. Mã sạch, đã kiểm tra và sẵn sàng mở rộng.',
+      title: 'Chuyển đổi sang Vue 3 & TypeScript',
+      desc: 'Tôi chuyển hệ thống cũ và ứng dụng Vue 2 hoặc jQuery sang Vue 3 và TypeScript theo từng giai đoạn, không làm gián đoạn vận hành.',
     },
     s2: {
-      title: 'Hiện đại hóa hệ thống legacy',
-      desc: 'Chuyên môn di chuyển hệ thống legacy sang các stack hiện đại như Vue 3 và TypeScript.',
+      title: 'Công cụ nội bộ theo yêu cầu',
+      desc: 'Bảng điều khiển, biểu mẫu và tự động hóa thay thế bảng tính và công việc thủ công bằng một hệ thống dễ dùng.',
     },
     s3: {
-      title: 'Hiệu suất & SEO',
-      desc: 'Trang nhanh, dễ tiếp cận và dễ tìm trên công cụ tìm kiếm.',
+      title: 'Website nhanh, chuẩn SEO',
+      desc: 'Landing page và website bằng Next.js hoặc Nuxt: nhanh, dễ truy cập và dễ tìm thấy trên Google.',
     },
   },
   skills: { title: 'Công nghệ', subtitle: '& Công cụ' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: 'Xem kích thước đầy đủ',
     projectCategory: 'Danh mục dự án',
     featured: 'Dự án chính',
+    studies: 'Dự án học tập',
     projects: {
       dia: 'Dự án chính của tôi: nhật ký và cộng đồng về giấc mơ, mặc định riêng tư. Ứng dụng cho thấy mối liên hệ giữa các giấc mơ và đưa ra suy ngẫm bằng AI. Làm bằng Ruby on Rails và PostgreSQL, có kiểm thử tự động và CI.',
       'itu-pneus': 'Trang web cửa hàng lốp xe, có dịch vụ, ưu đãi và liên hệ.',
@@ -80,19 +81,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'Tháng 11/2025 — Hiện tại',
+        period: 'Tháng 7/2025 — Hiện tại',
         company: 'Consir Informática',
         role: 'Kỹ sư Frontend',
         desc: 'Chuyển một hệ thống nội bộ cũ sang Vue 3 và TypeScript, với Pinia và PWA. Tôi dùng tác nhân AI hằng ngày, có kiểm thử và CI hỗ trợ.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'Tháng 7/2025 — Tháng 11/2025',
-        company: 'Consir Informática',
-        role: 'Kỹ sư Frontend Mid',
-        desc: 'Phát triển và bảo trì hệ thống doanh nghiệp với Vue.js và TypeScript.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

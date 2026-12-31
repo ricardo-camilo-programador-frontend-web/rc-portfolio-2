@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Vue.js 및 React 개발',
-      desc: 'Vue 3, Next.js 및 Nuxt 를 사용한 강력한 애플리케이션. 깔끔한 코드, 테스트 완료 및 확장 준비됨.',
+      title: 'Vue 3 & TypeScript 마이그레이션',
+      desc: '레거시 시스템과 Vue 2·jQuery 앱을 운영을 멈추지 않고 단계적으로 Vue 3와 TypeScript로 옮깁니다.',
     },
     s2: {
-      title: '레거시 시스템 현대화',
-      desc: 'Vue 3 및 TypeScript 와 같은 최신 스택으로 레거시 시스템 마이그레이션 전문.',
+      title: '맞춤형 사내 도구',
+      desc: '스프레드시트와 수작업을 쓰기 쉬운 시스템으로 바꾸는 대시보드, 폼, 자동화.',
     },
     s3: {
-      title: '성능 및 SEO',
-      desc: '빠르고 접근성이 좋으며 검색 엔진에서 찾기 쉬운 페이지.',
+      title: '빠르고 SEO에 강한 웹사이트',
+      desc: 'Next.js나 Nuxt로 만든 빠르고 접근성 좋은, 구글에서 찾기 쉬운 랜딩 페이지와 웹사이트.',
     },
   },
   skills: { title: '기술', subtitle: '스택' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: '전체 크기 보기',
     projectCategory: '프로젝트 카테고리',
     featured: '주요 프로젝트',
+    studies: '학습 프로젝트',
     projects: {
       dia: '저의 주요 프로젝트로, 기본적으로 비공개인 꿈 일기이자 커뮤니티입니다. 꿈 사이의 연결을 보여 주고 AI 성찰을 제공합니다. Ruby on Rails와 PostgreSQL로 만들었고 자동화 테스트와 CI를 갖추었습니다.',
       'itu-pneus': '서비스, 할인, 연락처를 담은 타이어 매장 사이트.',
@@ -77,19 +78,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: '2025년 11월 — 현재',
+        period: '2025년 7월 — 현재',
         company: 'Consir Informática',
         role: '프론트엔드 엔지니어',
         desc: '사내 레거시 시스템을 Pinia와 PWA를 사용해 Vue 3와 TypeScript로 이전하고 있습니다. 테스트와 CI를 바탕으로 매일 AI 에이전트를 사용합니다.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: '2025년 7월 — 2025년 11월',
-        company: 'Consir Informática',
-        role: '미드 프론트엔드 엔지니어',
-        desc: 'Vue.js와 TypeScript로 기업용 시스템을 개발하고 유지보수했습니다.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

@@ -2,6 +2,7 @@ import type { FeaturedProject, Project } from '../types'
 
 export const FEATURED_PROJECT: FeaturedProject = {
   id: 'dia',
+  group: 'work',
   title: 'DIA — Dreams In Abyss',
   category: 'Full Stack',
   image: '/projects/dia-home.webp',
@@ -14,6 +15,7 @@ export const FEATURED_PROJECT: FeaturedProject = {
 export const PROJECTS: Array<Project> = [
   {
     id: 'itu-pneus',
+    group: 'work',
     title: 'Itu Pneus',
     category: 'Next.js',
     image: '/projects/itu-pneus.webp',
@@ -23,6 +25,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'edificio-canada',
+    group: 'work',
     title: 'Edifício Canadá',
     category: 'Next.js',
     image: '/projects/edificio-canada.webp',
@@ -32,6 +35,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'pomodoro-claw',
+    group: 'work',
     title: 'Pomodoro Claw',
     category: 'PWA',
     image: '/projects/pomodoro-claw.webp',
@@ -41,6 +45,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'tree-ascension',
+    group: 'work',
     title: 'Tree Ascension',
     category: 'React',
     image: '/projects/tree-ascension.webp',
@@ -50,6 +55,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'savana',
+    group: 'study',
     title: 'Savana Pet Shop',
     category: 'Vue',
     image: '/projects/savana-pet-shop.webp',
@@ -59,6 +65,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'breath-natural',
+    group: 'study',
     title: 'Breath Natural',
     category: 'Next.js',
     image: '/projects/breath-natural-home.webp',
@@ -68,6 +75,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'food-hut',
+    group: 'study',
     title: 'Food Hut',
     category: 'Angular',
     image: '/projects/food-hut-home.webp',
@@ -77,6 +85,7 @@ export const PROJECTS: Array<Project> = [
   },
   {
     id: 'ambrosia',
+    group: 'study',
     title: 'Ambrosia',
     category: 'WebAssembly',
     image: '/projects/ambrosia.webp',
