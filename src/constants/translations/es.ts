@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Ingeniero Frontend · Vue 3 & TypeScript',
-    desc: 'Dev frontend desde hace más de 5 años con Vue.js, React y TypeScript. Modernizo sistemas antiguos y uso IA a diario, revisando y probando todo. Abierto a remoto y freelance.',
+    desc: 'Ingeniero frontend, 5+ años en Vue.js, React y TypeScript. Modernizo sistemas heredados y entrego rápido con IA, pruebas y revisión de código. Abierto a remoto y freelance.',
   },
   errorBoundary: { title: 'Algo salió mal.', retry: 'Intentar de nuevo' },
   nav: {
@@ -22,7 +22,7 @@ const translation: TranslationContent = {
   hero: {
     title: 'Ingeniero Frontend',
     subtitle: 'Vue.js & TypeScript',
-    desc: 'Hago interfaces con Vue.js, React y TypeScript desde hace más de 5 años. Fuera del trabajo construyo DIA, mi propio producto, de la base de datos a la pantalla.',
+    desc: 'Hago interfaces con Vue.js, React y TypeScript desde hace más de 5 años. Fuera del trabajo construyo DIA, un producto mío en Ruby on Rails, de la base de datos a la pantalla.',
     cta: 'Hablemos',
     badge: 'Abierto a empleo remoto y freelance',
   },
@@ -84,7 +84,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Presente',
         company: 'Consir Informática',
         role: 'Ingeniero Frontend',
-        desc: 'Estoy migrando un sistema heredado a Vue 3 y TypeScript, con Pinia y PWA, y me encargo de correcciones que pasan por el front y la API. Uso agentes de IA a diario, siempre con pruebas y revisión.',
+        desc: 'Migro un sistema heredado a Vue 3 y TypeScript, con Pinia y PWA, y me encargo de correcciones que pasan por el front y la API. Uso agentes de IA a diario, con pruebas y code review en cada entrega.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -123,8 +123,7 @@ const translation: TranslationContent = {
   cta: {
     title: '¿Tienes un proyecto',
     subtitle: 'en mente?',
-    desc:
-      'Cuéntame qué necesitas, sea una vacante o un freelance, y te respondo cómo puedo ayudar.',
+    desc: 'Cuéntame qué necesitas, sea una vacante o un freelance, y te respondo cómo puedo ayudar.',
     button: 'Enviar correo',
     whatsapp: 'Escríbeme por WhatsApp',
     whatsappMessage:

@@ -22,15 +22,14 @@ const translation: TranslationContent = {
   hero: {
     title: 'フロントエンドエンジニア',
     subtitle: 'Vue.js & TypeScript',
-    desc: 'Vue.js、React、TypeScript で 5 年以上 UI を開発。現在は自分のプロダクト DIA を作りながらフルスタックを目指しています。',
+    desc: 'Vue.js、React、TypeScriptでインターフェースを5年以上作っています。仕事以外では、自分のRuby on Rails製プロダクトDIAを、データベースから画面まで作っています。',
     cta: '相談する',
     badge: 'リモート勤務・フリーランス募集中',
   },
   about: {
-    quote: '良い仕事は、テストされ、確認され、きちんと届けられる。',
-    bio: 'Ricardo Camilo です。Vue.js、React、TypeScript の経験が 5 年以上あるフロントエンド開発者です。レガシーシステムのモダナイズを手がけ、Ruby on Rails と PostgreSQL で自ら開発し本番運用しているプロダクト DIA でフルスタックにも領域を広げています。',
-    details:
-      'AI エージェントで開発を加速しつつ、本番に出るすべてのコードを自分でレビュー・テストし、責任を持っています。',
+    quote: 'ちゃんと動いて、ほかの人も保守できるものを届けるのが好きです。',
+    bio: 'Ricardo Camiloです。Vue.js、React、TypeScriptで5年以上フロントエンド開発をしています。仕事ではレガシーシステムをVue 3へ移行中です。仕事以外では、Ruby on RailsとPostgreSQLで作った自分のプロダクトDIAを運用しています。',
+    details: '時間を節約するために毎日AIエージェントを使いますが、本番に出るものはすべて自分で読み、テストし、結果に責任を持ちます。',
     stats: { exp: '5 年以上', projects: '20+', eng: '英語 C1' },
     statsLabels: { exp: '経験', projects: 'プロジェクト', eng: '習熟度' },
     portraitAlt: 'リカルド・カミロのポートレート',
@@ -38,15 +37,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: 'Vue 3・TypeScriptへの移行',
-      desc: 'レガシーシステムやVue 2・jQueryのアプリを、業務を止めずに段階的にVue 3とTypeScriptへ移行します。',
+      desc: 'Vue 2やjQueryで書かれた古いシステムを、動いている部分を壊さずに少しずつVue 3とTypeScriptへ移行します。',
     },
     s2: {
       title: '業務に合わせた社内ツール',
-      desc: 'スプレッドシートや手作業を、使いやすいシステムに置き換えるダッシュボード、フォーム、自動化。',
+      desc: 'チームがスプレッドシートと手作業に追われているなら、それを解決するシンプルなシステムを作ります。',
     },
     s3: {
       title: '高速でSEOに強いサイト',
-      desc: 'Next.jsやNuxtで作る、高速でアクセシブル、Googleで見つけやすいランディングページとサイト。',
+      desc: 'Next.jsやNuxtで作る、表示が速くGoogleに出てくるランディングページとサイト。',
     },
   },
   skills: { title: 'テクノロジー', subtitle: '& ツール' },
@@ -60,7 +59,7 @@ const translation: TranslationContent = {
     featured: 'メインプロジェクト',
     studies: '学習プロジェクト',
     projects: {
-      dia: '私のメインプロジェクト。初期設定で非公開の夢日記とコミュニティです。夢どうしのつながりを表示し、AI による考察を提供します。Ruby on Rails と PostgreSQL で開発し、自動テストと CI を備えています。',
+      dia: 'メインのプロジェクトです。コミュニティ付きの夢日記で、初期設定は非公開。夢同士のつながりを見せ、AIによる振り返りを届けます。Ruby on RailsとPostgreSQLで、テストとCI付きで作りました。',
       'itu-pneus': 'タイヤ販売店のサイト。サービス、特価情報、問い合わせ先を掲載。',
       'edificio-canada': 'ブラジル、ベロオリゾンテの集合住宅のランディングページ。',
       'pomodoro-claw': 'セッションを終えるたびにコレクションが増えるポモドーロタイマー。',
@@ -82,7 +81,7 @@ const translation: TranslationContent = {
         period: '2025年7月 — 現在',
         company: 'Consir Informática',
         role: 'フロントエンドエンジニア',
-        desc: '社内の旧システムを Pinia と PWA を使って Vue 3 と TypeScript へ移行。テストと CI で確認しながら、日常的に AI エージェントを活用しています。',
+        desc: 'レガシーシステムをPiniaとPWAを使ってVue 3とTypeScriptへ移行し、フロントエンドとAPIの両方にまたがる修正を担当しています。AIエージェントを毎日使い、すべてのリリースでテストとコードレビューを行っています。',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -119,9 +118,9 @@ const translation: TranslationContent = {
     level: 'C1 上級',
   },
   cta: {
-    title: 'デジタルプロダクトを',
-    subtitle: 'アップグレード',
-    desc: '求人やプロジェクトがありますか？必要なことを教えてください。お手伝いできる内容をお返事します。',
+    title: '作りたいものが',
+    subtitle: 'ありますか？',
+    desc: '求人でもフリーランスの案件でも、必要なことを教えてください。どう手伝えるかをお返事します。',
     button: 'メールを送信',
     whatsapp: 'WhatsApp で連絡',
     whatsappMessage:

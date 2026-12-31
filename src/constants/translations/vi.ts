@@ -22,15 +22,15 @@ const translation: TranslationContent = {
   hero: {
     title: 'Kỹ sư Frontend',
     subtitle: 'Vue.js & TypeScript',
-    desc: 'Hơn 5 năm xây dựng giao diện với Vue.js, React và TypeScript. Hiện tôi đang tiến tới full stack qua DIA, sản phẩm của riêng mình.',
+    desc: 'Tôi làm giao diện với Vue.js, React và TypeScript hơn 5 năm. Ngoài giờ làm, tôi xây dựng DIA, sản phẩm Ruby on Rails của riêng tôi, từ cơ sở dữ liệu đến màn hình.',
     cta: 'Nói chuyện',
     badge: 'Sẵn sàng làm việc từ xa & freelance',
   },
   about: {
-    quote: 'Công việc tốt là được kiểm thử, rà soát và bàn giao.',
-    bio: 'Tôi là Ricardo Camilo, lập trình viên frontend với hơn 5 năm kinh nghiệm về Vue.js, React và TypeScript. Tôi hiện đại hóa các hệ thống cũ và đang mở rộng sang full stack với DIA, sản phẩm Ruby on Rails và PostgreSQL do tôi xây dựng và vận hành trên production.',
+    quote: 'Tôi thích bàn giao những thứ chạy được và người khác có thể bảo trì.',
+    bio: 'Tôi là Ricardo Camilo, lập trình viên frontend hơn 5 năm với Vue.js, React và TypeScript. Ở công ty, tôi đang chuyển một hệ thống cũ sang Vue 3. Ngoài giờ, tôi duy trì DIA, sản phẩm riêng làm bằng Ruby on Rails và PostgreSQL.',
     details:
-      'Tôi dùng tác nhân AI để giao nhanh hơn, đồng thời tự review, kiểm thử và chịu trách nhiệm cho từng dòng code lên production.',
+      'Tôi dùng các agent AI mỗi ngày để tiết kiệm thời gian, nhưng mọi thứ lên production đều qua tay tôi: tôi đọc, kiểm thử và chịu trách nhiệm về kết quả.',
     stats: { exp: '5+ năm', projects: '20+', eng: 'Tiếng Anh C1' },
     statsLabels: { exp: 'Kinh nghiệm', projects: 'Dự án', eng: 'Thành thạo' },
     portraitAlt: 'Chân dung Ricardo Camilo',
@@ -38,15 +38,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: 'Chuyển đổi sang Vue 3 & TypeScript',
-      desc: 'Tôi chuyển hệ thống cũ và ứng dụng Vue 2 hoặc jQuery sang Vue 3 và TypeScript theo từng giai đoạn, không làm gián đoạn vận hành.',
+      desc: 'Tôi nhận các hệ thống cũ viết bằng Vue 2 hoặc jQuery và chuyển dần sang Vue 3 và TypeScript, không làm hỏng những gì đang chạy.',
     },
     s2: {
       title: 'Công cụ nội bộ theo yêu cầu',
-      desc: 'Bảng điều khiển, biểu mẫu và tự động hóa thay thế bảng tính và công việc thủ công bằng một hệ thống dễ dùng.',
+      desc: 'Nếu đội của bạn đang sống với bảng tính và việc thủ công, tôi làm một hệ thống đơn giản để giải quyết chuyện đó.',
     },
     s3: {
       title: 'Website nhanh, chuẩn SEO',
-      desc: 'Landing page và website bằng Next.js hoặc Nuxt: nhanh, dễ truy cập và dễ tìm thấy trên Google.',
+      desc: 'Landing page và website bằng Next.js hoặc Nuxt, tải nhanh và xuất hiện trên Google.',
     },
   },
   skills: { title: 'Công nghệ', subtitle: '& Công cụ' },
@@ -60,7 +60,7 @@ const translation: TranslationContent = {
     featured: 'Dự án chính',
     studies: 'Dự án học tập',
     projects: {
-      dia: 'Dự án chính của tôi: nhật ký và cộng đồng về giấc mơ, mặc định riêng tư. Ứng dụng cho thấy mối liên hệ giữa các giấc mơ và đưa ra suy ngẫm bằng AI. Làm bằng Ruby on Rails và PostgreSQL, có kiểm thử tự động và CI.',
+      dia: 'Dự án chính của tôi. Một nhật ký giấc mơ có cộng đồng, riêng tư theo mặc định, cho thấy các giấc mơ liên kết với nhau và đưa ra suy ngẫm bằng AI. Tôi làm bằng Ruby on Rails và PostgreSQL, có kiểm thử và CI.',
       'itu-pneus': 'Trang web cửa hàng lốp xe, có dịch vụ, ưu đãi và liên hệ.',
       'edificio-canada': 'Landing page cho một tòa nhà dân cư ở Belo Horizonte, Brazil.',
       'pomodoro-claw': 'Đồng hồ Pomodoro, mỗi phiên hoàn thành nhận một món sưu tầm.',
@@ -84,7 +84,7 @@ const translation: TranslationContent = {
         period: 'Tháng 7/2025 — Hiện tại',
         company: 'Consir Informática',
         role: 'Kỹ sư Frontend',
-        desc: 'Chuyển một hệ thống nội bộ cũ sang Vue 3 và TypeScript, với Pinia và PWA. Tôi dùng tác nhân AI hằng ngày, có kiểm thử và CI hỗ trợ.',
+        desc: 'Tôi đang chuyển một hệ thống cũ sang Vue 3 và TypeScript, với Pinia và PWA, và lo các bản sửa liên quan đến cả frontend lẫn API. Tôi dùng agent AI hằng ngày, với kiểm thử và code review ở mỗi lần bàn giao.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -121,9 +121,9 @@ const translation: TranslationContent = {
     level: 'C1 Nâng cao',
   },
   cta: {
-    title: 'Nâng cấp',
-    subtitle: 'Sản phẩm số của bạn',
-    desc: 'Bạn có vị trí tuyển dụng hoặc dự án? Hãy cho tôi biết bạn cần gì, tôi sẽ trả lời mình có thể giúp thế nào.',
+    title: 'Bạn có dự án',
+    subtitle: 'trong đầu?',
+    desc: 'Hãy cho tôi biết bạn cần gì, một vị trí tuyển dụng hay dự án freelance, tôi sẽ trả lời xem mình giúp được gì.',
     button: 'Gửi email cho tôi',
     whatsapp: 'WhatsApp',
     whatsappMessage:

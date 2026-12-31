@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Engenheiro Frontend · Vue 3 & TypeScript',
-    desc: 'Dev frontend há mais de 5 anos, com Vue.js, React e TypeScript. Modernizo sistemas antigos e uso IA no dia a dia, revisando e testando tudo. Aberto a vaga remota e freela.',
+    desc: 'Engenheiro frontend, 5+ anos em Vue.js, React e TypeScript. Modernizo sistemas legados e entrego rápido com IA, testes e revisão de código. Aberto a vagas remotas e freela.',
   },
   errorBoundary: { title: 'Algo deu errado.', retry: 'Tentar novamente' },
   nav: {
@@ -22,7 +22,7 @@ const translation: TranslationContent = {
   hero: {
     title: 'Engenheiro Frontend',
     subtitle: 'Vue.js & TypeScript',
-    desc: 'Faço interfaces com Vue.js, React e TypeScript há mais de 5 anos. Fora do trabalho, construo o DIA, meu próprio produto, do banco de dados à tela.',
+    desc: 'Faço interfaces com Vue.js, React e TypeScript há mais de 5 anos. Fora do trabalho, construo o DIA, um produto meu em Ruby on Rails, do banco de dados à tela.',
     cta: 'Vamos conversar',
     badge: 'Aberto a vaga remota e freela',
   },
@@ -83,7 +83,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Presente',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Estou migrando um sistema legado para Vue 3 e TypeScript, com Pinia e PWA, e cuido de correções que passam pelo front e pela API. Uso agentes de IA no dia a dia, sempre com teste e revisão.',
+        desc: 'Migro um sistema legado para Vue 3 e TypeScript, com Pinia e PWA, e cuido de correções que passam pelo front e pela API. Uso agentes de IA no dia a dia, com teste e code review em cada entrega.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {

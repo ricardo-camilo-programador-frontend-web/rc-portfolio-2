@@ -3,7 +3,7 @@ import type { TranslationContent } from '../translation-types'
 const translation: TranslationContent = {
   seo: {
     title: 'Ricardo Camilo | Frontend Engineer · Vue 3 & TypeScript',
-    desc: 'Frontend dev for 5+ years with Vue.js, React and TypeScript. I modernize old systems and use AI every day, reviewing and testing everything. Open to remote roles and freelance.',
+    desc: 'Frontend engineer, 5+ years in Vue.js, React and TypeScript. I modernize legacy apps and ship fast with AI, tests and code review. Open to remote and freelance work.',
   },
   errorBoundary: { title: 'Something went wrong.', retry: 'Try again' },
   nav: {
@@ -22,7 +22,7 @@ const translation: TranslationContent = {
   hero: {
     title: 'Frontend Engineer',
     subtitle: 'Vue.js & TypeScript',
-    desc: "I've been building interfaces with Vue.js, React and TypeScript for over 5 years. Outside work, I build DIA, my own product, from the database to the screen.",
+    desc: "I've been building interfaces with Vue.js, React and TypeScript for over 5 years. Outside work, I build DIA, my own Ruby on Rails product, from the database to the screen.",
     cta: "Let's talk",
     badge: 'Open to remote roles and freelance',
   },
@@ -82,7 +82,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Present',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: "I'm migrating a legacy system to Vue 3 and TypeScript, with Pinia and PWA, and I handle fixes that span the front end and the API. I use AI agents every day, always with tests and review.",
+        desc: "I'm migrating a legacy system to Vue 3 and TypeScript, with Pinia and PWA, and I handle fixes that span the front end and the API. I use AI agents every day, with tests and code review on every delivery.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -121,8 +121,7 @@ const translation: TranslationContent = {
   cta: {
     title: 'Got a project',
     subtitle: 'in mind?',
-    desc:
-      "Tell me what you need, a job or a freelance project, and I'll reply with how I can help.",
+    desc: "Tell me what you need, a job or a freelance project, and I'll reply with how I can help.",
     button: 'Email me',
     whatsapp: 'Message me on WhatsApp',
     whatsappMessage:
