@@ -15,6 +15,7 @@ interface ProjectsProps {
   viewFullSize: string
   projectCategory: string
   featuredLabel: string
+  studiesLabel: string
   descriptions: Record<ProjectId, string>
   featuredProject: FeaturedProject
   projects: Array<Project>
@@ -30,6 +31,7 @@ export const Projects: FC<ProjectsProps> = memo(
     viewFullSize,
     projectCategory,
     featuredLabel,
+    studiesLabel,
     descriptions,
     featuredProject,
     projects,
@@ -49,6 +51,29 @@ export const Projects: FC<ProjectsProps> = memo(
     const handleCloseModal = useCallback(() => {
       setModalState(prev => ({ ...prev, isOpen: false }))
     }, [])
+
+    const workProjects = projects.filter(project => project.group === 'work')
+    const studyProjects = projects.filter(project => project.group === 'study')
+
+    const renderGrid = (items: Array<Project>) => (
+      <div
+        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+        dir={isRtl ? 'rtl' : 'ltr'}
+      >
+        {items.map(project => (
+          <ProjectCard
+            key={project.id}
+            project={project}
+            description={descriptions[project.id]}
+            viewProjectLabel={viewProject}
+            viewFullSizeLabel={viewFullSize}
+            projectCategoryLabel={projectCategory}
+            isRtl={isRtl}
+            onOpenModal={handleOpenModal}
+          />
+        ))}
+      </div>
+    )
 
     return (
       <section
@@ -95,23 +120,19 @@ export const Projects: FC<ProjectsProps> = memo(
             onOpenModal={handleOpenModal}
           />
 
-          <div
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-            dir={isRtl ? 'rtl' : 'ltr'}
-          >
-            {projects.map((project: Project) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-                description={descriptions[project.id]}
-                viewProjectLabel={viewProject}
-                viewFullSizeLabel={viewFullSize}
-                projectCategoryLabel={projectCategory}
-                isRtl={isRtl}
-                onOpenModal={handleOpenModal}
-              />
-            ))}
-          </div>
+          {renderGrid(workProjects)}
+
+          {studyProjects.length > 0 && (
+            <>
+              <h3
+                className="mt-24 mb-10 text-[10px] font-bold uppercase tracking-[0.3em] text-[#E5D5C0]/70"
+                dir={isRtl ? 'rtl' : 'ltr'}
+              >
+                {studiesLabel}
+              </h3>
+              {renderGrid(studyProjects)}
+            </>
+          )}
         </div>
 
         <Suspense fallback={null}>

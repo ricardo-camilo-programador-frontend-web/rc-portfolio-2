@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Développement Vue.js & React',
-      desc: 'Applications robustes avec Vue 3, Next.js et Nuxt. Code propre, testé et prêt à scaler.',
+      title: 'Migration vers Vue 3 et TypeScript',
+      desc: "Je migre des systèmes legacy et des apps Vue 2 ou jQuery vers Vue 3 et TypeScript, par étapes, sans interrompre l'activité.",
     },
     s2: {
-      title: 'Modernisation de systèmes legacy',
-      desc: 'Expertise en migration de systèmes legacy vers des stacks modernes comme Vue 3 et TypeScript.',
+      title: 'Outils internes sur mesure',
+      desc: 'Tableaux de bord, formulaires et automatisations qui remplacent les tableurs et le travail manuel par un outil simple.',
     },
     s3: {
-      title: 'Performance & SEO',
-      desc: 'Des pages rapides, accessibles et faciles à trouver dans les moteurs de recherche.',
+      title: 'Sites rapides et optimisés SEO',
+      desc: 'Landing pages et sites en Next.js ou Nuxt, rapides, accessibles et faciles à trouver sur Google.',
     },
   },
   skills: { title: 'Technologies', subtitle: '& Outils' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: 'Voir en taille réelle',
     projectCategory: 'Catégorie du projet',
     featured: 'Projet principal',
+    studies: "Projets d'étude",
     projects: {
       dia: "Mon projet principal : un journal et une communauté de rêves, privé par défaut. Il montre les liens entre les rêves et propose des réflexions avec l'IA. Réalisé avec Ruby on Rails et PostgreSQL, avec tests automatisés et CI.",
       'itu-pneus': "Site d'un magasin de pneus, avec services, offres et contact.",
@@ -80,19 +81,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'Nov 2025 — Présent',
+        period: 'Jul 2025 — Présent',
         company: 'Consir Informática',
         role: 'Ingénieur Frontend',
         desc: "Migration d'un système interne ancien vers Vue 3 et TypeScript, avec Pinia et PWA. J'utilise des agents IA au quotidien, avec l'appui des tests et de la CI.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'Jul 2025 — Nov 2025',
-        company: 'Consir Informática',
-        role: 'Ingénieur Frontend Intermédiaire',
-        desc: "Développement et maintenance de systèmes d'entreprise avec Vue.js et TypeScript.",
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

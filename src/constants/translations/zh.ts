@@ -36,14 +36,17 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Vue.js 和 React 开发',
-      desc: '使用 Vue 3、Next.js 和 Nuxt 构建强大的应用程序。代码干净、经过测试、随时可扩展。',
+      title: '迁移到 Vue 3 和 TypeScript',
+      desc: '在不中断业务的前提下，分阶段把遗留系统以及 Vue 2 或 jQuery 应用迁移到 Vue 3 和 TypeScript。',
     },
     s2: {
-      title: '遗留系统现代化',
-      desc: '擅长将遗留系统迁移到 Vue 3 和 TypeScript 等现代技术栈。',
+      title: '定制内部工具',
+      desc: '用简单易用的系统取代电子表格和手工操作的仪表盘、表单与自动化。',
     },
-    s3: { title: '性能和 SEO', desc: '快速、无障碍、易于被搜索引擎找到的页面。' },
+    s3: {
+      title: '快速且利于 SEO 的网站',
+      desc: '使用 Next.js 或 Nuxt 构建快速、无障碍、易于在 Google 上找到的落地页和网站。',
+    },
   },
   skills: { title: '技术', subtitle: '栈' },
   work: {
@@ -54,6 +57,7 @@ const translation: TranslationContent = {
     viewFullSize: '查看全尺寸',
     projectCategory: '项目类别',
     featured: '主要项目',
+    studies: '学习项目',
     projects: {
       dia: '我的主要项目：默认私密的梦境日记与社区。它展示梦境之间的联系，并提供 AI 解读。使用 Ruby on Rails 和 PostgreSQL 构建，配有自动化测试和 CI。',
       'itu-pneus': '轮胎店网站，包含服务、优惠和联系方式。',
@@ -73,19 +77,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: '2025年11月 — 至今',
+        period: '2025年7月 — 至今',
         company: 'Consir Informática',
         role: '前端工程师',
         desc: '将旧的内部系统迁移到 Vue 3 和 TypeScript，使用 Pinia 和 PWA。我每天使用 AI 代理，并以测试和 CI 作为保障。',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: '2025年7月 — 2025年11月',
-        company: 'Consir Informática',
-        role: '中级前端工程师',
-        desc: '使用 Vue.js 和 TypeScript 开发和维护企业系统。',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

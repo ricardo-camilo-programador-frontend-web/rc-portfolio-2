@@ -9,9 +9,13 @@ export type ProjectId =
   | 'food-hut'
   | 'ambrosia'
 
+/** `work`: feito para um cliente ou produto próprio. `study`: exercício de estudo. */
+export type ProjectGroup = 'work' | 'study'
+
 /** A descrição de cada projeto fica nas traduções (`work.projects`), por idioma. */
 export interface Project {
   id: ProjectId
+  group: ProjectGroup
   title: string
   category: string
   image: string

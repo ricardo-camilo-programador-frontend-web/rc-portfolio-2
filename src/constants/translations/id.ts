@@ -37,16 +37,16 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Pengembangan Vue.js & React',
-      desc: 'Aplikasi yang kuat dengan Vue 3, Next.js, dan Nuxt. Kode bersih, teruji, dan siap untuk skala.',
+      title: 'Migrasi ke Vue 3 & TypeScript',
+      desc: 'Saya memindahkan sistem lama serta aplikasi Vue 2 atau jQuery ke Vue 3 dan TypeScript secara bertahap, tanpa menghentikan operasional.',
     },
     s2: {
-      title: 'Modernisasi Sistem Legacy',
-      desc: 'Keahlian dalam memigrasikan sistem legacy ke stack modern seperti Vue 3 dan TypeScript.',
+      title: 'Alat Internal Sesuai Kebutuhan',
+      desc: 'Dasbor, formulir, dan otomasi yang menggantikan spreadsheet dan pekerjaan manual dengan sistem yang mudah digunakan.',
     },
     s3: {
-      title: 'Performa & SEO',
-      desc: 'Halaman yang cepat, mudah diakses, dan mudah ditemukan di mesin pencari.',
+      title: 'Situs Cepat dengan SEO',
+      desc: 'Landing page dan situs dengan Next.js atau Nuxt yang cepat, aksesibel, dan mudah ditemukan di Google.',
     },
   },
   skills: { title: 'Teknologi', subtitle: '& Alat' },
@@ -58,6 +58,7 @@ const translation: TranslationContent = {
     viewFullSize: 'Lihat ukuran penuh',
     projectCategory: 'Kategori proyek',
     featured: 'Proyek utama',
+    studies: 'Proyek belajar',
     projects: {
       dia: 'Proyek utama saya: jurnal dan komunitas mimpi yang privat secara bawaan. Menampilkan hubungan antar mimpi dan menawarkan refleksi dengan AI. Dibuat dengan Ruby on Rails dan PostgreSQL, dengan pengujian otomatis dan CI.',
       'itu-pneus': 'Situs toko ban, berisi layanan, penawaran, dan kontak.',
@@ -78,19 +79,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'Nov 2025 — Sekarang',
+        period: 'Jul 2025 — Sekarang',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
         desc: 'Migrasi sistem internal lama ke Vue 3 dan TypeScript, dengan Pinia dan PWA. Saya memakai agen AI setiap hari, didukung pengujian dan CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'Jul 2025 — Nov 2025',
-        company: 'Consir Informática',
-        role: 'Frontend Engineer Mid',
-        desc: 'Pengembangan dan pemeliharaan sistem perusahaan dengan Vue.js dan TypeScript.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

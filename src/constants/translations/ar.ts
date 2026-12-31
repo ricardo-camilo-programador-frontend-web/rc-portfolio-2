@@ -37,16 +37,17 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'تطوير Vue.js و React',
-      desc: 'تطبيقات قوية مع Vue 3 و Next.js و Nuxt. كود نظيف ومختبر وجاهز للتوسع.',
+      title: 'الترحيل إلى Vue 3 وTypeScript',
+      desc: 'أنقل الأنظمة القديمة وتطبيقات Vue 2 أو jQuery إلى Vue 3 وTypeScript على مراحل، دون إيقاف العمل.',
     },
     s2: {
-      title: 'تحديث الأنظمة القديمة',
-      desc: 'خبرة في نقل الأنظمة القديمة إلى تقنيات حديثة مثل Vue 3 و TypeScript.',
+      title: 'أدوات داخلية حسب الحاجة',
+      desc: 'لوحات تحكم ونماذج وأتمتة تستبدل جداول البيانات والعمل اليدوي بنظام سهل الاستخدام.',
     },
     s3: {
-      title: 'الأداء وتحسين محركات البحث',
-      desc: 'صفحات سريعة وسهلة الوصول ويسهل العثور عليها في محركات البحث.',
+      title: 'مواقع سريعة ومهيأة لمحركات البحث',
+      desc:
+        'صفحات هبوط ومواقع بـ Next.js أو Nuxt، سريعة وسهلة الوصول ويسهل العثور عليها في Google.',
     },
   },
   skills: { title: 'التقنيات', subtitle: 'والأدوات' },
@@ -58,6 +59,7 @@ const translation: TranslationContent = {
     viewFullSize: 'عرض بالحجم الكامل',
     projectCategory: 'فئة المشروع',
     featured: 'المشروع الرئيسي',
+    studies: 'مشاريع تعليمية',
     projects: {
       dia: 'مشروعي الرئيسي: يوميات ومجتمع للأحلام، خاص افتراضيًا. يعرض الروابط بين الأحلام ويقدم تأملات بالذكاء الاصطناعي. مبني بـ Ruby on Rails و PostgreSQL، مع اختبارات آلية و CI.',
       'itu-pneus': 'موقع لمتجر إطارات، يعرض الخدمات والعروض وطرق التواصل.',
@@ -77,19 +79,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'نوفمبر 2025 — الحالي',
+        period: 'يوليو 2025 — الحالي',
         company: 'Consir Informática',
         role: 'مهندس واجهة أمامية',
         desc: 'نقل نظام داخلي قديم إلى Vue 3 و TypeScript، مع Pinia و PWA. أستخدم وكلاء الذكاء الاصطناعي يوميًا بدعم من الاختبارات و CI.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'يوليو 2025 — نوفمبر 2025',
-        company: 'Consir Informática',
-        role: 'مهندس واجهة أمامية متوسط',
-        desc: 'تطوير وصيانة أنظمة الشركات باستخدام Vue.js و TypeScript.',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,

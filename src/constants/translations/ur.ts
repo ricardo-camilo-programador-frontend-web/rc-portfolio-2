@@ -37,16 +37,17 @@ const translation: TranslationContent = {
   },
   services: {
     s1: {
-      title: 'Vue.js اور React ڈیولپمنٹ',
-      desc: 'Vue 3, Next.js اور Nuxt کے ساتھ مضبوط ایپلی کیشنز۔ صاف ستھرا کوڈ، ٹیسٹ شدہ اور اسکیل کے لیے تیار۔',
+      title: 'Vue 3 اور TypeScript پر منتقلی',
+      desc: 'میں کام روکے بغیر پرانے سسٹمز اور Vue 2 یا jQuery ایپس کو مرحلہ وار Vue 3 اور TypeScript پر منتقل کرتا ہوں۔',
     },
     s2: {
-      title: 'لیگیسی سسٹم کی جدیدیت',
-      desc: 'لیگیسی سسٹمز کو Vue 3 اور TypeScript جیسے جدید اسٹیک میں منتقل کرنے میں مہارت۔',
+      title: 'ضرورت کے مطابق اندرونی ٹولز',
+      desc:
+        'ڈیش بورڈ، فارم اور آٹومیشن جو اسپریڈشیٹ اور ہاتھ کے کام کی جگہ ایک آسان سسٹم دیتے ہیں۔',
     },
     s3: {
-      title: 'کارکردگی اور SEO',
-      desc: 'تیز، قابلِ رسائی صفحات جو سرچ انجن میں آسانی سے مل جائیں۔',
+      title: 'SEO کے ساتھ تیز ویب سائٹس',
+      desc: 'Next.js یا Nuxt میں تیز، قابلِ رسائی اور Google پر آسانی سے ملنے والے لینڈنگ پیجز اور ویب سائٹس۔',
     },
   },
   skills: { title: 'ٹیکنالوجی', subtitle: 'اور ٹولز' },
@@ -58,6 +59,7 @@ const translation: TranslationContent = {
     viewFullSize: 'مکمل سائز دیکھیں',
     projectCategory: 'پروجیکٹ زمرہ',
     featured: 'مرکزی پروجیکٹ',
+    studies: 'مطالعاتی منصوبے',
     projects: {
       dia: 'میرا مرکزی پروجیکٹ: خوابوں کی ڈائری اور کمیونٹی، جو بطور ڈیفالٹ نجی ہے۔ یہ خوابوں کے درمیان تعلق دکھاتا ہے اور AI کے ذریعے غور و فکر پیش کرتا ہے۔ Ruby on Rails اور PostgreSQL سے بنا، خودکار ٹیسٹ اور CI کے ساتھ۔',
       'itu-pneus': 'ٹائروں کی دکان کی ویب سائٹ، خدمات، آفرز اور رابطے کے ساتھ۔',
@@ -79,19 +81,11 @@ const translation: TranslationContent = {
     timeline: [
       {
         id: 1,
-        period: 'نومبر 2025 — موجودہ',
+        period: 'جولائی 2025 — موجودہ',
         company: 'Consir Informática',
         role: 'فرنٹ اینڈ انجینئر',
         desc: 'ایک پرانے اندرونی سسٹم کی Pinia اور PWA کے ساتھ Vue 3 اور TypeScript پر منتقلی۔ میں روزانہ AI ایجنٹس استعمال کرتا ہوں، ٹیسٹ اور CI کی مدد سے۔',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
-      },
-      {
-        id: 2,
-        period: 'جولائی 2025 — نومبر 2025',
-        company: 'Consir Informática',
-        role: 'مڈ فرنٹ اینڈ انجینئر',
-        desc: 'Vue.js اور TypeScript کے ساتھ کاروباری سسٹمز کی تیاری اور دیکھ بھال۔',
-        tags: ['Vue.js', 'TypeScript', 'Enterprise'],
       },
       {
         id: 3,
