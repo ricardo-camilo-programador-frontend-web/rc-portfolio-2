@@ -22,15 +22,15 @@ const translation: TranslationContent = {
   hero: {
     title: 'Frontend-Ingenieur',
     subtitle: 'Vue.js & TypeScript',
-    desc: 'Über 5 Jahre Oberflächen mit Vue.js, React und TypeScript. Mit DIA, meinem eigenen Produkt, entwickle ich mich Richtung Full Stack.',
+    desc: 'Ich baue seit über 5 Jahren Oberflächen mit Vue.js, React und TypeScript. Neben der Arbeit entwickle ich DIA, mein eigenes Produkt in Ruby on Rails, von der Datenbank bis zum Bildschirm.',
     cta: 'Gespräch führen',
     badge: 'Offen für Remote-Stellen & Freelance',
   },
   about: {
-    quote: 'Gute Arbeit ist getestet, geprüft und geliefert.',
-    bio: 'Ich bin Ricardo Camilo, Frontend-Entwickler mit über 5 Jahren Erfahrung in Vue.js, React und TypeScript. Ich modernisiere Legacy-Systeme und erweitere mich mit DIA Richtung Full Stack, einem Produkt mit Ruby on Rails und PostgreSQL, das ich gebaut habe und in Produktion betreibe.',
+    quote: 'Ich liefere gern Dinge, die funktionieren und die jemand anderes warten kann.',
+    bio: 'Ich bin Ricardo Camilo, seit über 5 Jahren Frontend-Entwickler mit Vue.js, React und TypeScript. Im Job bringe ich ein Altsystem auf Vue 3. Neben der Arbeit halte ich DIA am Laufen, mein eigenes Produkt mit Ruby on Rails und PostgreSQL.',
     details:
-      'Ich nutze KI-Agenten, um schneller zu liefern, und prüfe, teste und verantworte jede Zeile, die in Produktion geht.',
+      'Ich nutze jeden Tag KI-Agenten, um Zeit zu sparen, aber alles, was in Produktion geht, läuft über mich: Ich lese es, teste es und stehe für das Ergebnis ein.',
     stats: { exp: '5+ Jahre', projects: '20+', eng: 'Englisch C1' },
     statsLabels: { exp: 'Erfahrung', projects: 'Projekte', eng: 'Kompetenz' },
     portraitAlt: 'Porträt von Ricardo Camilo',
@@ -38,15 +38,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: 'Migration zu Vue 3 & TypeScript',
-      desc: 'Ich migriere Altsysteme sowie Vue-2- und jQuery-Apps schrittweise zu Vue 3 und TypeScript, ohne den Betrieb zu unterbrechen.',
+      desc: 'Ich nehme alte Systeme in Vue 2 oder jQuery und bringe sie Schritt für Schritt auf Vue 3 und TypeScript, ohne kaputt zu machen, was schon läuft.',
     },
     s2: {
       title: 'Interne Tools nach Maß',
-      desc: 'Dashboards, Formulare und Automatisierungen, die Tabellen und Handarbeit durch ein einfaches System ersetzen.',
+      desc: 'Wenn Ihr Team in Tabellen und Handarbeit lebt, baue ich ein einfaches System, das das löst.',
     },
     s3: {
       title: 'Schnelle Websites mit SEO',
-      desc: 'Landingpages und Websites mit Next.js oder Nuxt: schnell, barrierearm und bei Google leicht zu finden.',
+      desc: 'Landingpages und Websites mit Next.js oder Nuxt, die schnell laden und bei Google auftauchen.',
     },
   },
   skills: { title: 'Technologien', subtitle: '& Werkzeuge' },
@@ -60,7 +60,7 @@ const translation: TranslationContent = {
     featured: 'Hauptprojekt',
     studies: 'Lernprojekte',
     projects: {
-      dia: 'Mein Hauptprojekt: ein Traumtagebuch mit Community, standardmäßig privat. Es zeigt Verbindungen zwischen Träumen und bietet KI-Reflexionen. Gebaut mit Ruby on Rails und PostgreSQL, mit automatisierten Tests und CI.',
+      dia: 'Mein Hauptprojekt. Ein Traumtagebuch mit Community, standardmäßig privat, das zeigt, wie Träume zusammenhängen, und Reflexionen mit KI bietet. Gebaut mit Ruby on Rails und PostgreSQL, mit Tests und CI.',
       'itu-pneus': 'Website eines Reifenhändlers mit Leistungen, Angeboten und Kontakt.',
       'edificio-canada': 'Landingpage für ein Wohngebäude in Belo Horizonte, Brasilien.',
       'pomodoro-claw': 'Pomodoro-Timer, bei dem jede beendete Sitzung ein Sammelstück bringt.',
@@ -83,7 +83,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Heute',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Migration eines internen Altsystems zu Vue 3 und TypeScript, mit Pinia und PWA. Ich nutze täglich KI-Agenten, abgesichert durch Tests und CI.',
+        desc: 'Ich migriere ein Altsystem auf Vue 3 und TypeScript, mit Pinia und PWA, und kümmere mich um Fixes, die Frontend und API betreffen. Ich nutze täglich KI-Agenten, mit Tests und Code-Review bei jeder Auslieferung.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -120,9 +120,9 @@ const translation: TranslationContent = {
     level: 'C1 Fortgeschritten',
   },
   cta: {
-    title: 'Verbessern Sie Ihr',
-    subtitle: 'digitales Produkt',
-    desc: 'Haben Sie eine Stelle oder ein Projekt? Sagen Sie mir, was Sie brauchen, und ich antworte, wie ich helfen kann.',
+    title: 'Haben Sie ein Projekt',
+    subtitle: 'im Kopf?',
+    desc: 'Sagen Sie mir, was Sie brauchen, ob Stelle oder Freelance-Projekt, und ich antworte, wie ich helfen kann.',
     button: 'E-Mail senden',
     whatsapp: 'WhatsApp',
     whatsappMessage:

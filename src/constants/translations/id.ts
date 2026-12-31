@@ -22,15 +22,15 @@ const translation: TranslationContent = {
   hero: {
     title: 'Insinyur Frontend',
     subtitle: 'Vue.js & TypeScript',
-    desc: '5+ tahun membuat antarmuka dengan Vue.js, React, dan TypeScript. Kini berkembang ke full stack dengan membangun DIA, produk saya sendiri.',
+    desc: 'Saya membuat antarmuka dengan Vue.js, React, dan TypeScript selama lebih dari 5 tahun. Di luar pekerjaan, saya membangun DIA, produk saya sendiri dengan Ruby on Rails, dari database sampai layar.',
     cta: 'Mari Bicara',
     badge: 'Terbuka untuk kerja remote & freelance',
   },
   about: {
-    quote: 'Pekerjaan yang baik itu diuji, ditinjau, dan diselesaikan.',
-    bio: 'Saya Ricardo Camilo, developer frontend dengan pengalaman 5+ tahun di Vue.js, React, dan TypeScript. Saya memodernisasi sistem lama dan kini berkembang ke full stack lewat DIA, produk Ruby on Rails dan PostgreSQL yang saya bangun dan jalankan di produksi.',
+    quote: 'Saya suka menyerahkan hasil yang berjalan dan bisa dirawat orang lain.',
+    bio: 'Saya Ricardo Camilo, developer frontend lebih dari 5 tahun dengan Vue.js, React, dan TypeScript. Di kantor, saya sedang memindahkan sistem lama ke Vue 3. Di luar itu, saya menjaga DIA tetap berjalan, produk saya sendiri dengan Ruby on Rails dan PostgreSQL.',
     details:
-      'Saya memakai agen AI untuk mengirim lebih cepat, lalu meninjau, menguji, dan bertanggung jawab atas setiap baris yang masuk produksi.',
+      'Saya memakai agen AI setiap hari untuk menghemat waktu, tapi semua yang masuk produksi lewat saya dulu: saya baca, saya uji, dan saya bertanggung jawab atas hasilnya.',
     stats: { exp: '5+ Tahun', projects: '20+', eng: 'Bahasa Inggris C1' },
     statsLabels: { exp: 'Pengalaman', projects: 'Proyek', eng: 'Kemahiran' },
     portraitAlt: 'Potret Ricardo Camilo',
@@ -38,15 +38,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: 'Migrasi ke Vue 3 & TypeScript',
-      desc: 'Saya memindahkan sistem lama serta aplikasi Vue 2 atau jQuery ke Vue 3 dan TypeScript secara bertahap, tanpa menghentikan operasional.',
+      desc: 'Saya mengambil sistem lama di Vue 2 atau jQuery dan memindahkannya ke Vue 3 dan TypeScript sedikit demi sedikit, tanpa merusak yang sudah berjalan.',
     },
     s2: {
       title: 'Alat Internal Sesuai Kebutuhan',
-      desc: 'Dasbor, formulir, dan otomasi yang menggantikan spreadsheet dan pekerjaan manual dengan sistem yang mudah digunakan.',
+      desc: 'Kalau tim Anda masih hidup di spreadsheet dan kerja manual, saya buatkan sistem sederhana yang menyelesaikannya.',
     },
     s3: {
       title: 'Situs Cepat dengan SEO',
-      desc: 'Landing page dan situs dengan Next.js atau Nuxt yang cepat, aksesibel, dan mudah ditemukan di Google.',
+      desc: 'Landing page dan situs dengan Next.js atau Nuxt yang cepat dibuka dan muncul di Google.',
     },
   },
   skills: { title: 'Teknologi', subtitle: '& Alat' },
@@ -60,7 +60,7 @@ const translation: TranslationContent = {
     featured: 'Proyek utama',
     studies: 'Proyek belajar',
     projects: {
-      dia: 'Proyek utama saya: jurnal dan komunitas mimpi yang privat secara bawaan. Menampilkan hubungan antar mimpi dan menawarkan refleksi dengan AI. Dibuat dengan Ruby on Rails dan PostgreSQL, dengan pengujian otomatis dan CI.',
+      dia: 'Proyek utama saya. Jurnal mimpi dengan komunitas, privat secara default, yang menunjukkan hubungan antarmimpi dan memberi refleksi dengan AI. Saya buat dengan Ruby on Rails dan PostgreSQL, dengan tes dan CI.',
       'itu-pneus': 'Situs toko ban, berisi layanan, penawaran, dan kontak.',
       'edificio-canada': 'Landing page gedung hunian di Belo Horizonte, Brasil.',
       'pomodoro-claw': 'Timer Pomodoro yang memberi satu koleksi untuk setiap sesi selesai.',
@@ -82,7 +82,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Sekarang',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Migrasi sistem internal lama ke Vue 3 dan TypeScript, dengan Pinia dan PWA. Saya memakai agen AI setiap hari, didukung pengujian dan CI.',
+        desc: 'Saya memigrasikan sistem lama ke Vue 3 dan TypeScript, dengan Pinia dan PWA, dan menangani perbaikan yang menyentuh frontend dan API. Saya memakai agen AI setiap hari, dengan tes dan code review di setiap rilis.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -119,9 +119,9 @@ const translation: TranslationContent = {
     level: 'C1 Mahir',
   },
   cta: {
-    title: 'Tingkatkan',
-    subtitle: 'Produk Digital Anda',
-    desc: 'Punya lowongan atau proyek? Ceritakan kebutuhan Anda dan saya akan menjawab bagaimana saya bisa membantu.',
+    title: 'Punya proyek',
+    subtitle: 'di kepala?',
+    desc: 'Ceritakan apa yang Anda butuhkan, lowongan atau proyek freelance, dan saya balas bagaimana saya bisa membantu.',
     button: 'Email Saya',
     whatsapp: 'WhatsApp',
     whatsappMessage:
