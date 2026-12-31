@@ -22,15 +22,15 @@ const translation: TranslationContent = {
   hero: {
     title: 'Frontend Mühendisi',
     subtitle: 'Vue.js & TypeScript',
-    desc: '5+ yıldır Vue.js, React ve TypeScript ile arayüzler geliştiriyorum. Şimdi kendi ürünüm DIA ile full stack yönünde ilerliyorum.',
+    desc: "5 yılı aşkın süredir Vue.js, React ve TypeScript ile arayüzler geliştiriyorum. İş dışında, veritabanından ekrana kadar kendi Ruby on Rails ürünüm DIA'yı geliştiriyorum.",
     cta: 'Konuşalım',
     badge: 'Uzaktan iş ve freelance için açık',
   },
   about: {
-    quote: 'İyi iş test edilir, gözden geçirilir ve teslim edilir.',
-    bio: 'Ben Ricardo Camilo, Vue.js, React ve TypeScript ile 5+ yıl deneyimli bir frontend geliştiriciyim. Eski sistemleri modernize ediyorum ve kendi geliştirip üretimde çalıştırdığım Ruby on Rails ve PostgreSQL ürünü DIA ile full stack tarafına genişliyorum.',
+    quote: 'Çalışan ve başkasının da bakımını yapabileceği işler teslim etmeyi seviyorum.',
+    bio: "Ben Ricardo Camilo, 5 yılı aşkın süredir Vue.js, React ve TypeScript ile çalışan bir frontend geliştiricisiyim. İşte eski bir sistemi Vue 3'e taşıyorum. İş dışında, Ruby on Rails ve PostgreSQL ile yaptığım kendi ürünüm DIA'yı ayakta tutuyorum.",
     details:
-      'Daha hızlı teslim etmek için yapay zekâ ajanları kullanıyor, üretime giden her satırı inceliyor, test ediyor ve sorumluluğunu alıyorum.',
+      'Zaman kazanmak için her gün yapay zekâ ajanları kullanıyorum ama canlıya giden her şey benden geçiyor: okuyorum, test ediyorum ve sonucun sorumluluğunu alıyorum.',
     stats: { exp: '5+ Yıl', projects: '20+', eng: 'İngilizce C1' },
     statsLabels: { exp: 'Deneyim', projects: 'Proje', eng: 'Yetkinlik' },
     portraitAlt: 'Ricardo Camilo portresi',
@@ -38,15 +38,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: "Vue 3 ve TypeScript'e Geçiş",
-      desc: "Eski sistemleri ve Vue 2 veya jQuery uygulamalarını, işleyişi durdurmadan adım adım Vue 3 ve TypeScript'e taşıyorum.",
+      desc: "Vue 2 veya jQuery ile yazılmış eski sistemleri, çalışan kısımları bozmadan adım adım Vue 3 ve TypeScript'e taşıyorum.",
     },
     s2: {
       title: 'İhtiyaca Özel İç Araçlar',
-      desc: 'Tabloları ve elle yapılan işleri kullanımı kolay bir sisteme dönüştüren paneller, formlar ve otomasyonlar.',
+      desc: 'Ekibiniz tablolar ve elle yapılan işlerle uğraşıyorsa, bunu çözen basit bir sistem yaparım.',
     },
     s3: {
       title: 'SEO Uyumlu Hızlı Siteler',
-      desc: "Next.js veya Nuxt ile hızlı, erişilebilir ve Google'da kolayca bulunan açılış sayfaları ve siteler.",
+      desc: "Next.js veya Nuxt ile hızlı açılan ve Google'da görünen açılış sayfaları ve siteler.",
     },
   },
   skills: { title: 'Teknolojiler', subtitle: '& Araçlar' },
@@ -60,7 +60,7 @@ const translation: TranslationContent = {
     featured: 'Ana proje',
     studies: 'Çalışma projeleri',
     projects: {
-      dia: 'Ana projem: varsayılan olarak gizli bir rüya günlüğü ve topluluğu. Rüyalar arasındaki bağlantıları gösterir ve yapay zekâ ile yorumlar sunar. Ruby on Rails ve PostgreSQL ile, otomatik testler ve CI kullanılarak yapıldı.',
+      dia: 'Ana projem. Varsayılan olarak gizli, topluluğu olan bir rüya günlüğü; rüyalar arasındaki bağlantıları gösteriyor ve yapay zekâ ile yorumlar sunuyor. Ruby on Rails ve PostgreSQL ile, testler ve CI ile yaptım.',
       'itu-pneus': 'Hizmetler, teklifler ve iletişim bilgileri içeren bir lastikçi sitesi.',
       'edificio-canada': "Brezilya, Belo Horizonte'deki bir konut binası için açılış sayfası.",
       'pomodoro-claw':
@@ -83,7 +83,7 @@ const translation: TranslationContent = {
         period: 'Tem 2025 — Günümüz',
         company: 'Consir Informática',
         role: 'Frontend Mühendisi',
-        desc: "Eski bir iç sistemin Pinia ve PWA ile Vue 3 ve TypeScript'e taşınması. Her gün testler ve CI desteğiyle yapay zekâ ajanları kullanıyorum.",
+        desc: "Eski bir sistemi Pinia ve PWA ile Vue 3 ve TypeScript'e taşıyorum, frontend ve API'yi birlikte etkileyen düzeltmelerle ilgileniyorum. Her gün yapay zekâ ajanları kullanıyorum, her teslimde test ve code review ile.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -120,9 +120,9 @@ const translation: TranslationContent = {
     level: 'C1 İleri',
   },
   cta: {
-    title: 'Dijital',
-    subtitle: 'Ürününüzü Yükseltin',
-    desc: 'Açık bir pozisyonunuz veya projeniz mi var? İhtiyacınızı anlatın, nasıl yardımcı olabileceğimi yazayım.',
+    title: 'Aklınızda bir',
+    subtitle: 'proje mi var?',
+    desc: 'Neye ihtiyacınız olduğunu anlatın, iş ilanı ya da freelance proje, size nasıl yardımcı olabileceğimi yazayım.',
     button: 'Bana E-posta Gönder',
     whatsapp: 'WhatsApp',
     whatsappMessage:

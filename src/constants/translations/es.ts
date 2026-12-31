@@ -22,15 +22,15 @@ const translation: TranslationContent = {
   hero: {
     title: 'Ingeniero Frontend',
     subtitle: 'Vue.js & TypeScript',
-    desc: 'Más de 5 años creando interfaces con Vue.js, React y TypeScript. Ahora avanzo hacia el full stack construyendo DIA, mi propio producto.',
-    cta: 'Iniciar conversación',
+    desc: 'Hago interfaces con Vue.js, React y TypeScript desde hace más de 5 años. Fuera del trabajo construyo DIA, un producto mío en Ruby on Rails, de la base de datos a la pantalla.',
+    cta: 'Hablemos',
     badge: 'Abierto a empleo remoto y freelance',
   },
   about: {
-    quote: 'Un buen trabajo se prueba, se revisa y se entrega.',
-    bio: 'Soy Ricardo Camilo, desarrollador frontend con más de 5 años de experiencia en Vue.js, React y TypeScript. Modernizo sistemas heredados y hoy amplío hacia el full stack con DIA, un producto en Ruby on Rails y PostgreSQL que construí y mantengo en producción.',
+    quote: 'Me gusta entregar cosas que funcionan y que otra persona puede mantener.',
+    bio: 'Soy Ricardo Camilo, dev frontend desde hace más de 5 años con Vue.js, React y TypeScript. En el trabajo estoy pasando un sistema heredado a Vue 3. Fuera de él, mantengo DIA en línea, un producto mío hecho con Ruby on Rails y PostgreSQL.',
     details:
-      'Uso agentes de IA para entregar más rápido, y reviso, pruebo y respondo por cada línea que llega a producción.',
+      'Uso agentes de IA todos los días para ganar tiempo, pero todo lo que llega a producción pasa por mí: lo leo, lo pruebo y respondo por el resultado.',
     stats: { exp: '5+ años', projects: '20+', eng: 'Inglés C1' },
     statsLabels: { exp: 'Experiencia', projects: 'Proyectos', eng: 'Dominio' },
     portraitAlt: 'Retrato de Ricardo Camilo',
@@ -38,15 +38,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: 'Migración a Vue 3 y TypeScript',
-      desc: 'Llevo sistemas heredados y apps en Vue 2 o jQuery a Vue 3 y TypeScript por etapas, sin detener la operación.',
+      desc: 'Tomo sistemas antiguos en Vue 2 o jQuery y los paso a Vue 3 y TypeScript poco a poco, sin romper lo que ya funciona.',
     },
     s2: {
       title: 'Herramientas internas a medida',
-      desc: 'Paneles, formularios y automatizaciones que reemplazan hojas de cálculo y trabajo manual por un sistema fácil de usar.',
+      desc: 'Si tu equipo vive de hojas de cálculo y trabajo manual, hago un sistema simple que lo resuelve.',
     },
     s3: {
       title: 'Sitios rápidos con SEO',
-      desc: 'Landing pages y sitios en Next.js o Nuxt, rápidos, accesibles y fáciles de encontrar en Google.',
+      desc: 'Landing pages y sitios en Next.js o Nuxt que cargan rápido y aparecen en Google.',
     },
   },
   skills: { title: 'Tecnologías', subtitle: '& Herramientas' },
@@ -60,7 +60,7 @@ const translation: TranslationContent = {
     featured: 'Proyecto principal',
     studies: 'Proyectos de estudio',
     projects: {
-      dia: 'Mi proyecto principal: un diario y una comunidad de sueños, privado por defecto. Muestra las conexiones entre los sueños y ofrece reflexiones con IA. Hecho con Ruby on Rails y PostgreSQL, con pruebas automatizadas y CI.',
+      dia: 'Mi proyecto principal. Es un diario de sueños con comunidad, privado por defecto, que muestra cómo se conectan los sueños y ofrece reflexiones con IA. Lo hice con Ruby on Rails y PostgreSQL, con pruebas y CI.',
       'itu-pneus': 'Sitio de una tienda de neumáticos, con servicios, ofertas y contacto.',
       'edificio-canada': 'Landing page de un edificio residencial en Belo Horizonte, Brasil.',
       'pomodoro-claw':
@@ -84,7 +84,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Presente',
         company: 'Consir Informática',
         role: 'Ingeniero Frontend',
-        desc: 'Migración de un sistema interno heredado a Vue 3 y TypeScript, con Pinia y PWA. Uso agentes de IA a diario, con el apoyo de pruebas y CI.',
+        desc: 'Migro un sistema heredado a Vue 3 y TypeScript, con Pinia y PWA, y me encargo de correcciones que pasan por el front y la API. Uso agentes de IA a diario, con pruebas y code review en cada entrega.',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -121,11 +121,11 @@ const translation: TranslationContent = {
     level: 'C1 Avanzado',
   },
   cta: {
-    title: 'Mejora tu',
-    subtitle: 'Producto digital',
-    desc: '¿Tienes una vacante o un proyecto? Cuéntame qué necesitas y te respondo cómo puedo ayudar.',
+    title: '¿Tienes un proyecto',
+    subtitle: 'en mente?',
+    desc: 'Cuéntame qué necesitas, sea una vacante o un freelance, y te respondo cómo puedo ayudar.',
     button: 'Enviar correo',
-    whatsapp: 'WhatsApp',
+    whatsapp: 'Escríbeme por WhatsApp',
     whatsappMessage:
       'Hola, Ricardo. Vi tu portafolio y me gustaría hablar sobre una vacante o un proyecto.',
   },

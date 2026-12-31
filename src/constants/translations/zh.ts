@@ -22,14 +22,14 @@ const translation: TranslationContent = {
   hero: {
     title: '前端工程师',
     subtitle: 'Vue.js & TypeScript',
-    desc: '5 年以上使用 Vue.js、React 和 TypeScript 构建界面的经验。目前通过开发自己的产品 DIA 向全栈发展。',
+    desc: '我用 Vue.js、React 和 TypeScript 做界面已经超过 5 年。工作之外，我在做自己的 Ruby on Rails 产品 DIA，从数据库一直到界面。',
     cta: '联系我们',
     badge: '可接受远程职位和自由职业',
   },
   about: {
-    quote: '好的工作经过测试、审查并按时交付。',
-    bio: '我是 Ricardo Camilo，一名前端开发者，拥有 5 年以上 Vue.js、React 和 TypeScript 经验。我负责遗留系统的现代化改造，并通过 DIA 向全栈拓展，这是我用 Ruby on Rails 和 PostgreSQL 打造并在生产环境中运行的产品。',
-    details: '我用 AI 代理加快交付，同时亲自审查、测试并对每一行上线代码负责。',
+    quote: '我喜欢交付能用、别人也能维护的东西。',
+    bio: '我是 Ricardo Camilo，用 Vue.js、React 和 TypeScript 做前端超过 5 年。工作中，我正在把一个遗留系统迁移到 Vue 3。工作之外，我在维护 DIA，这是我用 Ruby on Rails 和 PostgreSQL 做的产品。',
+    details: '我每天用 AI 代理来节省时间，但所有上线的内容都要经过我：我会阅读、测试，并对结果负责。',
     stats: { exp: '5+ 年', projects: '20+', eng: '英语 C1' },
     statsLabels: { exp: '经验', projects: '项目', eng: '熟练度' },
     portraitAlt: 'Ricardo Camilo 肖像',
@@ -37,15 +37,15 @@ const translation: TranslationContent = {
   services: {
     s1: {
       title: '迁移到 Vue 3 和 TypeScript',
-      desc: '在不中断业务的前提下，分阶段把遗留系统以及 Vue 2 或 jQuery 应用迁移到 Vue 3 和 TypeScript。',
+      desc: '把用 Vue 2 或 jQuery 写的老系统一步步迁移到 Vue 3 和 TypeScript，不破坏已经在运行的部分。',
     },
     s2: {
       title: '定制内部工具',
-      desc: '用简单易用的系统取代电子表格和手工操作的仪表盘、表单与自动化。',
+      desc: '如果你的团队还在靠电子表格和手工操作，我会做一个简单的系统来解决它。',
     },
     s3: {
       title: '快速且利于 SEO 的网站',
-      desc: '使用 Next.js 或 Nuxt 构建快速、无障碍、易于在 Google 上找到的落地页和网站。',
+      desc: '用 Next.js 或 Nuxt 做的落地页和网站，打开快，也能在 Google 上被找到。',
     },
   },
   skills: { title: '技术', subtitle: '栈' },
@@ -59,7 +59,7 @@ const translation: TranslationContent = {
     featured: '主要项目',
     studies: '学习项目',
     projects: {
-      dia: '我的主要项目：默认私密的梦境日记与社区。它展示梦境之间的联系，并提供 AI 解读。使用 Ruby on Rails 和 PostgreSQL 构建，配有自动化测试和 CI。',
+      dia: '我的主要项目。一个带社区的梦境日记，默认私密，展示梦与梦之间的联系，并提供 AI 反思。用 Ruby on Rails 和 PostgreSQL 构建，带测试和 CI。',
       'itu-pneus': '轮胎店网站，包含服务、优惠和联系方式。',
       'edificio-canada': '巴西贝洛奥里藏特一栋住宅楼的落地页。',
       'pomodoro-claw': '番茄钟应用，每完成一次专注即可获得一件收藏品。',
@@ -80,7 +80,7 @@ const translation: TranslationContent = {
         period: '2025年7月 — 至今',
         company: 'Consir Informática',
         role: '前端工程师',
-        desc: '将旧的内部系统迁移到 Vue 3 和 TypeScript，使用 Pinia 和 PWA。我每天使用 AI 代理，并以测试和 CI 作为保障。',
+        desc: '我正在把一个遗留系统迁移到 Vue 3 和 TypeScript，使用 Pinia 和 PWA，并负责同时涉及前端和 API 的修复。我每天使用 AI 代理，每次交付都经过测试和代码审查。',
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -117,9 +117,9 @@ const translation: TranslationContent = {
     level: 'C1 高级',
   },
   cta: {
-    title: '升级您的',
-    subtitle: '数字产品',
-    desc: '有职位或项目吗？告诉我您的需求，我会回复我能如何帮忙。',
+    title: '心里有',
+    subtitle: '项目吗？',
+    desc: '告诉我你需要什么，无论是职位还是自由职业项目，我会回复我能怎么帮忙。',
     button: '给我发电子邮件',
     whatsapp: 'WhatsApp 联系我们',
     whatsappMessage: '你好，Ricardo！我看了你的作品集，想聊聊一个职位或项目。',

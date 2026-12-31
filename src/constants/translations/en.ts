@@ -22,31 +22,31 @@ const translation: TranslationContent = {
   hero: {
     title: 'Frontend Engineer',
     subtitle: 'Vue.js & TypeScript',
-    desc: '5+ years building interfaces with Vue.js, React and TypeScript. Now growing into full stack by building DIA, my own product.',
-    cta: "Let's Talk",
-    badge: 'Open to remote roles & freelance',
+    desc: "I've been building interfaces with Vue.js, React and TypeScript for over 5 years. Outside work, I build DIA, my own Ruby on Rails product, from the database to the screen.",
+    cta: "Let's talk",
+    badge: 'Open to remote roles and freelance',
   },
   about: {
-    quote: 'Good work is tested, reviewed and delivered.',
-    bio: "I'm Ricardo Camilo, a frontend developer with 5+ years of experience in Vue.js, React and TypeScript. I modernize legacy systems and I'm expanding into full stack with DIA, a Ruby on Rails and PostgreSQL product I built and run in production.",
+    quote: 'I like shipping things that work and that someone else can maintain.',
+    bio: "I'm Ricardo Camilo, a frontend dev for over 5 years with Vue.js, React and TypeScript. At work, I'm moving a legacy system to Vue 3. Outside work, I keep DIA running, my own product built with Ruby on Rails and PostgreSQL.",
     details:
-      'I use AI agents to ship faster, and I review, test and own every line that reaches production.',
+      'I use AI agents every day to save time, but everything that goes to production goes through me: I read it, test it and own the result.',
     stats: { exp: '5+ Years', projects: '20+', eng: 'English C1' },
     statsLabels: { exp: 'Experience', projects: 'Projects', eng: 'Proficiency' },
     portraitAlt: 'Ricardo Camilo Portrait',
   },
   services: {
     s1: {
-      title: 'Migration to Vue 3 & TypeScript',
-      desc: 'I move legacy systems and Vue 2 or jQuery apps to Vue 3 and TypeScript in stages, without stopping operations.',
+      title: 'Migration to Vue 3 and TypeScript',
+      desc: 'I take old Vue 2 or jQuery systems and move them to Vue 3 and TypeScript step by step, without breaking what already works.',
     },
     s2: {
-      title: 'Custom Internal Tools',
-      desc: 'Dashboards, forms and automations that replace spreadsheets and manual work with a simple system.',
+      title: 'Custom internal tools',
+      desc: 'If your team lives in spreadsheets and manual work, I build a simple system that fixes that.',
     },
     s3: {
-      title: 'Fast Websites with SEO',
-      desc: 'Landing pages and sites in Next.js or Nuxt that load fast, are accessible and are easy to find on Google.',
+      title: 'Fast websites with SEO',
+      desc: 'Landing pages and sites in Next.js or Nuxt that load fast and show up on Google.',
     },
   },
   skills: { title: 'Tech', subtitle: 'Stack' },
@@ -60,7 +60,7 @@ const translation: TranslationContent = {
     featured: 'Main project',
     studies: 'Study projects',
     projects: {
-      dia: 'My main project: a dream journal and community, private by default. It maps the connections between dreams and offers AI reflections. Built with Ruby on Rails and PostgreSQL, with automated tests and CI.',
+      dia: "My main project. It's a dream journal with a community, private by default, that shows how dreams connect and offers AI reflections. I built it with Ruby on Rails and PostgreSQL, with tests and CI.",
       'itu-pneus': 'Website for a tire shop, with services, offers and contact.',
       'edificio-canada': 'Landing page for a residential building in Belo Horizonte, Brazil.',
       'pomodoro-claw': 'Pomodoro timer where each finished session earns a collectible.',
@@ -82,7 +82,7 @@ const translation: TranslationContent = {
         period: 'Jul 2025 — Present',
         company: 'Consir Informática',
         role: 'Frontend Engineer',
-        desc: 'Migrating a legacy internal system to Vue 3 and TypeScript, with Pinia and PWA. I use AI agents daily, backed by tests and CI.',
+        desc: "I'm migrating a legacy system to Vue 3 and TypeScript, with Pinia and PWA, and I handle fixes that span the front end and the API. I use AI agents every day, with tests and code review on every delivery.",
         tags: ['Vue 3', 'TypeScript', 'Pinia', 'PWA'],
       },
       {
@@ -119,11 +119,11 @@ const translation: TranslationContent = {
     level: 'C1 Advanced',
   },
   cta: {
-    title: 'Upgrade your',
-    subtitle: 'Digital Product',
-    desc: 'Have a job opening or a project? Tell me what you need and I will reply with how I can help.',
-    button: 'Email Me',
-    whatsapp: 'WhatsApp Me',
+    title: 'Got a project',
+    subtitle: 'in mind?',
+    desc: "Tell me what you need, a job or a freelance project, and I'll reply with how I can help.",
+    button: 'Email me',
+    whatsapp: 'Message me on WhatsApp',
     whatsappMessage:
       'Hi Ricardo! I saw your portfolio and would like to talk about a role or a project.',
   },
